@@ -12,3 +12,5 @@
 #include <sys/file.h>
 #include <fcntl.h>
 #include <ucontext.h>
+#include <unistd.h>
+#include <limits.h>
