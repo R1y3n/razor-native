@@ -30,3 +30,4 @@ void d3d8_init(void);
 void dinput8_init(void);
 void dinput8_patch_keymap(void);
 void dsound_init(void);
+void rtl_init_process(void);
