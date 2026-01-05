@@ -7,3 +7,5 @@
  */
 #define _GNU_SOURCE
 #include "shim.h"
+#include <sys/mman.h>
+#include <sys/stat.h>
