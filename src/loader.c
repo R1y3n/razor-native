@@ -22,3 +22,4 @@ void kernel32_init(void);
 void user32_init(void);
 void gdi32_init(void);
 void advapi32_init(void);
+void ole32_init(void);
