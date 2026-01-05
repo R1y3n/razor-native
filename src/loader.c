@@ -5,3 +5,4 @@
  * table with pointers to the native shims, and transfers control to the
  * original x86 entry point.  The game code itself is unmodified.
  */
+#define _GNU_SOURCE
