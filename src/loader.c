@@ -6,3 +6,4 @@
  * original x86 entry point.  The game code itself is unmodified.
  */
 #define _GNU_SOURCE
+#include "shim.h"
