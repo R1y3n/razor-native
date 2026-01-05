@@ -28,3 +28,5 @@ void ws2_32_init(void);
 void ddraw_init(void);
 void d3d8_init(void);
 void dinput8_init(void);
+void dinput8_patch_keymap(void);
+void dsound_init(void);
