@@ -27,3 +27,4 @@ void winmm_init(void);
 void ws2_32_init(void);
 void ddraw_init(void);
 void d3d8_init(void);
+void dinput8_init(void);
