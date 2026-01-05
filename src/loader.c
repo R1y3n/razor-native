@@ -33,3 +33,5 @@ void dsound_init(void);
 void rtl_init_process(void);
 void kernel32_set_command_line(const char *s);
 void user32_pump_events(void);
+
+static uint8_t *g_image;
