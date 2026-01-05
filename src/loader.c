@@ -35,3 +35,4 @@ void kernel32_set_command_line(const char *s);
 void user32_pump_events(void);
 
 static uint8_t *g_image;
+static DWORD g_entry_rva;
