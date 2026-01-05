@@ -25,3 +25,4 @@ void advapi32_init(void);
 void ole32_init(void);
 void winmm_init(void);
 void ws2_32_init(void);
+void ddraw_init(void);
