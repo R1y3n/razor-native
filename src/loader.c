@@ -4,3 +4,4 @@
  * Maps Razor.exe at its preferred image base, rewrites its import address
  * table with pointers to the native shims, and transfers control to the
  * original x86 entry point.  The game code itself is unmodified.
+ */
