@@ -18,3 +18,5 @@
 #include <errno.h>
 #include <SDL2/SDL.h>
 
+void kernel32_init(void);
+void user32_init(void);
