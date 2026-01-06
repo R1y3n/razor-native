@@ -44,3 +44,5 @@ static DWORD WINAPI unimplemented_shim(void)
     FIXME("unimplemented shim called (%s)", g_missing_name ? g_missing_name : "?");
     SHIM_LEAVE();
     return 0;
+}
+
