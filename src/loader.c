@@ -46,3 +46,4 @@ static DWORD WINAPI unimplemented_shim(void)
     return 0;
 }
 
+static uint32_t rd32(const uint8_t *p)
