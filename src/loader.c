@@ -37,3 +37,4 @@ void user32_pump_events(void);
 static uint8_t *g_image;
 static DWORD g_entry_rva;
 static const char *g_missing_name = NULL;
+
