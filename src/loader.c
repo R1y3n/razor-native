@@ -59,3 +59,4 @@ static int map_pe(const char *exe_path)
     fseek(f, 0, SEEK_END); long fsize = ftell(f); fseek(f, 0, SEEK_SET);
     uint8_t *raw = malloc(fsize);
     if (fread(raw, 1, fsize, f) != (size_t)fsize) { fclose(f); return -1; }
+    fclose(f);
