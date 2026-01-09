@@ -53,3 +53,4 @@ static uint32_t rd32(const uint8_t *p)
 static uint16_t rd16(const uint8_t *p) { return p[0] | ((uint16_t)p[1] << 8); }
 
 static int map_pe(const char *exe_path)
+{
