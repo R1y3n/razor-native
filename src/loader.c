@@ -56,3 +56,4 @@ static int map_pe(const char *exe_path)
 {
     FILE *f = fopen(exe_path, "rb");
     if (!f) { fprintf(stderr, "cannot open %s\n", exe_path); return -1; }
+    fseek(f, 0, SEEK_END); long fsize = ftell(f); fseek(f, 0, SEEK_SET);
