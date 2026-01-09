@@ -72,3 +72,4 @@ static int map_pe(const char *exe_path)
     uint32_t sizeofheaders = rd32(opt + 60);
     g_entry_rva = rd32(opt + 16);
     uint32_t importrva = rd32(opt + 96 + 8);
+    uint8_t *sections = opt + optsize;
