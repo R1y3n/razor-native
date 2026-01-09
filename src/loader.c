@@ -70,3 +70,5 @@ static int map_pe(const char *exe_path)
     uint32_t imagebase = rd32(opt + 28);
     uint32_t sizeofimage = rd32(opt + 56);
     uint32_t sizeofheaders = rd32(opt + 60);
+    g_entry_rva = rd32(opt + 16);
+    uint32_t importrva = rd32(opt + 96 + 8);
