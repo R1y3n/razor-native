@@ -49,3 +49,5 @@ static DWORD WINAPI unimplemented_shim(void)
 static uint32_t rd32(const uint8_t *p)
 {
     return p[0] | ((uint32_t)p[1] << 8) | ((uint32_t)p[2] << 16) | ((uint32_t)p[3] << 24);
+}
+static uint16_t rd16(const uint8_t *p) { return p[0] | ((uint16_t)p[1] << 8); }
