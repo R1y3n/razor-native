@@ -68,3 +68,4 @@ static int map_pe(const char *exe_path)
     int optsize = rd16(fh + 16);
     uint8_t *opt = fh + 20;
     uint32_t imagebase = rd32(opt + 28);
+    uint32_t sizeofimage = rd32(opt + 56);
