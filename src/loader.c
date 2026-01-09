@@ -64,3 +64,4 @@ static int map_pe(const char *exe_path)
     uint32_t lfanew = rd32(raw + 0x3c);
     if (memcmp(raw + lfanew, "PE\0\0", 4)) { fprintf(stderr, "not a PE file\n"); return -1; }
     uint8_t *fh = raw + lfanew + 4;
+    int nsections = rd16(fh + 2);
