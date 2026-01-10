@@ -75,3 +75,5 @@ static int map_pe(const char *exe_path)
     uint8_t *sections = opt + optsize;
 
     g_image = mmap((void *)(uintptr_t)imagebase, sizeofimage,
+                   PROT_READ | PROT_WRITE,
+                   MAP_PRIVATE | MAP_ANONYMOUS | MAP_FIXED_NOREPLACE, -1, 0);
