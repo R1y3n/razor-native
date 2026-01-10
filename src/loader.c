@@ -85,3 +85,4 @@ static int map_pe(const char *exe_path)
     memcpy(g_image, raw, sizeofheaders < (size_t)fsize ? sizeofheaders : fsize);
     for (int i = 0; i < nsections; i++) {
         uint8_t *sh = sections + i * 40;
+        uint32_t vsize = rd32(sh + 8), va = rd32(sh + 12);
