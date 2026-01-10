@@ -81,3 +81,5 @@ static int map_pe(const char *exe_path)
         fprintf(stderr, "failed to map PE at %08x: %s\n", imagebase, strerror(errno));
         return -1;
     }
+    memset(g_image, 0, sizeofimage);
+    memcpy(g_image, raw, sizeofheaders < (size_t)fsize ? sizeofheaders : fsize);
