@@ -80,3 +80,4 @@ static int map_pe(const char *exe_path)
     if (g_image == MAP_FAILED || g_image != (void *)(uintptr_t)imagebase) {
         fprintf(stderr, "failed to map PE at %08x: %s\n", imagebase, strerror(errno));
         return -1;
+    }
