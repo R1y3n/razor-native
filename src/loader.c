@@ -77,3 +77,4 @@ static int map_pe(const char *exe_path)
     g_image = mmap((void *)(uintptr_t)imagebase, sizeofimage,
                    PROT_READ | PROT_WRITE,
                    MAP_PRIVATE | MAP_ANONYMOUS | MAP_FIXED_NOREPLACE, -1, 0);
+    if (g_image == MAP_FAILED || g_image != (void *)(uintptr_t)imagebase) {
