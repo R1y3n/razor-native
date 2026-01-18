@@ -102,3 +102,5 @@ static int map_pe(const char *exe_path)
             uint32_t *iat = (uint32_t *)(g_image + ft);
             LOG("pe", "imports from %s", dll);
             for (; *thunk; thunk++, iat++) {
+                uint32_t v = *thunk;
+                shim_fn_t fn = NULL;
