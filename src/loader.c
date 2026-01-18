@@ -91,3 +91,5 @@ static int map_pe(const char *exe_path)
         if (va + n <= sizeofimage && rawptr + n <= (size_t)fsize)
             memcpy(g_image + va, raw + rawptr, n);
     }
+
+    /* Rewrite the first thunk table. */
