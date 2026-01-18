@@ -89,3 +89,4 @@ static int map_pe(const char *exe_path)
         uint32_t rawsize = rd32(sh + 16), rawptr = rd32(sh + 20);
         uint32_t n = rawsize < vsize ? rawsize : vsize;
         if (va + n <= sizeofimage && rawptr + n <= (size_t)fsize)
+            memcpy(g_image + va, raw + rawptr, n);
