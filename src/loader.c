@@ -104,3 +104,4 @@ static int map_pe(const char *exe_path)
             for (; *thunk; thunk++, iat++) {
                 uint32_t v = *thunk;
                 shim_fn_t fn = NULL;
+                if (v & 0x80000000) {
