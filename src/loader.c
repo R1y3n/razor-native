@@ -95,3 +95,4 @@ static int map_pe(const char *exe_path)
     /* Rewrite the first thunk table. */
     if (importrva) {
         uint8_t *desc = g_image + importrva;
+        for (; rd32(desc) || rd32(desc + 12) || rd32(desc + 16); desc += 20) {
