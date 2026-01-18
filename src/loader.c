@@ -99,3 +99,4 @@ static int map_pe(const char *exe_path)
             uint32_t oft = rd32(desc), ft = rd32(desc + 16);
             const char *dll = (const char *)(g_image + rd32(desc + 12));
             uint32_t *thunk = (uint32_t *)(g_image + (oft ? oft : ft));
+            uint32_t *iat = (uint32_t *)(g_image + ft);
