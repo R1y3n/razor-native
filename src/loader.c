@@ -100,3 +100,4 @@ static int map_pe(const char *exe_path)
             const char *dll = (const char *)(g_image + rd32(desc + 12));
             uint32_t *thunk = (uint32_t *)(g_image + (oft ? oft : ft));
             uint32_t *iat = (uint32_t *)(g_image + ft);
+            LOG("pe", "imports from %s", dll);
