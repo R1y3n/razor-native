@@ -101,3 +101,4 @@ static int map_pe(const char *exe_path)
             uint32_t *thunk = (uint32_t *)(g_image + (oft ? oft : ft));
             uint32_t *iat = (uint32_t *)(g_image + ft);
             LOG("pe", "imports from %s", dll);
+            for (; *thunk; thunk++, iat++) {
