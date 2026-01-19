@@ -122,3 +122,4 @@ static int map_pe(const char *exe_path)
                 }
                 *iat = (uint32_t)(uintptr_t)fn;
             }
+        }
