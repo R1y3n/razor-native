@@ -119,3 +119,4 @@ static int map_pe(const char *exe_path)
                         FIXME("missing import %s!%s", dll, name);
                         fn = (shim_fn_t)unimplemented_shim;
                     }
+                }
