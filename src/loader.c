@@ -120,3 +120,4 @@ static int map_pe(const char *exe_path)
                         fn = (shim_fn_t)unimplemented_shim;
                     }
                 }
+                *iat = (uint32_t)(uintptr_t)fn;
