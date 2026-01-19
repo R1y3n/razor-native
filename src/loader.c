@@ -127,3 +127,4 @@ static int map_pe(const char *exe_path)
 
     /* Protect code sections now that the IAT has been patched. */
     for (int i = 0; i < nsections; i++) {
+        uint8_t *sh = sections + i * 40;
