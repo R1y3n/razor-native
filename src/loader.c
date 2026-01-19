@@ -114,3 +114,4 @@ static int map_pe(const char *exe_path)
                 } else {
                     const char *name = (const char *)(g_image + v + 2);
                     fn = registry_find(dll, name);
+                    if (!fn) {
