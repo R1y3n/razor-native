@@ -106,3 +106,4 @@ static int map_pe(const char *exe_path)
                 shim_fn_t fn = NULL;
                 if (v & 0x80000000) {
                     DWORD ord = v & 0xffff;
+                    fn = registry_find_ordinal(dll, ord);
