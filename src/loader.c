@@ -112,3 +112,5 @@ static int map_pe(const char *exe_path)
                         fn = (shim_fn_t)unimplemented_shim;
                     }
                 } else {
+                    const char *name = (const char *)(g_image + v + 2);
+                    fn = registry_find(dll, name);
