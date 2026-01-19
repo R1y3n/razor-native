@@ -130,3 +130,4 @@ static int map_pe(const char *exe_path)
         uint8_t *sh = sections + i * 40;
         uint32_t va = rd32(sh + 12), vsize = rd32(sh + 8);
         uint32_t chars = rd32(sh + 36);
+        if ((chars & 0x20000000) && !(chars & 0x80000000)) {
