@@ -109,3 +109,4 @@ static int map_pe(const char *exe_path)
                     fn = registry_find_ordinal(dll, ord);
                     if (!fn) {
                         asprintf((char **)&g_missing_name, "%s!#%u", dll, ord);
+                        fn = (shim_fn_t)unimplemented_shim;
