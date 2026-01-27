@@ -144,3 +144,5 @@ static ucontext_t g_main_uc;
 
 static void game_entry_trampoline(void)
 {
+    /* The game's TEB is installed; enter the original CRT startup. */
+    rtl_set_game_fs();
