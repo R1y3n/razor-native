@@ -135,3 +135,4 @@ static int map_pe(const char *exe_path)
             uintptr_t end = ((uintptr_t)(g_image + va + vsize) + 0xfffu) & ~0xfffu;
             mprotect((void *)start, end - start, PROT_READ | PROT_EXEC);
         }
+    }
