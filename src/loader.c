@@ -148,3 +148,4 @@ static void game_entry_trampoline(void)
     rtl_set_game_fs();
     void (*entry)(void) = (void (*)(void))(uintptr_t)(g_image + g_entry_rva);
     entry();
+    /* The original executable is not supposed to return from its entry. */
