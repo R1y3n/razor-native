@@ -140,3 +140,4 @@ static int map_pe(const char *exe_path)
     return 0;
 }
 
+static ucontext_t g_main_uc;
