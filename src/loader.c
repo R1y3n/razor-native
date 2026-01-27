@@ -133,3 +133,5 @@ static int map_pe(const char *exe_path)
         if ((chars & 0x20000000) && !(chars & 0x80000000)) {
             uintptr_t start = ((uintptr_t)(g_image + va)) & ~0xfffu;
             uintptr_t end = ((uintptr_t)(g_image + va + vsize) + 0xfffu) & ~0xfffu;
+            mprotect((void *)start, end - start, PROT_READ | PROT_EXEC);
+        }
