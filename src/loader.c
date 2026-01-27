@@ -136,3 +136,4 @@ static int map_pe(const char *exe_path)
             mprotect((void *)start, end - start, PROT_READ | PROT_EXEC);
         }
     }
+    free(raw);
