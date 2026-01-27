@@ -137,3 +137,4 @@ static int map_pe(const char *exe_path)
         }
     }
     free(raw);
+    return 0;
