@@ -146,3 +146,4 @@ static void game_entry_trampoline(void)
 {
     /* The game's TEB is installed; enter the original CRT startup. */
     rtl_set_game_fs();
+    void (*entry)(void) = (void (*)(void))(uintptr_t)(g_image + g_entry_rva);
