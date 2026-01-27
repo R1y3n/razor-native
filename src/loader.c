@@ -142,3 +142,4 @@ static int map_pe(const char *exe_path)
 
 static ucontext_t g_main_uc;
 
+static void game_entry_trampoline(void)
