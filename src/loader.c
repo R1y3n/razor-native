@@ -132,3 +132,4 @@ static int map_pe(const char *exe_path)
         uint32_t chars = rd32(sh + 36);
         if ((chars & 0x20000000) && !(chars & 0x80000000)) {
             uintptr_t start = ((uintptr_t)(g_image + va)) & ~0xfffu;
+            uintptr_t end = ((uintptr_t)(g_image + va + vsize) + 0xfffu) & ~0xfffu;
