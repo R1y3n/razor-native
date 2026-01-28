@@ -164,3 +164,4 @@ int main(int argc, char **argv)
     }
     char exe[PATH_MAX];
     if (!getcwd(g_bin_dir, sizeof(g_bin_dir))) strcpy(g_bin_dir, ".");
+    snprintf(exe, sizeof(exe), "%s/Razor.exe", g_bin_dir);
