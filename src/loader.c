@@ -185,3 +185,4 @@ int main(int argc, char **argv)
     ddraw_init(); d3d8_init(); dinput8_init(); dsound_init();
 
     rtl_init_process();
+
