@@ -184,3 +184,4 @@ int main(int argc, char **argv)
     ole32_init(); winmm_init(); ws2_32_init();
     ddraw_init(); d3d8_init(); dinput8_init(); dsound_init();
 
+    rtl_init_process();
