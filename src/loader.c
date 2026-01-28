@@ -157,3 +157,4 @@ int main(int argc, char **argv)
     shim_log_init();
     /* Keep a single game process (and therefore a single game window).  A
      * repeated launcher/double-click must not pile up Razor windows. */
+    int lock_fd = open("/tmp/razor-native.lock", O_CREAT | O_RDWR, 0666);
