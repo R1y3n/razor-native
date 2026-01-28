@@ -170,3 +170,5 @@ int main(int argc, char **argv)
     /* Do not disable DRI3.  Without it Mesa cannot load the real crocus/i915
      * DRI driver in a 32-bit process and silently falls back to llvmpipe,
      * which turns the 3D scene into a single-digit-fps software render.
+     * (Users can still opt into software rendering with
+     * LIBGL_DRI3_DISABLE=1 in the environment.) */
