@@ -161,3 +161,4 @@ int main(int argc, char **argv)
     if (lock_fd >= 0 && flock(lock_fd, LOCK_EX | LOCK_NB) != 0) {
         fprintf(stderr, "razor-native is already running\n");
         return 1;
+    }
