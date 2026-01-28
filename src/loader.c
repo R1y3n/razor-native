@@ -194,3 +194,4 @@ int main(int argc, char **argv)
     if (map_pe(exe) != 0) return 1;
     LOG("pe", "image mapped at %p, entry %08x", g_image, g_entry_rva);
     dinput8_patch_keymap();
+
