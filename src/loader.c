@@ -154,3 +154,5 @@ static void game_entry_trampoline(void)
 
 int main(int argc, char **argv)
 {
+    shim_log_init();
+    /* Keep a single game process (and therefore a single game window).  A
