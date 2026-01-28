@@ -167,3 +167,4 @@ int main(int argc, char **argv)
     snprintf(exe, sizeof(exe), "%s/Razor.exe", g_bin_dir);
     snprintf(g_game_dir, sizeof(g_game_dir), "%s/..", g_bin_dir);
     setenv("SDL_VIDEODRIVER", "x11", 0);
+    /* Do not disable DRI3.  Without it Mesa cannot load the real crocus/i915
