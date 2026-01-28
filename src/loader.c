@@ -178,3 +178,4 @@ int main(int argc, char **argv)
         fprintf(stderr, "SDL_Init failed: %s\n", SDL_GetError());
         return 1;
     }
+
