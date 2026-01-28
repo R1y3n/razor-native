@@ -191,3 +191,5 @@ int main(int argc, char **argv)
     for (char *p = cmdline; *p; p++) if (*p == '/') *p = '\\';
     kernel32_set_command_line(cmdline);
 
+    if (map_pe(exe) != 0) return 1;
+    LOG("pe", "image mapped at %p, entry %08x", g_image, g_entry_rva);
