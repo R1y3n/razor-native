@@ -153,3 +153,4 @@ static void game_entry_trampoline(void)
 }
 
 int main(int argc, char **argv)
+{
