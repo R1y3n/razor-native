@@ -152,3 +152,4 @@ static void game_entry_trampoline(void)
     fprintf(stderr, "Razor entry point returned\n");
 }
 
+int main(int argc, char **argv)
