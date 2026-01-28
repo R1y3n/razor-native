@@ -163,3 +163,4 @@ int main(int argc, char **argv)
         return 1;
     }
     char exe[PATH_MAX];
+    if (!getcwd(g_bin_dir, sizeof(g_bin_dir))) strcpy(g_bin_dir, ".");
