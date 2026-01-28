@@ -174,3 +174,4 @@ int main(int argc, char **argv)
      * LIBGL_DRI3_DISABLE=1 in the environment.) */
 
     SDL_SetHint(SDL_HINT_VIDEO_X11_NET_WM_BYPASS_COMPOSITOR, "0");
+    if (SDL_Init(SDL_INIT_VIDEO | SDL_INIT_EVENTS | SDL_INIT_AUDIO | SDL_INIT_TIMER) < 0) {
