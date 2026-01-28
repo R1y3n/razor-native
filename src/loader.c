@@ -162,3 +162,4 @@ int main(int argc, char **argv)
         fprintf(stderr, "razor-native is already running\n");
         return 1;
     }
+    char exe[PATH_MAX];
