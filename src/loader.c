@@ -159,3 +159,5 @@ int main(int argc, char **argv)
      * repeated launcher/double-click must not pile up Razor windows. */
     int lock_fd = open("/tmp/razor-native.lock", O_CREAT | O_RDWR, 0666);
     if (lock_fd >= 0 && flock(lock_fd, LOCK_EX | LOCK_NB) != 0) {
+        fprintf(stderr, "razor-native is already running\n");
+        return 1;
