@@ -151,3 +151,4 @@ static void game_entry_trampoline(void)
     /* The original executable is not supposed to return from its entry. */
     fprintf(stderr, "Razor entry point returned\n");
 }
+
