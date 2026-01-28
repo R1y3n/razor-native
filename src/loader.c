@@ -183,3 +183,4 @@ int main(int argc, char **argv)
     kernel32_init(); user32_init(); gdi32_init(); advapi32_init();
     ole32_init(); winmm_init(); ws2_32_init();
     ddraw_init(); d3d8_init(); dinput8_init(); dsound_init();
+
