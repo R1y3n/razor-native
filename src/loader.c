@@ -186,3 +186,5 @@ int main(int argc, char **argv)
 
     rtl_init_process();
 
+    char cmdline[8192];
+    snprintf(cmdline, sizeof(cmdline), "Z:%s", exe);
