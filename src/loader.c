@@ -169,3 +169,4 @@ int main(int argc, char **argv)
     setenv("SDL_VIDEODRIVER", "x11", 0);
     /* Do not disable DRI3.  Without it Mesa cannot load the real crocus/i915
      * DRI driver in a 32-bit process and silently falls back to llvmpipe,
+     * which turns the 3D scene into a single-digit-fps software render.
