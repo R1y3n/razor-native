@@ -173,3 +173,4 @@ int main(int argc, char **argv)
      * (Users can still opt into software rendering with
      * LIBGL_DRI3_DISABLE=1 in the environment.) */
 
+    SDL_SetHint(SDL_HINT_VIDEO_X11_NET_WM_BYPASS_COMPOSITOR, "0");
