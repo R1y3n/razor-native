@@ -195,3 +195,4 @@ int main(int argc, char **argv)
     LOG("pe", "image mapped at %p, entry %08x", g_image, g_entry_rva);
     dinput8_patch_keymap();
 
+    size_t stack_size = 16 * 1024 * 1024;
