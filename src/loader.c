@@ -165,3 +165,5 @@ int main(int argc, char **argv)
     char exe[PATH_MAX];
     if (!getcwd(g_bin_dir, sizeof(g_bin_dir))) strcpy(g_bin_dir, ".");
     snprintf(exe, sizeof(exe), "%s/Razor.exe", g_bin_dir);
+    snprintf(g_game_dir, sizeof(g_game_dir), "%s/..", g_bin_dir);
+    setenv("SDL_VIDEODRIVER", "x11", 0);
