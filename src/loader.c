@@ -190,3 +190,4 @@ int main(int argc, char **argv)
     snprintf(cmdline, sizeof(cmdline), "Z:%s", exe);
     for (char *p = cmdline; *p; p++) if (*p == '/') *p = '\\';
     kernel32_set_command_line(cmdline);
+
