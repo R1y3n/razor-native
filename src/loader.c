@@ -188,3 +188,4 @@ int main(int argc, char **argv)
 
     char cmdline[8192];
     snprintf(cmdline, sizeof(cmdline), "Z:%s", exe);
+    for (char *p = cmdline; *p; p++) if (*p == '/') *p = '\\';
