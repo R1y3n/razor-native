@@ -196,3 +196,5 @@ int main(int argc, char **argv)
     dinput8_patch_keymap();
 
     size_t stack_size = 16 * 1024 * 1024;
+    void *stack = mmap(NULL, stack_size, PROT_READ | PROT_WRITE,
+                       MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
