@@ -203,3 +203,4 @@ int main(int argc, char **argv)
 
     ucontext_t game_uc;
     getcontext(&game_uc);
+    game_uc.uc_stack.ss_sp = stack;
