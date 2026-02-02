@@ -206,3 +206,4 @@ int main(int argc, char **argv)
     game_uc.uc_stack.ss_sp = stack;
     game_uc.uc_stack.ss_size = stack_size;
     game_uc.uc_link = &g_main_uc;
+    makecontext(&game_uc, game_entry_trampoline, 0);
