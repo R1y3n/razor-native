@@ -200,3 +200,4 @@ int main(int argc, char **argv)
                        MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
     if (stack == MAP_FAILED) return 1;
     rtl_set_stack(stack, stack_size);
+
