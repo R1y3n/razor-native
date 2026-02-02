@@ -19,3 +19,4 @@ HWND g_main_hwnd = NULL;
 
 /* ---------------- logging ---------------- */
 void shim_log_init(void)
+{
