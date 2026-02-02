@@ -198,3 +198,4 @@ int main(int argc, char **argv)
     size_t stack_size = 16 * 1024 * 1024;
     void *stack = mmap(NULL, stack_size, PROT_READ | PROT_WRITE,
                        MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
+    if (stack == MAP_FAILED) return 1;
