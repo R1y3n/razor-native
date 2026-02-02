@@ -22,3 +22,4 @@ void shim_log_init(void)
 {
     const char *v = getenv("RAZOR_SHIM_LOG");
     shim_verbose = v && strcmp(v, "0") && strcmp(v, "");
+    if (shim_verbose) {
