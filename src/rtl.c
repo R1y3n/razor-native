@@ -13,3 +13,4 @@
 #include <limits.h>
 
 int shim_verbose = 0;
+char g_bin_dir[PATH_MAX] = ".";
