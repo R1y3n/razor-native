@@ -4,3 +4,5 @@
 #include <stdarg.h>
 #include <sys/syscall.h>
 #include <sys/mman.h>
+#include <sys/types.h>
+#include <dirent.h>
