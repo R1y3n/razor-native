@@ -12,3 +12,4 @@
 #include <ctype.h>
 #include <limits.h>
 
+int shim_verbose = 0;
