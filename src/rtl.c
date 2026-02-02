@@ -17,3 +17,4 @@ char g_bin_dir[PATH_MAX] = ".";
 char g_game_dir[PATH_MAX] = ".";
 HWND g_main_hwnd = NULL;
 
+/* ---------------- logging ---------------- */
