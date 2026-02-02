@@ -24,3 +24,4 @@ void shim_log_init(void)
     shim_verbose = v && strcmp(v, "0") && strcmp(v, "");
     if (shim_verbose) {
         char logpath[PATH_MAX + 16];
+        snprintf(logpath, sizeof(logpath), "%s/shim.log", g_bin_dir);
