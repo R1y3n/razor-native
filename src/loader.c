@@ -210,3 +210,4 @@ int main(int argc, char **argv)
     swapcontext(&g_main_uc, &game_uc);
     SDL_Quit();
     return 0;
+}
