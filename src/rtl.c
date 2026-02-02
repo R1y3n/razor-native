@@ -20,3 +20,5 @@ HWND g_main_hwnd = NULL;
 /* ---------------- logging ---------------- */
 void shim_log_init(void)
 {
+    const char *v = getenv("RAZOR_SHIM_LOG");
+    shim_verbose = v && strcmp(v, "0") && strcmp(v, "");
