@@ -201,3 +201,5 @@ int main(int argc, char **argv)
     if (stack == MAP_FAILED) return 1;
     rtl_set_stack(stack, stack_size);
 
+    ucontext_t game_uc;
+    getcontext(&game_uc);
