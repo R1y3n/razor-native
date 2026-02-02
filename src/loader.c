@@ -209,3 +209,4 @@ int main(int argc, char **argv)
     makecontext(&game_uc, game_entry_trampoline, 0);
     swapcontext(&g_main_uc, &game_uc);
     SDL_Quit();
+    return 0;
