@@ -55,3 +55,4 @@ struct user_desc_x86 {
     unsigned int contents : 2;
     unsigned int read_exec_only : 1;
     unsigned int limit_in_pages : 1;
+    unsigned int seg_not_present : 1;
