@@ -71,3 +71,4 @@ typedef struct {
     unsigned short glibc_fs;
     unsigned short game_fs;
     void *teb;
+} shim_thread_state;
