@@ -45,3 +45,4 @@ void shim_log(const char *tag, const char *fmt, ...)
         fclose(f);
     }
 }
+
