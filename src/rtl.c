@@ -65,3 +65,4 @@ struct user_desc_x86 {
  * base.  Keep a small table keyed by Linux TID instead.
  */
 #define MAX_SHIM_THREADS 128
+
