@@ -25,3 +25,5 @@ void shim_log_init(void)
     if (shim_verbose) {
         char logpath[PATH_MAX + 16];
         snprintf(logpath, sizeof(logpath), "%s/shim.log", g_bin_dir);
+        FILE *f = fopen(logpath, "w");
+        if (f) fclose(f);
