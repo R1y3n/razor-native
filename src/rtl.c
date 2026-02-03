@@ -36,3 +36,5 @@ void shim_log(const char *tag, const char *fmt, ...)
     char buf[4096];
     va_start(ap, fmt);
     vsnprintf(buf, sizeof(buf), fmt, ap);
+    va_end(ap);
+    char logpath[PATH_MAX + 16];
