@@ -69,3 +69,4 @@ struct user_desc_x86 {
 typedef struct {
     int tid;
     unsigned short glibc_fs;
+    unsigned short game_fs;
