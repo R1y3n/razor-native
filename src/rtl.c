@@ -28,3 +28,4 @@ void shim_log_init(void)
         FILE *f = fopen(logpath, "w");
         if (f) fclose(f);
     }
+}
