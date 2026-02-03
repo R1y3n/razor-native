@@ -64,3 +64,4 @@ struct user_desc_x86 {
  * while %fs points at the game TEB, so __thread reads would hit the wrong
  * base.  Keep a small table keyed by Linux TID instead.
  */
+#define MAX_SHIM_THREADS 128
