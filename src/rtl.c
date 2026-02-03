@@ -40,3 +40,4 @@ void shim_log(const char *tag, const char *fmt, ...)
     char logpath[PATH_MAX + 16];
     snprintf(logpath, sizeof(logpath), "%s/shim.log", g_bin_dir);
     FILE *f = fopen(logpath, "a");
+    if (f) {
