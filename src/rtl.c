@@ -66,3 +66,4 @@ struct user_desc_x86 {
  */
 #define MAX_SHIM_THREADS 128
 
+typedef struct {
