@@ -34,3 +34,4 @@ void shim_log(const char *tag, const char *fmt, ...)
 {
     va_list ap;
     char buf[4096];
+    va_start(ap, fmt);
