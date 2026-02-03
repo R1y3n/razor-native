@@ -44,3 +44,4 @@ void shim_log(const char *tag, const char *fmt, ...)
         fprintf(f, "[%-7s] %s\n", tag, buf);
         fclose(f);
     }
+}
