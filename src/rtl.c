@@ -46,3 +46,5 @@ void shim_log(const char *tag, const char *fmt, ...)
     }
 }
 
+/* ---------------- %fs / TEB ---------------- */
+struct user_desc_x86 {
