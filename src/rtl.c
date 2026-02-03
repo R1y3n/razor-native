@@ -60,3 +60,4 @@ struct user_desc_x86 {
 };
 
 /*
+ * The saved selectors must not live in TLS accessed through %fs: shims run
