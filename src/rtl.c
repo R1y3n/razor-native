@@ -41,3 +41,5 @@ void shim_log(const char *tag, const char *fmt, ...)
     snprintf(logpath, sizeof(logpath), "%s/shim.log", g_bin_dir);
     FILE *f = fopen(logpath, "a");
     if (f) {
+        fprintf(f, "[%-7s] %s\n", tag, buf);
+        fclose(f);
