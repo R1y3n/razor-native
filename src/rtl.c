@@ -38,3 +38,4 @@ void shim_log(const char *tag, const char *fmt, ...)
     vsnprintf(buf, sizeof(buf), fmt, ap);
     va_end(ap);
     char logpath[PATH_MAX + 16];
+    snprintf(logpath, sizeof(logpath), "%s/shim.log", g_bin_dir);
