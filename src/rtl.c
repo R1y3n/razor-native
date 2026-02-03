@@ -29,3 +29,4 @@ void shim_log_init(void)
         if (f) fclose(f);
     }
 }
+
