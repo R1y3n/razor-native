@@ -53,3 +53,4 @@ struct user_desc_x86 {
     unsigned int limit;
     unsigned int seg_32bit : 1;
     unsigned int contents : 2;
+    unsigned int read_exec_only : 1;
