@@ -62,3 +62,5 @@ struct user_desc_x86 {
 /*
  * The saved selectors must not live in TLS accessed through %fs: shims run
  * while %fs points at the game TEB, so __thread reads would hit the wrong
+ * base.  Keep a small table keyed by Linux TID instead.
+ */
