@@ -30,3 +30,5 @@ void shim_log_init(void)
     }
 }
 
+void shim_log(const char *tag, const char *fmt, ...)
+{
