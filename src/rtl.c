@@ -70,3 +70,4 @@ typedef struct {
     int tid;
     unsigned short glibc_fs;
     unsigned short game_fs;
+    void *teb;
