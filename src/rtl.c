@@ -77,3 +77,4 @@ static shim_thread_state g_threads[MAX_SHIM_THREADS];
 static void *g_peb = NULL;
 static DWORD g_pid = 0;
 
+static int shim_tid(void) { return (int)syscall(SYS_gettid); }
