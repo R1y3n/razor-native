@@ -96,3 +96,4 @@ static inline unsigned short get_fs(void)
 {
     unsigned short s;
     __asm__ volatile("mov %%fs,%0" : "=r"(s));
+    return s;
