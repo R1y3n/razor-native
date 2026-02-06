@@ -95,3 +95,4 @@ static shim_thread_state *shim_thread_current(void)
 static inline unsigned short get_fs(void)
 {
     unsigned short s;
+    __asm__ volatile("mov %%fs,%0" : "=r"(s));
