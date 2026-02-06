@@ -82,3 +82,4 @@ static int shim_tid(void) { return (int)syscall(SYS_gettid); }
 static shim_thread_state *shim_thread_find(int tid)
 {
     for (int i = 0; i < MAX_SHIM_THREADS; i++)
+        if (g_threads[i].tid == tid) return &g_threads[i];
