@@ -74,3 +74,4 @@ typedef struct {
 } shim_thread_state;
 
 static shim_thread_state g_threads[MAX_SHIM_THREADS];
+static void *g_peb = NULL;
