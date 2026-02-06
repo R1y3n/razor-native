@@ -92,3 +92,4 @@ static shim_thread_state *shim_thread_current(void)
     return st;
 }
 
+static inline unsigned short get_fs(void)
