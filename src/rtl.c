@@ -99,3 +99,5 @@ static inline unsigned short get_fs(void)
     return s;
 }
 
+static inline void set_fs(unsigned short s)
+{
