@@ -87,3 +87,4 @@ static shim_thread_state *shim_thread_find(int tid)
 }
 
 static shim_thread_state *shim_thread_current(void)
+{
