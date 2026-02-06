@@ -72,3 +72,5 @@ typedef struct {
     unsigned short game_fs;
     void *teb;
 } shim_thread_state;
+
+static shim_thread_state g_threads[MAX_SHIM_THREADS];
