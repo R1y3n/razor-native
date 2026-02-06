@@ -80,3 +80,4 @@ static DWORD g_pid = 0;
 static int shim_tid(void) { return (int)syscall(SYS_gettid); }
 
 static shim_thread_state *shim_thread_find(int tid)
+{
