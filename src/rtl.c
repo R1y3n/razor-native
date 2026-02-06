@@ -91,3 +91,4 @@ static shim_thread_state *shim_thread_current(void)
     shim_thread_state *st = shim_thread_find(shim_tid());
     return st;
 }
+
