@@ -104,3 +104,5 @@ static inline void set_fs(unsigned short s)
     __asm__ volatile("mov %0,%%fs" :: "r"(s));
 }
 
+unsigned short rtl_current_fs(void) { return get_fs(); }
+void rtl_set_fs(unsigned short sel) { set_fs(sel); }
