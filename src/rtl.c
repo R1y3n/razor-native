@@ -114,3 +114,5 @@ void rtl_set_game_fs(void)
 void rtl_set_glibc_fs(void)
 {
     shim_thread_state *st = shim_thread_current();
+    if (st && st->glibc_fs) set_fs(st->glibc_fs);
+}
