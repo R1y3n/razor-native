@@ -108,3 +108,4 @@ unsigned short rtl_current_fs(void) { return get_fs(); }
 void rtl_set_fs(unsigned short sel) { set_fs(sel); }
 void rtl_set_game_fs(void)
 {
+    shim_thread_state *st = shim_thread_current();
