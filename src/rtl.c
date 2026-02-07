@@ -120,3 +120,5 @@ void *rtl_teb(void)
 {
     shim_thread_state *st = shim_thread_current();
     return st ? st->teb : NULL;
+}
+void *rtl_peb(void) { return g_peb; }
