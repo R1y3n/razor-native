@@ -119,3 +119,4 @@ void rtl_set_glibc_fs(void)
 void *rtl_teb(void)
 {
     shim_thread_state *st = shim_thread_current();
+    return st ? st->teb : NULL;
