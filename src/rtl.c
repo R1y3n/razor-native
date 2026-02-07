@@ -112,3 +112,4 @@ void rtl_set_game_fs(void)
     if (st && st->game_fs) set_fs(st->game_fs);
 }
 void rtl_set_glibc_fs(void)
+{
