@@ -109,3 +109,5 @@ void rtl_set_fs(unsigned short sel) { set_fs(sel); }
 void rtl_set_game_fs(void)
 {
     shim_thread_state *st = shim_thread_current();
+    if (st && st->game_fs) set_fs(st->game_fs);
+}
