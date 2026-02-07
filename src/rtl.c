@@ -103,3 +103,4 @@ static inline void set_fs(unsigned short s)
 {
     __asm__ volatile("mov %0,%%fs" :: "r"(s));
 }
+
