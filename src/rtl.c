@@ -156,3 +156,5 @@ void rtl_init_thread(void)
     if (!st) {
         for (int i = 0; i < MAX_SHIM_THREADS; i++) {
             if (!g_threads[i].tid) { st = &g_threads[i]; break; }
+        }
+    }
