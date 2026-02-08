@@ -169,3 +169,4 @@ void rtl_init_thread(void)
     memset(&ud, 0, sizeof(ud));
     ud.entry_number = (unsigned int)-1; /* let the kernel allocate an entry */
     ud.base_addr = (unsigned int)(uintptr_t)teb;
+    ud.limit = 0xfff;
