@@ -154,3 +154,4 @@ void rtl_init_thread(void)
     int tid = shim_tid();
     shim_thread_state *st = shim_thread_find(tid);
     if (!st) {
+        for (int i = 0; i < MAX_SHIM_THREADS; i++) {
