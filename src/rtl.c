@@ -165,3 +165,4 @@ void rtl_init_thread(void)
                      MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
     if (teb == MAP_FAILED) abort();
     memset(teb, 0, 4096);
+
