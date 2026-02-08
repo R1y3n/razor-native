@@ -148,3 +148,4 @@ DWORD rtl_get_last_error(void)
     return p ? *p : 0;
 }
 
+void rtl_init_thread(void)
