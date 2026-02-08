@@ -129,3 +129,4 @@ static DWORD *teb_dword(int off)
     return teb ? (DWORD *)((char *)teb + off) : NULL;
 }
 
+void rtl_set_stack(void *low, size_t size)
