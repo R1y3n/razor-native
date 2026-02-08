@@ -128,3 +128,4 @@ static DWORD *teb_dword(int off)
     void *teb = rtl_teb();
     return teb ? (DWORD *)((char *)teb + off) : NULL;
 }
+
