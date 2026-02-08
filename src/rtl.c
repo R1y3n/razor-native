@@ -146,3 +146,5 @@ DWORD rtl_get_last_error(void)
 {
     DWORD *p = teb_dword(0x34);
     return p ? *p : 0;
+}
+
