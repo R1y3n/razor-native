@@ -140,3 +140,4 @@ void rtl_set_stack(void *low, size_t size)
 void rtl_set_last_error(DWORD e)
 {
     DWORD *p = teb_dword(0x34);
+    if (p) *p = e;
