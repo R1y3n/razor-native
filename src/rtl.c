@@ -143,3 +143,4 @@ void rtl_set_last_error(DWORD e)
     if (p) *p = e;
 }
 DWORD rtl_get_last_error(void)
+{
