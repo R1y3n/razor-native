@@ -159,3 +159,4 @@ void rtl_init_thread(void)
         }
     }
     if (!st) abort();
+
