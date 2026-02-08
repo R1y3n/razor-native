@@ -153,3 +153,4 @@ void rtl_init_thread(void)
     struct user_desc_x86 ud;
     int tid = shim_tid();
     shim_thread_state *st = shim_thread_find(tid);
+    if (!st) {
