@@ -175,3 +175,4 @@ void rtl_init_thread(void)
     ud.useable = 1;
     if (syscall(SYS_set_thread_area, &ud) < 0) {
         fprintf(stderr, "set_thread_area failed: %s\n", strerror(errno));
+        abort();
