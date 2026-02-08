@@ -134,3 +134,4 @@ void rtl_set_stack(void *low, size_t size)
     DWORD *p = teb_dword(0x04);
     if (!p) return;
     p[0] = (DWORD)(uintptr_t)low + (DWORD)size; /* StackBase */
+    p[1] = (DWORD)(uintptr_t)low;               /* StackLimit */
