@@ -123,3 +123,4 @@ void *rtl_teb(void)
 }
 void *rtl_peb(void) { return g_peb; }
 
+static DWORD *teb_dword(int off)
