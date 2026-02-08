@@ -137,3 +137,4 @@ void rtl_set_stack(void *low, size_t size)
     p[1] = (DWORD)(uintptr_t)low;               /* StackLimit */
 }
 
+void rtl_set_last_error(DWORD e)
