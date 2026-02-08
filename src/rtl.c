@@ -172,3 +172,5 @@ void rtl_init_thread(void)
     ud.limit = 0xfff;
     ud.seg_32bit = 1;
     ud.limit_in_pages = 1;
+    ud.useable = 1;
+    if (syscall(SYS_set_thread_area, &ud) < 0) {
