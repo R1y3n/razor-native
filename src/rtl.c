@@ -132,3 +132,4 @@ static DWORD *teb_dword(int off)
 void rtl_set_stack(void *low, size_t size)
 {
     DWORD *p = teb_dword(0x04);
+    if (!p) return;
