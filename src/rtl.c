@@ -171,3 +171,4 @@ void rtl_init_thread(void)
     ud.base_addr = (unsigned int)(uintptr_t)teb;
     ud.limit = 0xfff;
     ud.seg_32bit = 1;
+    ud.limit_in_pages = 1;
