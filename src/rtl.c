@@ -122,3 +122,4 @@ void *rtl_teb(void)
     return st ? st->teb : NULL;
 }
 void *rtl_peb(void) { return g_peb; }
+
