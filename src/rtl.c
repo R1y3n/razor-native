@@ -158,3 +158,4 @@ void rtl_init_thread(void)
             if (!g_threads[i].tid) { st = &g_threads[i]; break; }
         }
     }
+    if (!st) abort();
