@@ -149,3 +149,4 @@ DWORD rtl_get_last_error(void)
 }
 
 void rtl_init_thread(void)
+{
