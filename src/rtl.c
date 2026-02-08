@@ -166,3 +166,4 @@ void rtl_init_thread(void)
     if (teb == MAP_FAILED) abort();
     memset(teb, 0, 4096);
 
+    memset(&ud, 0, sizeof(ud));
