@@ -161,3 +161,4 @@ void rtl_init_thread(void)
     if (!st) abort();
 
     st->glibc_fs = get_fs();
+    void *teb = mmap(NULL, 4096, PROT_READ | PROT_WRITE,
