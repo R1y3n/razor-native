@@ -190,3 +190,4 @@ void rtl_init_thread(void)
     teb32[0x30 / 4] = (DWORD)(uintptr_t)g_peb;          /* PEB */
 
     set_fs(st->game_fs);
+}
