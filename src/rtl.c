@@ -180,3 +180,4 @@ void rtl_init_thread(void)
     st->game_fs = (unsigned short)((ud.entry_number << 3) | 3);
     st->teb = teb;
     st->tid = tid;
+
