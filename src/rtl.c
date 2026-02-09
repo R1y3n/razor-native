@@ -191,3 +191,4 @@ void rtl_init_thread(void)
 
     set_fs(st->game_fs);
 }
+
