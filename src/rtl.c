@@ -212,3 +212,4 @@ void rtl_init_process(void)
 static int ci_equal(const char *a, const char *b)
 {
     while (*a && *b) {
+        if (tolower((unsigned char)*a) != tolower((unsigned char)*b)) return 0;
