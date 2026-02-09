@@ -183,3 +183,5 @@ void rtl_init_thread(void)
 
     /* TEB fields the MSVC CRT looks at */
     DWORD *teb32 = (DWORD *)teb;
+    teb32[0x00 / 4] = 0xffffffff;                       /* SEH chain end */
+    teb32[0x18 / 4] = (DWORD)(uintptr_t)teb;            /* Self */
