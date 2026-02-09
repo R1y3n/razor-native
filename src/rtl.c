@@ -201,3 +201,4 @@ void rtl_init_process(void)
     memset(g_peb, 0, 4096);
     /* PEB */
     ((BYTE *)g_peb)[0x02] = 0;                                     /* BeingDebugged */
+    *(DWORD *)((char *)g_peb + 0x08) = 0x400000;                   /* ImageBaseAddress */
