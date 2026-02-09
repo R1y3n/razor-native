@@ -185,3 +185,4 @@ void rtl_init_thread(void)
     DWORD *teb32 = (DWORD *)teb;
     teb32[0x00 / 4] = 0xffffffff;                       /* SEH chain end */
     teb32[0x18 / 4] = (DWORD)(uintptr_t)teb;            /* Self */
+    teb32[0x20 / 4] = g_pid ? g_pid : getpid();         /* process id */
