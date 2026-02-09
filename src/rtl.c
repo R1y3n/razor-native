@@ -195,3 +195,4 @@ void rtl_init_thread(void)
 void rtl_init_process(void)
 {
     g_pid = getpid();
+    g_peb = mmap(NULL, 4096, PROT_READ | PROT_WRITE,
