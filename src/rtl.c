@@ -206,3 +206,4 @@ void rtl_init_process(void)
     *(DWORD *)((char *)g_peb + 0xa4) = 5;                          /* OSMajorVersion */
     *(DWORD *)((char *)g_peb + 0xa8) = 1;                          /* OSMinorVersion */
     rtl_init_thread();
+}
