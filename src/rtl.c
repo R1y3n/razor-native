@@ -208,3 +208,4 @@ void rtl_init_process(void)
     rtl_init_thread();
 }
 
+/* ---------------- path translation ---------------- */
