@@ -177,3 +177,5 @@ void rtl_init_thread(void)
         fprintf(stderr, "set_thread_area failed: %s\n", strerror(errno));
         abort();
     }
+    st->game_fs = (unsigned short)((ud.entry_number << 3) | 3);
+    st->teb = teb;
