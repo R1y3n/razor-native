@@ -211,3 +211,4 @@ void rtl_init_process(void)
 /* ---------------- path translation ---------------- */
 static int ci_equal(const char *a, const char *b)
 {
+    while (*a && *b) {
