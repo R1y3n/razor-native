@@ -203,3 +203,4 @@ void rtl_init_process(void)
     ((BYTE *)g_peb)[0x02] = 0;                                     /* BeingDebugged */
     *(DWORD *)((char *)g_peb + 0x08) = 0x400000;                   /* ImageBaseAddress */
     *(DWORD *)((char *)g_peb + 0x0c) = 0;                          /* Ldr */
+    *(DWORD *)((char *)g_peb + 0xa4) = 5;                          /* OSMajorVersion */
