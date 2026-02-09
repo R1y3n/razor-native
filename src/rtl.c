@@ -182,3 +182,4 @@ void rtl_init_thread(void)
     st->tid = tid;
 
     /* TEB fields the MSVC CRT looks at */
+    DWORD *teb32 = (DWORD *)teb;
