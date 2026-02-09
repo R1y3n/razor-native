@@ -198,3 +198,5 @@ void rtl_init_process(void)
     g_peb = mmap(NULL, 4096, PROT_READ | PROT_WRITE,
                  MAP_PRIVATE | MAP_ANONYMOUS, -1, 0);
     if (g_peb == MAP_FAILED) abort();
+    memset(g_peb, 0, 4096);
+    /* PEB */
