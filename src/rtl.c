@@ -200,3 +200,4 @@ void rtl_init_process(void)
     if (g_peb == MAP_FAILED) abort();
     memset(g_peb, 0, 4096);
     /* PEB */
+    ((BYTE *)g_peb)[0x02] = 0;                                     /* BeingDebugged */
