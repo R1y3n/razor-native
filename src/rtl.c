@@ -233,3 +233,4 @@ static char *match_component(const char *dir, const char *name)
     }
     closedir(d);
     return result;
+}
