@@ -228,3 +228,4 @@ static char *match_component(const char *dir, const char *name)
     while ((de = readdir(d)) != NULL) {
         if (ci_equal(de->d_name, name)) {
             result = strdup(de->d_name);
+            break;
