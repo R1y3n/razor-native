@@ -237,3 +237,4 @@ static char *match_component(const char *dir, const char *name)
 
 /*
  * Convert a Windows path into a host path.  Wine-style "Z:\mnt\..." paths are
+ * absolute host paths; "C:\..." is redirected into a sandbox directory;
