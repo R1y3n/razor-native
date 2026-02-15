@@ -246,3 +246,5 @@ char *win_path(const char *path)
     char *in = strdup(path);
     for (char *p = in; *p; p++) if (*p == '\\') *p = '/';
 
+    char *out;
+    if (isalpha((unsigned char)in[0]) && in[1] == ':') {
