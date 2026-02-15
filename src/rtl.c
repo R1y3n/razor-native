@@ -230,3 +230,5 @@ static char *match_component(const char *dir, const char *name)
             result = strdup(de->d_name);
             break;
         }
+    }
+    closedir(d);
