@@ -214,3 +214,5 @@ static int ci_equal(const char *a, const char *b)
     while (*a && *b) {
         if (tolower((unsigned char)*a) != tolower((unsigned char)*b)) return 0;
         a++; b++;
+    }
+    return *a == *b;
