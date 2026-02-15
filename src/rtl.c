@@ -243,3 +243,4 @@ static char *match_component(const char *dir, const char *name)
 char *win_path(const char *path)
 {
     if (!path) return NULL;
+    char *in = strdup(path);
