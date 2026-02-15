@@ -240,3 +240,5 @@ static char *match_component(const char *dir, const char *name)
  * absolute host paths; "C:\..." is redirected into a sandbox directory;
  * everything else is relative to the process CWD (the Bin directory).
  */
+char *win_path(const char *path)
+{
