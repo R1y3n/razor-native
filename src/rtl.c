@@ -219,3 +219,5 @@ static int ci_equal(const char *a, const char *b)
 }
 
 /* Find a directory entry matching 'name' case-insensitively. */
+static char *match_component(const char *dir, const char *name)
+{
