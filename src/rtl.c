@@ -218,3 +218,4 @@ static int ci_equal(const char *a, const char *b)
     return *a == *b;
 }
 
+/* Find a directory entry matching 'name' case-insensitively. */
