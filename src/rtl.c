@@ -216,3 +216,4 @@ static int ci_equal(const char *a, const char *b)
         a++; b++;
     }
     return *a == *b;
+}
