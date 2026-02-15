@@ -222,3 +222,4 @@ static int ci_equal(const char *a, const char *b)
 static char *match_component(const char *dir, const char *name)
 {
     DIR *d = opendir(dir);
+    if (!d) return NULL;
