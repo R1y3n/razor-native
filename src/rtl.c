@@ -225,3 +225,5 @@ static char *match_component(const char *dir, const char *name)
     if (!d) return NULL;
     struct dirent *de;
     char *result = NULL;
+    while ((de = readdir(d)) != NULL) {
+        if (ci_equal(de->d_name, name)) {
