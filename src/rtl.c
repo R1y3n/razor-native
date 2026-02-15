@@ -249,3 +249,4 @@ char *win_path(const char *path)
     char *out;
     if (isalpha((unsigned char)in[0]) && in[1] == ':') {
         char drive = tolower((unsigned char)in[0]);
+        const char *rest = in + 2;
