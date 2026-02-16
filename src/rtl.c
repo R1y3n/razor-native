@@ -255,3 +255,4 @@ char *win_path(const char *path)
             /* Z: is the host filesystem root (Wine convention) */
             asprintf(&out, "/%s", rest);
         } else if (drive == 'c') {
+            asprintf(&out, "%s/sandbox/c/%s", g_game_dir, rest);
