@@ -280,3 +280,4 @@ char *win_path(const char *path)
         }
     }
 
+    /* Resolve every component case-insensitively; the game's data files are
