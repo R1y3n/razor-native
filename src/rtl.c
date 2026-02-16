@@ -263,3 +263,4 @@ char *win_path(const char *path)
         out = strdup(in);
     }
     free(in);
+
