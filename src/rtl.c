@@ -284,3 +284,4 @@ char *win_path(const char *path)
      * referenced with mixed case from inside the .fun archives. */
     if (!strchr(out, '/') || access(out, F_OK) == 0) return out;
 
+    char *resolved = malloc(strlen(out) + 2);
