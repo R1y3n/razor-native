@@ -270,3 +270,4 @@ char *win_path(const char *path)
      * fall back when the Bin-relative path does not exist. */
     if (out && out[0] != '/' && access(out, F_OK) != 0) {
         char *alt;
+        if (asprintf(&alt, "%s/Data/%s", g_game_dir, out) >= 0) {
