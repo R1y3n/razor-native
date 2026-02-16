@@ -253,3 +253,4 @@ char *win_path(const char *path)
         while (*rest == '/') rest++;
         if (drive == 'z') {
             /* Z: is the host filesystem root (Wine convention) */
+            asprintf(&out, "/%s", rest);
