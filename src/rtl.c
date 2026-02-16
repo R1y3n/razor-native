@@ -271,3 +271,4 @@ char *win_path(const char *path)
     if (out && out[0] != '/' && access(out, F_OK) != 0) {
         char *alt;
         if (asprintf(&alt, "%s/Data/%s", g_game_dir, out) >= 0) {
+            if (access(alt, F_OK) == 0) {
