@@ -274,3 +274,4 @@ char *win_path(const char *path)
             if (access(alt, F_OK) == 0) {
                 free(out);
                 out = alt;
+            } else {
