@@ -259,3 +259,4 @@ char *win_path(const char *path)
         } else {
             asprintf(&out, "%s/%s", g_bin_dir, rest);
         }
+    } else {
