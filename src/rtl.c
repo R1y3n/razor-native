@@ -275,3 +275,4 @@ char *win_path(const char *path)
                 free(out);
                 out = alt;
             } else {
+                free(alt);
