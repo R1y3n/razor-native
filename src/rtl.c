@@ -256,3 +256,5 @@ char *win_path(const char *path)
             asprintf(&out, "/%s", rest);
         } else if (drive == 'c') {
             asprintf(&out, "%s/sandbox/c/%s", g_game_dir, rest);
+        } else {
+            asprintf(&out, "%s/%s", g_bin_dir, rest);
