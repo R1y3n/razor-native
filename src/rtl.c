@@ -251,3 +251,5 @@ char *win_path(const char *path)
         char drive = tolower((unsigned char)in[0]);
         const char *rest = in + 2;
         while (*rest == '/') rest++;
+        if (drive == 'z') {
+            /* Z: is the host filesystem root (Wine convention) */
