@@ -269,3 +269,4 @@ char *win_path(const char *path)
      * Other assets already arrive with an explicit "..\Data\" prefix, so only
      * fall back when the Bin-relative path does not exist. */
     if (out && out[0] != '/' && access(out, F_OK) != 0) {
+        char *alt;
