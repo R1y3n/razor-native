@@ -260,3 +260,4 @@ char *win_path(const char *path)
             asprintf(&out, "%s/%s", g_bin_dir, rest);
         }
     } else {
+        out = strdup(in);
