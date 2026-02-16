@@ -287,3 +287,4 @@ char *win_path(const char *path)
     char *resolved = malloc(strlen(out) + 2);
     strcpy(resolved, out[0] == '/' ? "/" : ".");
     char *cur = out;
+    if (out[0] == '/') cur++;
