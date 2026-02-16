@@ -264,3 +264,4 @@ char *win_path(const char *path)
     }
     free(in);
 
+    /* The sound and config code uses paths relative to the data directory
