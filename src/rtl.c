@@ -265,3 +265,4 @@ char *win_path(const char *path)
     free(in);
 
     /* The sound and config code uses paths relative to the data directory
+     * ("Cfg\sound.cfg", "Music\menu101.wav") while the process CWD is Bin.
