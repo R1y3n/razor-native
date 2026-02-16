@@ -267,3 +267,5 @@ char *win_path(const char *path)
     /* The sound and config code uses paths relative to the data directory
      * ("Cfg\sound.cfg", "Music\menu101.wav") while the process CWD is Bin.
      * Other assets already arrive with an explicit "..\Data\" prefix, so only
+     * fall back when the Bin-relative path does not exist. */
+    if (out && out[0] != '/' && access(out, F_OK) != 0) {
