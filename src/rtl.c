@@ -290,3 +290,4 @@ char *win_path(const char *path)
     if (out[0] == '/') cur++;
     while (*cur) {
         char *slash = strchr(cur, '/');
+        size_t n = slash ? (size_t)(slash - cur) : strlen(cur);
