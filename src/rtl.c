@@ -305,3 +305,4 @@ char *win_path(const char *path)
                     snprintf(next, sizeof(next), "%s/%s", resolved, m);
                     free(m);
                 }
+            }
