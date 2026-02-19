@@ -306,3 +306,4 @@ char *win_path(const char *path)
                     free(m);
                 }
             }
+            strcpy(resolved, next);
