@@ -312,3 +312,4 @@ char *win_path(const char *path)
         cur = slash + 1;
     }
     free(out);
+    return resolved;
