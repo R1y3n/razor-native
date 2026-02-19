@@ -314,3 +314,5 @@ char *win_path(const char *path)
     free(out);
     return resolved;
 }
+
+/* ---------------- clock helpers ---------------- */
