@@ -296,3 +296,4 @@ char *win_path(const char *path)
         } else if (n == 2 && cur[0] == '.' && cur[1] == '.') {
             strcat(resolved, "/..");
         } else {
+            char comp[PATH_MAX], next[PATH_MAX];
