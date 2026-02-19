@@ -297,3 +297,4 @@ char *win_path(const char *path)
             strcat(resolved, "/..");
         } else {
             char comp[PATH_MAX], next[PATH_MAX];
+            snprintf(comp, sizeof(comp), "%.*s", (int)n, cur);
