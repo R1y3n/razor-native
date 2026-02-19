@@ -311,3 +311,4 @@ char *win_path(const char *path)
         if (!slash) break;
         cur = slash + 1;
     }
+    free(out);
