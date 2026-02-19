@@ -309,3 +309,5 @@ char *win_path(const char *path)
             strcpy(resolved, next);
         }
         if (!slash) break;
+        cur = slash + 1;
+    }
