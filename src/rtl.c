@@ -318,3 +318,4 @@ char *win_path(const char *path)
 /* ---------------- clock helpers ---------------- */
 DWORD shim_tick_count(void)
 {
+    struct timespec ts;
