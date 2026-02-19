@@ -324,3 +324,5 @@ DWORD shim_tick_count(void)
 }
 
 void shim_sleep_ms(DWORD ms)
+{
+    struct timespec ts = { ms / 1000, (long)(ms % 1000) * 1000000L };
