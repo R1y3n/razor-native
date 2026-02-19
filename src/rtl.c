@@ -301,3 +301,4 @@ char *win_path(const char *path)
             snprintf(next, sizeof(next), "%s/%s", resolved, comp);
             if (access(next, F_OK) != 0) {
                 char *m = match_component(resolved, comp);
+                if (m) {
