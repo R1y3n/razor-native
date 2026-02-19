@@ -323,3 +323,4 @@ DWORD shim_tick_count(void)
     return (DWORD)((int64_t)ts.tv_sec * 1000 + ts.tv_nsec / 1000000);
 }
 
+void shim_sleep_ms(DWORD ms)
