@@ -307,3 +307,4 @@ char *win_path(const char *path)
                 }
             }
             strcpy(resolved, next);
+        }
