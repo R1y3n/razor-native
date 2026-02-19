@@ -322,3 +322,4 @@ DWORD shim_tick_count(void)
     clock_gettime(CLOCK_MONOTONIC, &ts);
     return (DWORD)((int64_t)ts.tv_sec * 1000 + ts.tv_nsec / 1000000);
 }
+
