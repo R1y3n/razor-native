@@ -292,3 +292,4 @@ char *win_path(const char *path)
         char *slash = strchr(cur, '/');
         size_t n = slash ? (size_t)(slash - cur) : strlen(cur);
         if (n == 0 || (n == 1 && cur[0] == '.')) {
+            /* nothing to do */
