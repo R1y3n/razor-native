@@ -295,3 +295,4 @@ char *win_path(const char *path)
             /* nothing to do */
         } else if (n == 2 && cur[0] == '.' && cur[1] == '.') {
             strcat(resolved, "/..");
+        } else {
