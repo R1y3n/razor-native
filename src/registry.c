@@ -17,3 +17,4 @@ typedef struct module {
     char name[64];
     HMODULE handle;
     struct module *next;
+} module_t;
