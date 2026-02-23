@@ -42,3 +42,5 @@ void registry_init(void)
         m->next = modules;
         modules = m;
     }
+}
+
