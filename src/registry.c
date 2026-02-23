@@ -3,3 +3,4 @@
 #include <ctype.h>
 
 typedef struct entry {
+    char dll[64];
