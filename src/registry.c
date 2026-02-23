@@ -31,3 +31,5 @@ void registry_init(void)
     /* dll names used by the game; handles are stable fake module handles */
     const char *names[] = {
         "kernel32.dll", "user32.dll", "gdi32.dll", "advapi32.dll",
+        "ole32.dll", "winmm.dll", "ws2_32.dll", "ddraw.dll",
+        "d3d8.dll", "dinput8.dll", "dsound.dll"
