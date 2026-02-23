@@ -25,3 +25,4 @@ static void lower(char *s)
 {
     for (; *s; s++) *s = (char)tolower((unsigned char)*s);
 }
+
