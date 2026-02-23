@@ -2,3 +2,4 @@
 #include "shim.h"
 #include <ctype.h>
 
+typedef struct entry {
