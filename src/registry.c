@@ -5,3 +5,5 @@
 typedef struct entry {
     char dll[64];
     char name[128];
+    DWORD ordinal;
+    int by_ordinal;
