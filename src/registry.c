@@ -7,3 +7,4 @@ typedef struct entry {
     char name[128];
     DWORD ordinal;
     int by_ordinal;
+    shim_fn_t fn;
