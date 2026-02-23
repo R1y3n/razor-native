@@ -9,3 +9,4 @@ typedef struct entry {
     int by_ordinal;
     shim_fn_t fn;
     struct entry *next;
+} entry_t;
