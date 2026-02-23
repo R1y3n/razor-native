@@ -28,3 +28,4 @@ static void lower(char *s)
 
 void registry_init(void)
 {
+    /* dll names used by the game; handles are stable fake module handles */
