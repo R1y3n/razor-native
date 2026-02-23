@@ -18,3 +18,4 @@ typedef struct module {
     HMODULE handle;
     struct module *next;
 } module_t;
+static module_t *modules = NULL;
