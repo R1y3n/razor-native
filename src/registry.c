@@ -36,3 +36,5 @@ void registry_init(void)
     };
     for (unsigned i = 0; i < sizeof(names) / sizeof(names[0]); i++) {
         module_t *m = calloc(1, sizeof(*m));
+        strcpy(m->name, names[i]);
+        m->handle = next_handle;
