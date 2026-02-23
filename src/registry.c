@@ -13,3 +13,4 @@ typedef struct entry {
 
 static entry_t *head = NULL;
 
+typedef struct module {
