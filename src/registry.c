@@ -34,3 +34,4 @@ void registry_init(void)
         "ole32.dll", "winmm.dll", "ws2_32.dll", "ddraw.dll",
         "d3d8.dll", "dinput8.dll", "dsound.dll"
     };
+    for (unsigned i = 0; i < sizeof(names) / sizeof(names[0]); i++) {
