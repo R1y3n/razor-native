@@ -24,3 +24,4 @@ static HMODULE next_handle = (HMODULE)(uintptr_t)0x1000;
 static void lower(char *s)
 {
     for (; *s; s++) *s = (char)tolower((unsigned char)*s);
+}
