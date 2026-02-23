@@ -35,3 +35,4 @@ void registry_init(void)
         "d3d8.dll", "dinput8.dll", "dsound.dll"
     };
     for (unsigned i = 0; i < sizeof(names) / sizeof(names[0]); i++) {
+        module_t *m = calloc(1, sizeof(*m));
