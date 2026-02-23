@@ -21,3 +21,5 @@ typedef struct module {
 static module_t *modules = NULL;
 static HMODULE next_handle = (HMODULE)(uintptr_t)0x1000;
 
+static void lower(char *s)
+{
