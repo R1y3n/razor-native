@@ -39,3 +39,4 @@ void registry_init(void)
         strcpy(m->name, names[i]);
         m->handle = next_handle;
         next_handle = (HMODULE)((uintptr_t)next_handle + 0x10);
+        m->next = modules;
