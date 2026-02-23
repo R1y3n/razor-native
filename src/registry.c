@@ -10,3 +10,5 @@ typedef struct entry {
     shim_fn_t fn;
     struct entry *next;
 } entry_t;
+
+static entry_t *head = NULL;
