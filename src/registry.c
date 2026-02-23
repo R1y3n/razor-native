@@ -19,3 +19,4 @@ typedef struct module {
     struct module *next;
 } module_t;
 static module_t *modules = NULL;
+static HMODULE next_handle = (HMODULE)(uintptr_t)0x1000;
