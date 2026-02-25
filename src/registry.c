@@ -97,3 +97,4 @@ HMODULE registry_module(const char *dll)
     lower(d);
     for (module_t *m = modules; m; m = m->next)
         if (!strcmp(m->name, d)) return m->handle;
+    return NULL;
