@@ -101,3 +101,4 @@ HMODULE registry_module(const char *dll)
 }
 
 const char *registry_module_name(HMODULE mod)
+{
