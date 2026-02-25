@@ -72,3 +72,4 @@ shim_fn_t registry_find(const char *dll, const char *name)
     char d[64], n[128];
     snprintf(d, sizeof(d), "%s", dll ? dll : "");
     snprintf(n, sizeof(n), "%s", name ? name : "");
+    lower(d); lower(n);
