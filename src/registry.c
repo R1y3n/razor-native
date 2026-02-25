@@ -94,3 +94,5 @@ HMODULE registry_module(const char *dll)
 {
     char d[64];
     snprintf(d, sizeof(d), "%s", dll ? dll : "");
+    lower(d);
+    for (module_t *m = modules; m; m = m->next)
