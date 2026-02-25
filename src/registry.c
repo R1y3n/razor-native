@@ -78,3 +78,5 @@ shim_fn_t registry_find(const char *dll, const char *name)
             return e->fn;
     return NULL;
 }
+
+shim_fn_t registry_find_ordinal(const char *dll, DWORD ord)
