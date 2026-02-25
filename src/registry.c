@@ -83,3 +83,4 @@ shim_fn_t registry_find_ordinal(const char *dll, DWORD ord)
 {
     char d[64];
     snprintf(d, sizeof(d), "%s", dll ? dll : "");
+    lower(d);
