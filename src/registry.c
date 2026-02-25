@@ -61,3 +61,4 @@ void registry_add_ordinal(const char *dll, DWORD ord, shim_fn_t fn)
     snprintf(e->dll, sizeof(e->dll), "%s", dll);
     lower(e->dll);
     e->ordinal = ord;
+    e->by_ordinal = 1;
