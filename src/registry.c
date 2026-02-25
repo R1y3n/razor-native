@@ -49,3 +49,4 @@ void registry_add(const char *dll, const char *name, shim_fn_t fn)
     entry_t *e = calloc(1, sizeof(*e));
     snprintf(e->dll, sizeof(e->dll), "%s", dll);
     snprintf(e->name, sizeof(e->name), "%s", name);
+    lower(e->dll); lower(e->name);
