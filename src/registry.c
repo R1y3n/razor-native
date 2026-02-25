@@ -99,3 +99,5 @@ HMODULE registry_module(const char *dll)
         if (!strcmp(m->name, d)) return m->handle;
     return NULL;
 }
+
+const char *registry_module_name(HMODULE mod)
