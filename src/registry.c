@@ -66,3 +66,4 @@ void registry_add_ordinal(const char *dll, DWORD ord, shim_fn_t fn)
     e->next = head;
     head = e;
 }
+
