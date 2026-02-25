@@ -67,3 +67,4 @@ void registry_add_ordinal(const char *dll, DWORD ord, shim_fn_t fn)
     head = e;
 }
 
+shim_fn_t registry_find(const char *dll, const char *name)
