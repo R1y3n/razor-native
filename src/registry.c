@@ -77,3 +77,4 @@ shim_fn_t registry_find(const char *dll, const char *name)
         if (!e->by_ordinal && !strcmp(e->dll, d) && !strcmp(e->name, n))
             return e->fn;
     return NULL;
+}
