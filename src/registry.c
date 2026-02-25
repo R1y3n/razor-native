@@ -45,3 +45,4 @@ void registry_init(void)
 }
 
 void registry_add(const char *dll, const char *name, shim_fn_t fn)
+{
