@@ -50,3 +50,4 @@ void registry_add(const char *dll, const char *name, shim_fn_t fn)
     snprintf(e->dll, sizeof(e->dll), "%s", dll);
     snprintf(e->name, sizeof(e->name), "%s", name);
     lower(e->dll); lower(e->name);
+    e->fn = fn;
