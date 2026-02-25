@@ -52,3 +52,5 @@ void registry_add(const char *dll, const char *name, shim_fn_t fn)
     lower(e->dll); lower(e->name);
     e->fn = fn;
     e->next = head;
+    head = e;
+}
