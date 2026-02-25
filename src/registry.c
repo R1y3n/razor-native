@@ -54,3 +54,4 @@ void registry_add(const char *dll, const char *name, shim_fn_t fn)
     e->next = head;
     head = e;
 }
+
