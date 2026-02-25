@@ -46,3 +46,4 @@ void registry_init(void)
 
 void registry_add(const char *dll, const char *name, shim_fn_t fn)
 {
+    entry_t *e = calloc(1, sizeof(*e));
