@@ -68,3 +68,5 @@ void registry_add_ordinal(const char *dll, DWORD ord, shim_fn_t fn)
 }
 
 shim_fn_t registry_find(const char *dll, const char *name)
+{
+    char d[64], n[128];
