@@ -102,3 +102,4 @@ HMODULE registry_module(const char *dll)
 
 const char *registry_module_name(HMODULE mod)
 {
+    for (module_t *m = modules; m; m = m->next)
