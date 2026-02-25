@@ -87,3 +87,4 @@ shim_fn_t registry_find_ordinal(const char *dll, DWORD ord)
     for (entry_t *e = head; e; e = e->next)
         if (e->by_ordinal && e->ordinal == ord && !strcmp(e->dll, d))
             return e->fn;
+    return NULL;
