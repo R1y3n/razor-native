@@ -12,3 +12,5 @@
 #include <time.h>
 #include <ctype.h>
 #include <errno.h>
+#include <fnmatch.h>
+#include <limits.h>
