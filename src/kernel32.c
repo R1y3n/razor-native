@@ -37,3 +37,4 @@ typedef struct {
     CHAR cAlternateFileName[14];
 } WIN32_FIND_DATAA;
 
+typedef struct {
