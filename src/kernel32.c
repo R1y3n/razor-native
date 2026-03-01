@@ -18,3 +18,5 @@
 #include <sys/syscall.h>
 #include <sys/sysinfo.h>
 
+#define STD_INPUT_HANDLE_V (-10)
+typedef DWORD LCID;
