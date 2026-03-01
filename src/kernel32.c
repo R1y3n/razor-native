@@ -20,3 +20,4 @@
 
 #define STD_INPUT_HANDLE_V (-10)
 typedef DWORD LCID;
+
