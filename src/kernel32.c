@@ -15,3 +15,4 @@
 #include <fnmatch.h>
 #include <limits.h>
 #include <wchar.h>
+#include <sys/syscall.h>
