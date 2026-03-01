@@ -38,3 +38,4 @@ typedef struct {
 } WIN32_FIND_DATAA;
 
 typedef struct {
+    DWORD dwSize, dwVersion, dwRevision;
