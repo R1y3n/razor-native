@@ -26,3 +26,4 @@ static int wstrlen16(const WCHAR *s) { int n = 0; while (s[n]) n++; return n; }
 /* ---------------- Win32 structures ---------------- */
 typedef struct {
     DWORD dwLowDateTime, dwHighDateTime;
+} FT;
