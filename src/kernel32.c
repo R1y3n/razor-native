@@ -28,3 +28,5 @@ typedef struct {
     DWORD dwLowDateTime, dwHighDateTime;
 } FT;
 
+typedef struct {
+    DWORD dwFileAttributes;
