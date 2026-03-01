@@ -32,3 +32,4 @@ typedef struct {
     DWORD dwFileAttributes;
     FT ftCreationTime, ftLastAccessTime, ftLastWriteTime;
     DWORD nFileSizeHigh, nFileSizeLow;
+    DWORD dwReserved0, dwReserved1;
