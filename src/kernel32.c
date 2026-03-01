@@ -21,3 +21,4 @@
 #define STD_INPUT_HANDLE_V (-10)
 typedef DWORD LCID;
 
+static int wstrlen16(const WCHAR *s) { int n = 0; while (s[n]) n++; return n; }
