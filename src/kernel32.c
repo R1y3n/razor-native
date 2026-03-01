@@ -30,3 +30,4 @@ typedef struct {
 
 typedef struct {
     DWORD dwFileAttributes;
+    FT ftCreationTime, ftLastAccessTime, ftLastWriteTime;
