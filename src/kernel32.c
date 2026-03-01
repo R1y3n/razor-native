@@ -14,3 +14,4 @@
 #include <errno.h>
 #include <fnmatch.h>
 #include <limits.h>
+#include <wchar.h>
