@@ -16,3 +16,4 @@
 #include <limits.h>
 #include <wchar.h>
 #include <sys/syscall.h>
+#include <sys/sysinfo.h>
