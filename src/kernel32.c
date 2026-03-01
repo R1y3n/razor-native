@@ -1,2 +1,3 @@
 /* Win32 KERNEL32 shims implemented on top of the native 32-bit C library. */
 #define _GNU_SOURCE
+#include "shim.h"
