@@ -41,3 +41,4 @@ typedef struct {
     DWORD dwSize, dwVersion, dwRevision;
     CHAR szCSDVersion[128];
 } OSVERSIONINFOA;
+
