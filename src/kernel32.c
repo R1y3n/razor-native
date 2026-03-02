@@ -62,3 +62,4 @@ typedef struct {
 
 typedef struct {
     DWORD cb;
+    char *lpReserved, *lpDesktop, *lpTitle;
