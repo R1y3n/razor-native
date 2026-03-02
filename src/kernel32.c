@@ -69,3 +69,4 @@ typedef struct {
     BYTE *lpReserved2;
     HANDLE hStdInput, hStdOutput, hStdError;
 } STARTUPINFOA;
+
