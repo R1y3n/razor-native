@@ -91,3 +91,5 @@ typedef struct {
 
 #define WAIT_OBJECT_0 0
 #define WAIT_TIMEOUT 258
+#define WAIT_FAILED ((DWORD)-1)
+
