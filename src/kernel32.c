@@ -88,3 +88,4 @@ typedef struct {
 #define FILE_TYPE_DISK 1
 #define FILE_TYPE_CHAR 2
 #define FILE_TYPE_PIPE 3
+
