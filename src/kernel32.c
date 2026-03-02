@@ -64,3 +64,4 @@ typedef struct {
     DWORD cb;
     char *lpReserved, *lpDesktop, *lpTitle;
     DWORD dwX, dwY, dwXSize, dwYSize;
+    DWORD dwXCountChars, dwYCountChars, dwFillAttribute, dwFlags;
