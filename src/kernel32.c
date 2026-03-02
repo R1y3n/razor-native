@@ -42,3 +42,4 @@ typedef struct {
     CHAR szCSDVersion[128];
 } OSVERSIONINFOA;
 
+typedef struct {
