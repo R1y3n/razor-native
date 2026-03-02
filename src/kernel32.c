@@ -57,3 +57,4 @@ typedef struct {
     LONG bias;
     WCHAR standardName[32], daylightName[32];
     SYSTEMTIME standardDate, daylightDate;
+    LONG daylightBias;
