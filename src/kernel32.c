@@ -89,3 +89,4 @@ typedef struct {
 #define FILE_TYPE_CHAR 2
 #define FILE_TYPE_PIPE 3
 
+#define WAIT_OBJECT_0 0
