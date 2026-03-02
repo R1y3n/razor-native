@@ -51,3 +51,4 @@ typedef struct {
 typedef struct {
     DWORD dwSize, dwTimeFormat, dwTimeZone;
     CHAR szTimeFormat[80];
+} TIMEFORMATINFO;
