@@ -96,3 +96,5 @@ typedef struct {
 #define MEM_COMMIT 0x1000
 #define MEM_RESERVE 0x2000
 #define MEM_RELEASE 0x8000
+#define PAGE_READWRITE 0x04
+
