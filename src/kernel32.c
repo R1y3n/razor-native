@@ -49,3 +49,5 @@ typedef struct {
 } MEMORYSTATUS;
 
 typedef struct {
+    DWORD dwSize, dwTimeFormat, dwTimeZone;
+    CHAR szTimeFormat[80];
