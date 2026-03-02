@@ -70,3 +70,5 @@ typedef struct {
     HANDLE hStdInput, hStdOutput, hStdError;
 } STARTUPINFOA;
 
+#define ERROR_SUCCESS 0
+#define ERROR_FILE_NOT_FOUND 2
