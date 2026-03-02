@@ -47,3 +47,4 @@ typedef struct {
     DWORD dwTotalPhys, dwAvailPhys, dwTotalPageFile, dwAvailPageFile;
     DWORD dwTotalVirtual, dwAvailVirtual;
 } MEMORYSTATUS;
+
