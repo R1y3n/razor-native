@@ -81,3 +81,5 @@ typedef struct {
 #define ERROR_INSUFFICIENT_BUFFER 122
 
 #define INVALID_SET_FILE_POINTER ((DWORD)-1)
+#define FILE_BEGIN 0
+#define FILE_CURRENT 1
