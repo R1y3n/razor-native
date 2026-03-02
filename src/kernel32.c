@@ -58,3 +58,4 @@ typedef struct {
     WCHAR standardName[32], daylightName[32];
     SYSTEMTIME standardDate, daylightDate;
     LONG daylightBias;
+} TIME_ZONE_INFORMATION;
