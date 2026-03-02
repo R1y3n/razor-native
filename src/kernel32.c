@@ -53,3 +53,4 @@ typedef struct {
     CHAR szTimeFormat[80];
 } TIMEFORMATINFO;
 
+typedef struct {
