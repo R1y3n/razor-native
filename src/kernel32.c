@@ -84,3 +84,4 @@ typedef struct {
 #define FILE_BEGIN 0
 #define FILE_CURRENT 1
 #define FILE_END 2
+#define FILE_TYPE_UNKNOWN 0
