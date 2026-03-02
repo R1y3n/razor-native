@@ -98,3 +98,4 @@ typedef struct {
 #define MEM_RELEASE 0x8000
 #define PAGE_READWRITE 0x04
 
+#define CP_ACP 0
