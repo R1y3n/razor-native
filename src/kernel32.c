@@ -54,3 +54,5 @@ typedef struct {
 } TIMEFORMATINFO;
 
 typedef struct {
+    LONG bias;
+    WCHAR standardName[32], daylightName[32];
