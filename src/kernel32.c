@@ -59,3 +59,4 @@ typedef struct {
     SYSTEMTIME standardDate, daylightDate;
     LONG daylightBias;
 } TIME_ZONE_INFORMATION;
+
