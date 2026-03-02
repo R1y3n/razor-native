@@ -43,3 +43,4 @@ typedef struct {
 } OSVERSIONINFOA;
 
 typedef struct {
+    DWORD dwLength, dwMemoryLoad;
