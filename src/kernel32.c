@@ -48,3 +48,4 @@ typedef struct {
     DWORD dwTotalVirtual, dwAvailVirtual;
 } MEMORYSTATUS;
 
+typedef struct {
