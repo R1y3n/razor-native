@@ -67,3 +67,4 @@ typedef struct {
     DWORD dwXCountChars, dwYCountChars, dwFillAttribute, dwFlags;
     WORD wShowWindow, cbReserved2;
     BYTE *lpReserved2;
+    HANDLE hStdInput, hStdOutput, hStdError;
