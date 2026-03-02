@@ -68,3 +68,4 @@ typedef struct {
     WORD wShowWindow, cbReserved2;
     BYTE *lpReserved2;
     HANDLE hStdInput, hStdOutput, hStdError;
+} STARTUPINFOA;
