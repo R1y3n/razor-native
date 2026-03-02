@@ -60,3 +60,5 @@ typedef struct {
     LONG daylightBias;
 } TIME_ZONE_INFORMATION;
 
+typedef struct {
+    DWORD cb;
