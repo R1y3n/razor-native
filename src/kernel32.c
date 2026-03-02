@@ -65,3 +65,5 @@ typedef struct {
     char *lpReserved, *lpDesktop, *lpTitle;
     DWORD dwX, dwY, dwXSize, dwYSize;
     DWORD dwXCountChars, dwYCountChars, dwFillAttribute, dwFlags;
+    WORD wShowWindow, cbReserved2;
+    BYTE *lpReserved2;
