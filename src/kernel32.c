@@ -120,3 +120,4 @@ typedef struct {
 #define MAX_FILES 256
 static file_obj *files[MAX_FILES];
 
+typedef struct find_ctx {
