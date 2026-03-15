@@ -109,3 +109,4 @@ void kernel32_set_command_line(const char *s);
 
 typedef struct { DWORD index; void *ptr; size_t size; } heap_block;
 typedef struct valloc_block { void *base; size_t size; struct valloc_block *next; } valloc_block;
+static heap_block *heaps = NULL;
