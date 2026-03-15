@@ -122,3 +122,4 @@ static file_obj *files[MAX_FILES];
 
 typedef struct find_ctx {
     DIR *dir;
+    char base[PATH_MAX];
