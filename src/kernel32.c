@@ -138,3 +138,5 @@ typedef struct wait_obj {
     int manual;
     int owner;              /* for mutexes: pthread_t-ish token */
     DWORD owner_tid;
+    int recursion;
+    pthread_t thread;       /* for threads */
