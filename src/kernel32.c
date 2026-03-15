@@ -126,3 +126,4 @@ typedef struct find_ctx {
     char pattern[PATH_MAX];
     char next_name[260];
     int has_next;
+} find_ctx;
