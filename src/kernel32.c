@@ -104,3 +104,4 @@ typedef struct {
 
 /* ---------------- state ---------------- */
 static char g_cmdline[4096] = "Razor.exe";
+static WCHAR g_unicode_cmdline[4096];
