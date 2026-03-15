@@ -99,3 +99,4 @@ typedef struct {
 #define PAGE_READWRITE 0x04
 
 #define CP_ACP 0
+#define CP_OEMCP 1
