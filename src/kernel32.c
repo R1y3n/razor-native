@@ -117,3 +117,5 @@ typedef struct {
     int fd;
     char *path;
 } file_obj;
+#define MAX_FILES 256
+static file_obj *files[MAX_FILES];
