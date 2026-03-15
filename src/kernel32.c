@@ -111,3 +111,4 @@ typedef struct { DWORD index; void *ptr; size_t size; } heap_block;
 typedef struct valloc_block { void *base; size_t size; struct valloc_block *next; } valloc_block;
 static heap_block *heaps = NULL;
 static valloc_block *valocs = NULL;
+static pthread_mutex_t g_lock = PTHREAD_MUTEX_INITIALIZER;
