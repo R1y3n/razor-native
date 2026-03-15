@@ -132,3 +132,4 @@ typedef struct find_ctx {
 enum obj_kind { OBJ_EVENT, OBJ_MUTEX, OBJ_THREAD };
 typedef struct wait_obj {
     enum obj_kind kind;
+    pthread_mutex_t m;
