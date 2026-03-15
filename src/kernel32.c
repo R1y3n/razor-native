@@ -115,3 +115,4 @@ static pthread_mutex_t g_lock = PTHREAD_MUTEX_INITIALIZER;
 
 typedef struct {
     int fd;
+    char *path;
