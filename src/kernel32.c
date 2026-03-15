@@ -102,3 +102,5 @@ typedef struct {
 #define CP_OEMCP 1
 #define CP_UTF8 65001
 
+/* ---------------- state ---------------- */
+static char g_cmdline[4096] = "Razor.exe";
