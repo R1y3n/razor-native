@@ -137,3 +137,4 @@ typedef struct wait_obj {
     int signaled;
     int manual;
     int owner;              /* for mutexes: pthread_t-ish token */
+    DWORD owner_tid;
