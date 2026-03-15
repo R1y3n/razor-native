@@ -135,3 +135,4 @@ typedef struct wait_obj {
     pthread_mutex_t m;
     pthread_cond_t cv;
     int signaled;
+    int manual;
