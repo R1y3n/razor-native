@@ -128,3 +128,5 @@ typedef struct find_ctx {
     int has_next;
 } find_ctx;
 
+/* generic waitable objects */
+enum obj_kind { OBJ_EVENT, OBJ_MUTEX, OBJ_THREAD };
