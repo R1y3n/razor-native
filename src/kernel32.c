@@ -133,3 +133,5 @@ enum obj_kind { OBJ_EVENT, OBJ_MUTEX, OBJ_THREAD };
 typedef struct wait_obj {
     enum obj_kind kind;
     pthread_mutex_t m;
+    pthread_cond_t cv;
+    int signaled;
