@@ -112,3 +112,5 @@ typedef struct valloc_block { void *base; size_t size; struct valloc_block *next
 static heap_block *heaps = NULL;
 static valloc_block *valocs = NULL;
 static pthread_mutex_t g_lock = PTHREAD_MUTEX_INITIALIZER;
+
+typedef struct {
