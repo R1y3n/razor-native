@@ -114,3 +114,4 @@ static valloc_block *valocs = NULL;
 static pthread_mutex_t g_lock = PTHREAD_MUTEX_INITIALIZER;
 
 typedef struct {
+    int fd;
