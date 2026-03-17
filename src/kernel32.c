@@ -169,3 +169,4 @@ static file_obj *file_from_handle(HANDLE h)
 {
     intptr_t v = (intptr_t)h;
     if (v == -10) v = 0;
+    else if (v == -11) v = 1;
