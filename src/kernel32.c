@@ -148,3 +148,4 @@ typedef struct wait_obj {
 } wait_obj;
 static wait_obj *objects = NULL;
 
+typedef struct { pthread_mutex_t m; int inited; } cs_obj;
