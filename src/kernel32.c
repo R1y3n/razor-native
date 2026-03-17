@@ -170,3 +170,5 @@ static file_obj *file_from_handle(HANDLE h)
     intptr_t v = (intptr_t)h;
     if (v == -10) v = 0;
     else if (v == -11) v = 1;
+    else if (v == -12) v = 2;
+    else if (v >= 0 && v < MAX_FILES && files[v]) return files[v];
