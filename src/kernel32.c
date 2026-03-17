@@ -161,3 +161,4 @@ static void *tid_token(void) { return (void *)(uintptr_t)pthread_self(); }
 static wait_obj *obj_from_handle(HANDLE h)
 {
     uintptr_t v = (uintptr_t)h;
+    if (v < 0x10000) return NULL;
