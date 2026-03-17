@@ -165,3 +165,5 @@ static wait_obj *obj_from_handle(HANDLE h)
     return (wait_obj *)v;
 }
 
+static file_obj *file_from_handle(HANDLE h)
+{
