@@ -146,3 +146,4 @@ typedef struct wait_obj {
     int joined;
     struct wait_obj *next;
 } wait_obj;
+static wait_obj *objects = NULL;
