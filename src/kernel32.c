@@ -167,3 +167,4 @@ static wait_obj *obj_from_handle(HANDLE h)
 
 static file_obj *file_from_handle(HANDLE h)
 {
+    intptr_t v = (intptr_t)h;
