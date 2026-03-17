@@ -141,3 +141,4 @@ typedef struct wait_obj {
     int recursion;
     pthread_t thread;       /* for threads */
     void *proc;             /* game thread entry point */
+    void *param;            /* game thread parameter */
