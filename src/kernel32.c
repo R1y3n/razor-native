@@ -152,3 +152,4 @@ typedef struct { pthread_mutex_t m; int inited; } cs_obj;
 typedef struct cs_map { void *key; cs_obj cs; struct cs_map *next; } cs_map;
 static cs_map *css = NULL;
 
+static DWORD volatile g_tls_next = 0;
