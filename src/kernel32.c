@@ -164,3 +164,4 @@ static wait_obj *obj_from_handle(HANDLE h)
     if (v < 0x10000) return NULL;
     return (wait_obj *)v;
 }
+
