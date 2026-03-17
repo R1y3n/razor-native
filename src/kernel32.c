@@ -144,3 +144,5 @@ typedef struct wait_obj {
     void *param;            /* game thread parameter */
     DWORD exit_code;
     int joined;
+    struct wait_obj *next;
+} wait_obj;
