@@ -156,3 +156,4 @@ static DWORD volatile g_tls_next = 0;
 static __thread DWORD g_tls_slots[64];
 static DWORD (WINAPI *g_unhandled)(void *) = NULL;
 
+static void *tid_token(void) { return (void *)(uintptr_t)pthread_self(); }
