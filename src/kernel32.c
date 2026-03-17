@@ -140,3 +140,4 @@ typedef struct wait_obj {
     DWORD owner_tid;
     int recursion;
     pthread_t thread;       /* for threads */
+    void *proc;             /* game thread entry point */
