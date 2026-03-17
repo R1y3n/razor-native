@@ -158,3 +158,4 @@ static DWORD (WINAPI *g_unhandled)(void *) = NULL;
 
 static void *tid_token(void) { return (void *)(uintptr_t)pthread_self(); }
 
+static wait_obj *obj_from_handle(HANDLE h)
