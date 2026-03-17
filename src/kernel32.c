@@ -153,3 +153,4 @@ typedef struct cs_map { void *key; cs_obj cs; struct cs_map *next; } cs_map;
 static cs_map *css = NULL;
 
 static DWORD volatile g_tls_next = 0;
+static __thread DWORD g_tls_slots[64];
