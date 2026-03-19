@@ -227,3 +227,4 @@ static void *WINAPI HeapAlloc(HANDLE h, DWORD flags, size_t size)
     if (size == 0) size = 1;
     size_t total = (size + 15) & ~15u;
     DWORD *hdr = malloc(total + 16);
+    if (hdr) {
