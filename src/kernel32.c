@@ -180,3 +180,5 @@ static int handle_to_fd(HANDLE h)
     intptr_t v = (intptr_t)h;
     if (v == -10) return 0;
     if (v == -11) return 1;
+    if (v == -12) return 2;
+    file_obj *f = file_from_handle(h);
