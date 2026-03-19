@@ -228,3 +228,5 @@ static void *WINAPI HeapAlloc(HANDLE h, DWORD flags, size_t size)
     size_t total = (size + 15) & ~15u;
     DWORD *hdr = malloc(total + 16);
     if (hdr) {
+        hdr[0] = 0xcafebabe;
+        hdr[1] = (DWORD)total;
