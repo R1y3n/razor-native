@@ -186,3 +186,5 @@ static int handle_to_fd(HANDLE h)
 }
 
 static void FILETIME_from_time(FT *ft, time_t t)
+{
+    int64_t v = (int64_t)t * 10000000LL + 116444736000000000LL;
