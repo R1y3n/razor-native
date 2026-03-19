@@ -206,3 +206,4 @@ void kernel32_set_command_line(const char *s)
 /* ---------------- heap / virtual memory ---------------- */
 static HANDLE WINAPI HeapCreate(DWORD flags, size_t initial, size_t max)
 {
+    SHIM_ENTER();
