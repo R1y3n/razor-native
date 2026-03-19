@@ -193,3 +193,4 @@ static void FILETIME_from_time(FT *ft, time_t t)
 }
 
 /* ---------------- command line / startup ---------------- */
+void kernel32_set_command_line(const char *s)
