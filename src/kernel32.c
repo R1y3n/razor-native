@@ -177,3 +177,4 @@ static file_obj *file_from_handle(HANDLE h)
 
 static int handle_to_fd(HANDLE h)
 {
+    intptr_t v = (intptr_t)h;
