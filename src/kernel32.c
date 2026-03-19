@@ -230,3 +230,4 @@ static void *WINAPI HeapAlloc(HANDLE h, DWORD flags, size_t size)
     if (hdr) {
         hdr[0] = 0xcafebabe;
         hdr[1] = (DWORD)total;
+        p = hdr + 4;
