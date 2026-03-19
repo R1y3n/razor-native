@@ -191,3 +191,5 @@ static void FILETIME_from_time(FT *ft, time_t t)
     ft->dwLowDateTime = (DWORD)v;
     ft->dwHighDateTime = (DWORD)(v >> 32);
 }
+
+/* ---------------- command line / startup ---------------- */
