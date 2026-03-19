@@ -210,3 +210,4 @@ static HANDLE WINAPI HeapCreate(DWORD flags, size_t initial, size_t max)
     heap_block *h = calloc(1, sizeof(*h));
     h->index = 0xbadbad00;
     SHIM_LEAVE();
+    return (HANDLE)h;
