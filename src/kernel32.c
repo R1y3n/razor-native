@@ -220,3 +220,4 @@ static BOOL WINAPI HeapDestroy(HANDLE h)
     return TRUE;
 }
 
+static void *WINAPI HeapAlloc(HANDLE h, DWORD flags, size_t size)
