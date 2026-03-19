@@ -219,3 +219,4 @@ static BOOL WINAPI HeapDestroy(HANDLE h)
     SHIM_LEAVE();
     return TRUE;
 }
+
