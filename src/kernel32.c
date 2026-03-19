@@ -201,3 +201,5 @@ void kernel32_set_command_line(const char *s)
         g_unicode_cmdline[n++] = (WCHAR)(unsigned char)*p;
     g_unicode_cmdline[n++] = 0;
     g_unicode_cmdline[n] = 0;
+}
+
