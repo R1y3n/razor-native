@@ -215,3 +215,4 @@ static HANDLE WINAPI HeapCreate(DWORD flags, size_t initial, size_t max)
 
 static BOOL WINAPI HeapDestroy(HANDLE h)
 {
+    SHIM_ENTER();
