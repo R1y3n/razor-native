@@ -199,3 +199,4 @@ void kernel32_set_command_line(const char *s)
     size_t n = 0;
     for (const char *p = s; *p && n + 2 < sizeof(g_unicode_cmdline); p++)
         g_unicode_cmdline[n++] = (WCHAR)(unsigned char)*p;
+    g_unicode_cmdline[n++] = 0;
