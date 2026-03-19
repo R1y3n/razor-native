@@ -224,3 +224,4 @@ static void *WINAPI HeapAlloc(HANDLE h, DWORD flags, size_t size)
 {
     SHIM_ENTER();
     void *p = NULL;
+    if (size == 0) size = 1;
