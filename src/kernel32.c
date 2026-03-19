@@ -207,3 +207,5 @@ void kernel32_set_command_line(const char *s)
 static HANDLE WINAPI HeapCreate(DWORD flags, size_t initial, size_t max)
 {
     SHIM_ENTER();
+    heap_block *h = calloc(1, sizeof(*h));
+    h->index = 0xbadbad00;
