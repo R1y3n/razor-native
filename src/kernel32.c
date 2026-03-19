@@ -203,3 +203,4 @@ void kernel32_set_command_line(const char *s)
     g_unicode_cmdline[n] = 0;
 }
 
+/* ---------------- heap / virtual memory ---------------- */
