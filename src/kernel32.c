@@ -196,3 +196,5 @@ static void FILETIME_from_time(FT *ft, time_t t)
 void kernel32_set_command_line(const char *s)
 {
     snprintf(g_cmdline, sizeof(g_cmdline), "%s", s);
+    size_t n = 0;
+    for (const char *p = s; *p && n + 2 < sizeof(g_unicode_cmdline); p++)
