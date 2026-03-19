@@ -222,3 +222,5 @@ static BOOL WINAPI HeapDestroy(HANDLE h)
 
 static void *WINAPI HeapAlloc(HANDLE h, DWORD flags, size_t size)
 {
+    SHIM_ENTER();
+    void *p = NULL;
