@@ -185,3 +185,4 @@ static int handle_to_fd(HANDLE h)
     return f ? f->fd : -1;
 }
 
+static void FILETIME_from_time(FT *ft, time_t t)
