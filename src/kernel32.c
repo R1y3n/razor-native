@@ -217,3 +217,5 @@ static BOOL WINAPI HeapDestroy(HANDLE h)
 {
     SHIM_ENTER();
     SHIM_LEAVE();
+    return TRUE;
+}
