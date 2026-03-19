@@ -184,3 +184,4 @@ static int handle_to_fd(HANDLE h)
     file_obj *f = file_from_handle(h);
     return f ? f->fd : -1;
 }
+
