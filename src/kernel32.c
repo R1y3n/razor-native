@@ -266,3 +266,4 @@ static void *WINAPI HeapReAlloc(HANDLE h, DWORD flags, void *ptr, size_t size)
     return out;
 }
 
+static BOOL WINAPI HeapFree(HANDLE h, DWORD flags, void *ptr)
