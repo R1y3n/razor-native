@@ -238,3 +238,5 @@ static void *WINAPI HeapAlloc(HANDLE h, DWORD flags, size_t size)
     } else rtl_set_last_error(ERROR_NOT_ENOUGH_MEMORY);
     SHIM_LEAVE();
     return p;
+}
+
