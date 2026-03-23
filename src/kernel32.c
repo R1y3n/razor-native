@@ -261,3 +261,4 @@ static void *WINAPI HeapReAlloc(HANDLE h, DWORD flags, void *ptr, size_t size)
             free(hdr);
             out = nh + 4;
         }
+    }
