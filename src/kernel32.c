@@ -256,3 +256,4 @@ static void *WINAPI HeapReAlloc(HANDLE h, DWORD flags, void *ptr, size_t size)
         DWORD *nh = malloc(n + 16);
         if (nh) {
             nh[0] = 0xcafebabe; nh[1] = (DWORD)n;
+            memcpy(nh + 4, ptr, old);
