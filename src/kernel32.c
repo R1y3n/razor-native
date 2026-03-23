@@ -232,3 +232,4 @@ static void *WINAPI HeapAlloc(HANDLE h, DWORD flags, size_t size)
         hdr[1] = (DWORD)total;
         p = hdr + 4;
         /* The game's small allocator asks for zeroed control blocks; leaving
+         * malloc garbage in them corrupts its free lists and eventually
