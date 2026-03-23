@@ -235,3 +235,4 @@ static void *WINAPI HeapAlloc(HANDLE h, DWORD flags, size_t size)
          * malloc garbage in them corrupts its free lists and eventually
          * sends a virtual call through a bogus pointer. */
         if (flags & 0x8 /* HEAP_ZERO_MEMORY */) memset(p, 0, size);
+    } else rtl_set_last_error(ERROR_NOT_ENOUGH_MEMORY);
