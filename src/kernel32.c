@@ -245,3 +245,4 @@ static void *WINAPI HeapReAlloc(HANDLE h, DWORD flags, void *ptr, size_t size)
     SHIM_ENTER();
     void *out = NULL;
     if (!ptr) { SHIM_LEAVE(); return HeapAlloc(h, flags, size); }
+    DWORD *hdr = (DWORD *)ptr - 4;
