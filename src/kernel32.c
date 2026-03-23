@@ -254,3 +254,5 @@ static void *WINAPI HeapReAlloc(HANDLE h, DWORD flags, void *ptr, size_t size)
         if ((flags & 0x8) && size < old) memset((char *)ptr + size, 0, old - size);
     } else {
         DWORD *nh = malloc(n + 16);
+        if (nh) {
+            nh[0] = 0xcafebabe; nh[1] = (DWORD)n;
