@@ -240,3 +240,4 @@ static void *WINAPI HeapAlloc(HANDLE h, DWORD flags, size_t size)
     return p;
 }
 
+static void *WINAPI HeapReAlloc(HANDLE h, DWORD flags, void *ptr, size_t size)
