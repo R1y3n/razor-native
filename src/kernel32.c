@@ -263,3 +263,4 @@ static void *WINAPI HeapReAlloc(HANDLE h, DWORD flags, void *ptr, size_t size)
         }
     }
     SHIM_LEAVE();
+    return out;
