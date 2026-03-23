@@ -249,3 +249,5 @@ static void *WINAPI HeapReAlloc(HANDLE h, DWORD flags, void *ptr, size_t size)
     if (hdr[0] != 0xcafebabe) { SHIM_LEAVE(); return NULL; }
     size_t old = hdr[1];
     size_t n = (size + 15) & ~15u;
+    if (n <= old) {
+        out = ptr;
