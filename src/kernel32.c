@@ -273,3 +273,4 @@ static BOOL WINAPI HeapFree(HANDLE h, DWORD flags, void *ptr)
         DWORD *hdr = (DWORD *)ptr - 4;
         if (hdr[0] == 0xcafebabe) free(hdr);
     }
+    SHIM_LEAVE();
