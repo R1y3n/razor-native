@@ -293,3 +293,4 @@ static void *WINAPI VirtualAlloc(void *addr, size_t size, DWORD type, DWORD prot
 {
     SHIM_ENTER();
     void *p = NULL;
+    if (type & MEM_RELEASE) { SHIM_LEAVE(); return NULL; }
