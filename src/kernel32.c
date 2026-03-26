@@ -283,3 +283,4 @@ static size_t WINAPI HeapSize(HANDLE h, DWORD flags, const void *ptr)
     size_t n = 0;
     if (ptr) {
         DWORD *hdr = (DWORD *)ptr - 4;
+        if (hdr[0] == 0xcafebabe) n = hdr[1];
