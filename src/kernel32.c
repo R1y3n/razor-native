@@ -288,3 +288,4 @@ static size_t WINAPI HeapSize(HANDLE h, DWORD flags, const void *ptr)
     SHIM_LEAVE();
     return n;
 }
+
