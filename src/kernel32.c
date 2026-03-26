@@ -289,3 +289,4 @@ static size_t WINAPI HeapSize(HANDLE h, DWORD flags, const void *ptr)
     return n;
 }
 
+static void *WINAPI VirtualAlloc(void *addr, size_t size, DWORD type, DWORD prot)
