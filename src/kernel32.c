@@ -275,3 +275,5 @@ static BOOL WINAPI HeapFree(HANDLE h, DWORD flags, void *ptr)
     }
     SHIM_LEAVE();
     return TRUE;
+}
+
