@@ -279,3 +279,4 @@ static BOOL WINAPI HeapFree(HANDLE h, DWORD flags, void *ptr)
 
 static size_t WINAPI HeapSize(HANDLE h, DWORD flags, const void *ptr)
 {
+    SHIM_ENTER();
