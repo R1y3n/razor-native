@@ -277,3 +277,4 @@ static BOOL WINAPI HeapFree(HANDLE h, DWORD flags, void *ptr)
     return TRUE;
 }
 
+static size_t WINAPI HeapSize(HANDLE h, DWORD flags, const void *ptr)
