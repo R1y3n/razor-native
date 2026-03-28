@@ -306,3 +306,5 @@ static void *WINAPI VirtualAlloc(void *addr, size_t size, DWORD type, DWORD prot
     } else p = NULL;
     SHIM_LEAVE();
     return p;
+}
+
