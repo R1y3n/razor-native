@@ -304,3 +304,4 @@ static void *WINAPI VirtualAlloc(void *addr, size_t size, DWORD type, DWORD prot
         else { valloc_block *last = valocs; while (last->next) last = last->next; last->next = b; }
         pthread_mutex_unlock(&g_lock);
     } else p = NULL;
+    SHIM_LEAVE();
