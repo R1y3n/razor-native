@@ -295,3 +295,4 @@ static void *WINAPI VirtualAlloc(void *addr, size_t size, DWORD type, DWORD prot
     void *p = NULL;
     if (type & MEM_RELEASE) { SHIM_LEAVE(); return NULL; }
     p = mmap(addr, size, PROT_READ | PROT_WRITE,
+             MAP_PRIVATE | MAP_ANONYMOUS | (addr ? MAP_FIXED_NOREPLACE : 0), -1, 0);
