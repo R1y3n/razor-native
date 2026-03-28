@@ -298,3 +298,4 @@ static void *WINAPI VirtualAlloc(void *addr, size_t size, DWORD type, DWORD prot
              MAP_PRIVATE | MAP_ANONYMOUS | (addr ? MAP_FIXED_NOREPLACE : 0), -1, 0);
     if (p != MAP_FAILED) {
         pthread_mutex_lock(&g_lock);
+        valloc_block *b = malloc(sizeof(*b));
