@@ -301,3 +301,5 @@ static void *WINAPI VirtualAlloc(void *addr, size_t size, DWORD type, DWORD prot
         valloc_block *b = malloc(sizeof(*b));
         b->base = p; b->size = size; b->next = NULL;
         if (!valocs) valocs = b;
+        else { valloc_block *last = valocs; while (last->next) last = last->next; last->next = b; }
+        pthread_mutex_unlock(&g_lock);
