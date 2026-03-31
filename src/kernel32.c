@@ -337,3 +337,4 @@ static BOOL WINAPI QueryPerformanceFrequency(LARGE_INTEGER *f)
 {
     SHIM_ENTER();
     f->QuadPart = 1000000;
+    SHIM_LEAVE();
