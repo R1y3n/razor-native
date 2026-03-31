@@ -348,3 +348,5 @@ static BOOL WINAPI QueryPerformanceCounter(LARGE_INTEGER *c)
     clock_gettime(CLOCK_MONOTONIC, &ts);
     c->QuadPart = (int64_t)ts.tv_sec * 1000000 + ts.tv_nsec / 1000;
     SHIM_LEAVE();
+    return TRUE;
+}
