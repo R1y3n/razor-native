@@ -331,3 +331,4 @@ static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
 static DWORD WINAPI GetLastError(void) { SHIM_ENTER(); DWORD e = rtl_get_last_error(); SHIM_LEAVE(); return e; }
 static void WINAPI SetLastError(DWORD e) { SHIM_ENTER(); rtl_set_last_error(e); SHIM_LEAVE(); }
 static DWORD WINAPI GetTickCount(void) { SHIM_ENTER(); DWORD t = shim_tick_count(); SHIM_LEAVE(); return t; }
+static void WINAPI Sleep(DWORD ms) { SHIM_ENTER(); shim_sleep_ms(ms); SHIM_LEAVE(); }
