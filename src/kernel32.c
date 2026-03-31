@@ -366,3 +366,4 @@ static DWORD WINAPI GetVersion(void)
 {
     SHIM_ENTER();
     DWORD v = 0x0a280105; /* Windows XP, 5.1 build 2600 */
+    SHIM_LEAVE();
