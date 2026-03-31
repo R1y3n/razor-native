@@ -320,3 +320,4 @@ static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
             size = (*pp)->size;
             valloc_block *b = *pp; *pp = b->next; free(b);
             ok = munmap(addr, size) == 0;
+        }
