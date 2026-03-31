@@ -333,3 +333,5 @@ static void WINAPI SetLastError(DWORD e) { SHIM_ENTER(); rtl_set_last_error(e); 
 static DWORD WINAPI GetTickCount(void) { SHIM_ENTER(); DWORD t = shim_tick_count(); SHIM_LEAVE(); return t; }
 static void WINAPI Sleep(DWORD ms) { SHIM_ENTER(); shim_sleep_ms(ms); SHIM_LEAVE(); }
 
+static BOOL WINAPI QueryPerformanceFrequency(LARGE_INTEGER *f)
+{
