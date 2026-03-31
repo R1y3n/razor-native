@@ -326,3 +326,4 @@ static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
     SHIM_LEAVE();
     return ok;
 }
+
