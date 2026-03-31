@@ -316,3 +316,4 @@ static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
         pthread_mutex_lock(&g_lock);
         valloc_block **pp = &valocs;
         while (*pp && (*pp)->base != addr) pp = &(*pp)->next;
+        if (*pp) {
