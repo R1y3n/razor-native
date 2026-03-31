@@ -345,3 +345,4 @@ static BOOL WINAPI QueryPerformanceCounter(LARGE_INTEGER *c)
 {
     SHIM_ENTER();
     struct timespec ts;
+    clock_gettime(CLOCK_MONOTONIC, &ts);
