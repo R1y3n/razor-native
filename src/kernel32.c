@@ -371,3 +371,4 @@ static DWORD WINAPI GetVersion(void)
 }
 
 static BOOL WINAPI GetVersionExA(OSVERSIONINFOA *info)
+{
