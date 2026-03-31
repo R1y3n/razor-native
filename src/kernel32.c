@@ -324,3 +324,4 @@ static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
         pthread_mutex_unlock(&g_lock);
     } else ok = munmap(addr, size) == 0;
     SHIM_LEAVE();
+    return ok;
