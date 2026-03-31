@@ -335,3 +335,4 @@ static void WINAPI Sleep(DWORD ms) { SHIM_ENTER(); shim_sleep_ms(ms); SHIM_LEAVE
 
 static BOOL WINAPI QueryPerformanceFrequency(LARGE_INTEGER *f)
 {
+    SHIM_ENTER();
