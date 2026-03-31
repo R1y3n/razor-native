@@ -312,3 +312,5 @@ static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
 {
     SHIM_ENTER();
     BOOL ok = FALSE;
+    if (type & MEM_RELEASE) {
+        pthread_mutex_lock(&g_lock);
