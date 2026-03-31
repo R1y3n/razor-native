@@ -340,3 +340,4 @@ static BOOL WINAPI QueryPerformanceFrequency(LARGE_INTEGER *f)
     SHIM_LEAVE();
     return TRUE;
 }
+
