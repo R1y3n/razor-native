@@ -369,3 +369,5 @@ static DWORD WINAPI GetVersion(void)
     SHIM_LEAVE();
     return v;
 }
+
+static BOOL WINAPI GetVersionExA(OSVERSIONINFOA *info)
