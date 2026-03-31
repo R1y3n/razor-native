@@ -329,3 +329,4 @@ static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
 
 /* ---------------- errors / misc ---------------- */
 static DWORD WINAPI GetLastError(void) { SHIM_ENTER(); DWORD e = rtl_get_last_error(); SHIM_LEAVE(); return e; }
+static void WINAPI SetLastError(DWORD e) { SHIM_ENTER(); rtl_set_last_error(e); SHIM_LEAVE(); }
