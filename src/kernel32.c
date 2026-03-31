@@ -308,3 +308,4 @@ static void *WINAPI VirtualAlloc(void *addr, size_t size, DWORD type, DWORD prot
     return p;
 }
 
+static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
