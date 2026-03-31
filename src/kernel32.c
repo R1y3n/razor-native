@@ -341,3 +341,4 @@ static BOOL WINAPI QueryPerformanceFrequency(LARGE_INTEGER *f)
     return TRUE;
 }
 
+static BOOL WINAPI QueryPerformanceCounter(LARGE_INTEGER *c)
