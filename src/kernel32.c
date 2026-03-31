@@ -311,3 +311,4 @@ static void *WINAPI VirtualAlloc(void *addr, size_t size, DWORD type, DWORD prot
 static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
 {
     SHIM_ENTER();
+    BOOL ok = FALSE;
