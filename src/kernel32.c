@@ -343,3 +343,5 @@ static BOOL WINAPI QueryPerformanceFrequency(LARGE_INTEGER *f)
 
 static BOOL WINAPI QueryPerformanceCounter(LARGE_INTEGER *c)
 {
+    SHIM_ENTER();
+    struct timespec ts;
