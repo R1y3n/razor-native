@@ -364,3 +364,5 @@ static HANDLE WINAPI GetCurrentThread(void) { SHIM_ENTER(); SHIM_LEAVE(); return
 
 static DWORD WINAPI GetVersion(void)
 {
+    SHIM_ENTER();
+    DWORD v = 0x0a280105; /* Windows XP, 5.1 build 2600 */
