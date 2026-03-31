@@ -357,3 +357,4 @@ static DWORD WINAPI GetCurrentThreadId(void)
     SHIM_ENTER();
     DWORD x = (DWORD)(uintptr_t)syscall(SYS_gettid);
     SHIM_LEAVE();
+    return x;
