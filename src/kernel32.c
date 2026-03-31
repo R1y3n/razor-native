@@ -317,3 +317,5 @@ static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
         valloc_block **pp = &valocs;
         while (*pp && (*pp)->base != addr) pp = &(*pp)->next;
         if (*pp) {
+            size = (*pp)->size;
+            valloc_block *b = *pp; *pp = b->next; free(b);
