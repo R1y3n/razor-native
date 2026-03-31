@@ -353,3 +353,4 @@ static BOOL WINAPI QueryPerformanceCounter(LARGE_INTEGER *c)
 
 static DWORD WINAPI GetCurrentProcessId(void) { SHIM_ENTER(); DWORD x = getpid(); SHIM_LEAVE(); return x; }
 static DWORD WINAPI GetCurrentThreadId(void)
+{
