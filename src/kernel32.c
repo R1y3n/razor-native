@@ -325,3 +325,4 @@ static BOOL WINAPI VirtualFree(void *addr, size_t size, DWORD type)
     } else ok = munmap(addr, size) == 0;
     SHIM_LEAVE();
     return ok;
+}
