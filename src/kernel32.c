@@ -363,3 +363,4 @@ static HANDLE WINAPI GetCurrentProcess(void) { SHIM_ENTER(); SHIM_LEAVE(); retur
 static HANDLE WINAPI GetCurrentThread(void) { SHIM_ENTER(); SHIM_LEAVE(); return (HANDLE)(intptr_t)-2; }
 
 static DWORD WINAPI GetVersion(void)
+{
