@@ -374,3 +374,4 @@ static BOOL WINAPI GetVersionExA(OSVERSIONINFOA *info)
 {
     SHIM_ENTER();
     if (!info || info->dwSize < sizeof(OSVERSIONINFOA)) { SHIM_LEAVE(); return FALSE; }
+    info->dwVersion = 5;
