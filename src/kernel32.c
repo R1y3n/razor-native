@@ -419,3 +419,4 @@ static void WINAPI GetSystemTimeAsFileTime(FT *ft)
     SHIM_LEAVE();
 }
 
+static BOOL WINAPI FileTimeToLocalFileTime(const FT *in, FT *out)
