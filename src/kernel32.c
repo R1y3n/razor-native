@@ -408,3 +408,4 @@ static void WINAPI GetLocalTime(SYSTEMTIME *st)
     st->wHour = tm.tm_hour; st->wMinute = tm.tm_min;
     st->wSecond = tm.tm_sec; st->wMilliseconds = 0;
     SHIM_LEAVE();
+}
