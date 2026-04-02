@@ -413,3 +413,4 @@ static void WINAPI GetLocalTime(SYSTEMTIME *st)
 static void WINAPI GetSystemTimeAsFileTime(FT *ft)
 {
     SHIM_ENTER();
+    struct timespec ts; clock_gettime(CLOCK_REALTIME, &ts);
