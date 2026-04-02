@@ -401,3 +401,5 @@ static void WINAPI GetSystemTime(SYSTEMTIME *st)
 static void WINAPI GetLocalTime(SYSTEMTIME *st)
 {
     SHIM_ENTER();
+    time_t t = time(NULL);
+    struct tm tm; localtime_r(&t, &tm);
