@@ -417,3 +417,5 @@ static void WINAPI GetSystemTimeAsFileTime(FT *ft)
     FILETIME_from_time(ft, ts.tv_sec);
     ft->dwLowDateTime += (DWORD)(ts.tv_nsec / 100);
     SHIM_LEAVE();
+}
+
