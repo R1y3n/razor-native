@@ -399,3 +399,4 @@ static void WINAPI GetSystemTime(SYSTEMTIME *st)
 }
 
 static void WINAPI GetLocalTime(SYSTEMTIME *st)
+{
