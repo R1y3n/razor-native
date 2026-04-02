@@ -393,3 +393,4 @@ static void WINAPI GetSystemTime(SYSTEMTIME *st)
     struct tm tm; gmtime_r(&t, &tm);
     st->wYear = tm.tm_year + 1900; st->wMonth = tm.tm_mon + 1;
     st->wDayOfWeek = tm.tm_wday; st->wDay = tm.tm_mday;
+    st->wHour = tm.tm_hour; st->wMinute = tm.tm_min;
