@@ -383,3 +383,4 @@ static BOOL WINAPI GetVersionExA(OSVERSIONINFOA *info)
 }
 
 static DWORD WINAPI GetACP(void) { SHIM_ENTER(); SHIM_LEAVE(); return 1252; }
+static DWORD WINAPI GetOEMCP(void) { SHIM_ENTER(); SHIM_LEAVE(); return 437; }
