@@ -389,3 +389,4 @@ static UINT WINAPI GetUserDefaultLCID(void) { SHIM_ENTER(); SHIM_LEAVE(); return
 static void WINAPI GetSystemTime(SYSTEMTIME *st)
 {
     SHIM_ENTER();
+    time_t t = time(NULL);
