@@ -416,3 +416,4 @@ static void WINAPI GetSystemTimeAsFileTime(FT *ft)
     struct timespec ts; clock_gettime(CLOCK_REALTIME, &ts);
     FILETIME_from_time(ft, ts.tv_sec);
     ft->dwLowDateTime += (DWORD)(ts.tv_nsec / 100);
+    SHIM_LEAVE();
