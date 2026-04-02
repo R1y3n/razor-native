@@ -410,3 +410,4 @@ static void WINAPI GetLocalTime(SYSTEMTIME *st)
     SHIM_LEAVE();
 }
 
+static void WINAPI GetSystemTimeAsFileTime(FT *ft)
