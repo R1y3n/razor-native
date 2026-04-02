@@ -398,3 +398,4 @@ static void WINAPI GetSystemTime(SYSTEMTIME *st)
     SHIM_LEAVE();
 }
 
+static void WINAPI GetLocalTime(SYSTEMTIME *st)
