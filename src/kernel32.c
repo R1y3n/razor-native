@@ -378,3 +378,4 @@ static BOOL WINAPI GetVersionExA(OSVERSIONINFOA *info)
     info->dwRevision = 1;
     info->dwSize = sizeof(OSVERSIONINFOA);
     strcpy(info->szCSDVersion, "Service Pack 3");
+    SHIM_LEAVE();
