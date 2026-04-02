@@ -411,3 +411,5 @@ static void WINAPI GetLocalTime(SYSTEMTIME *st)
 }
 
 static void WINAPI GetSystemTimeAsFileTime(FT *ft)
+{
+    SHIM_ENTER();
