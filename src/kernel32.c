@@ -440,3 +440,4 @@ static BOOL WINAPI FileTimeToSystemTime(const FT *in, SYSTEMTIME *st)
     SHIM_LEAVE();
     return TRUE;
 }
+
