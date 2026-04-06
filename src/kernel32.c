@@ -432,3 +432,5 @@ static BOOL WINAPI FileTimeToSystemTime(const FT *in, SYSTEMTIME *st)
     SHIM_ENTER();
     int64_t v = ((int64_t)in->dwHighDateTime << 32) | in->dwLowDateTime;
     time_t t = (time_t)((v - 116444736000000000LL) / 10000000LL);
+    struct tm tm; gmtime_r(&t, &tm);
+    st->wYear = tm.tm_year + 1900; st->wMonth = tm.tm_mon + 1;
