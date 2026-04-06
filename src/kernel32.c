@@ -450,3 +450,4 @@ static DWORD WINAPI GetTimeZoneInformation(TIME_ZONE_INFORMATION *tz)
 }
 
 static int WINAPI GetTimeFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
+                                 const char *format, char *buf, int cch)
