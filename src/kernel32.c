@@ -430,3 +430,4 @@ static BOOL WINAPI FileTimeToLocalFileTime(const FT *in, FT *out)
 static BOOL WINAPI FileTimeToSystemTime(const FT *in, SYSTEMTIME *st)
 {
     SHIM_ENTER();
+    int64_t v = ((int64_t)in->dwHighDateTime << 32) | in->dwLowDateTime;
