@@ -442,3 +442,4 @@ static BOOL WINAPI FileTimeToSystemTime(const FT *in, SYSTEMTIME *st)
 }
 
 static DWORD WINAPI GetTimeZoneInformation(TIME_ZONE_INFORMATION *tz)
+{
