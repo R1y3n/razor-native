@@ -427,3 +427,5 @@ static BOOL WINAPI FileTimeToLocalFileTime(const FT *in, FT *out)
     return TRUE;
 }
 
+static BOOL WINAPI FileTimeToSystemTime(const FT *in, SYSTEMTIME *st)
+{
