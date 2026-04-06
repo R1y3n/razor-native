@@ -448,3 +448,5 @@ static DWORD WINAPI GetTimeZoneInformation(TIME_ZONE_INFORMATION *tz)
     SHIM_LEAVE();
     return 0; /* TIME_ZONE_ID_UNKNOWN */
 }
+
+static int WINAPI GetTimeFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
