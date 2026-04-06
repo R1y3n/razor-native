@@ -434,3 +434,4 @@ static BOOL WINAPI FileTimeToSystemTime(const FT *in, SYSTEMTIME *st)
     time_t t = (time_t)((v - 116444736000000000LL) / 10000000LL);
     struct tm tm; gmtime_r(&t, &tm);
     st->wYear = tm.tm_year + 1900; st->wMonth = tm.tm_mon + 1;
+    st->wDayOfWeek = tm.tm_wday; st->wDay = tm.tm_mday;
