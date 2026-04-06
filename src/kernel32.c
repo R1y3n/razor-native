@@ -429,3 +429,4 @@ static BOOL WINAPI FileTimeToLocalFileTime(const FT *in, FT *out)
 
 static BOOL WINAPI FileTimeToSystemTime(const FT *in, SYSTEMTIME *st)
 {
+    SHIM_ENTER();
