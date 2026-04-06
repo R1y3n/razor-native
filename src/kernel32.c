@@ -426,3 +426,4 @@ static BOOL WINAPI FileTimeToLocalFileTime(const FT *in, FT *out)
     SHIM_LEAVE();
     return TRUE;
 }
+
