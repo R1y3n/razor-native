@@ -438,3 +438,5 @@ static BOOL WINAPI FileTimeToSystemTime(const FT *in, SYSTEMTIME *st)
     st->wHour = tm.tm_hour; st->wMinute = tm.tm_min;
     st->wSecond = tm.tm_sec; st->wMilliseconds = (WORD)((v / 10000) % 1000);
     SHIM_LEAVE();
+    return TRUE;
+}
