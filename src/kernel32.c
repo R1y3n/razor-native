@@ -445,3 +445,4 @@ static DWORD WINAPI GetTimeZoneInformation(TIME_ZONE_INFORMATION *tz)
 {
     SHIM_ENTER();
     if (tz) { memset(tz, 0, sizeof(*tz)); tz->bias = 0; }
+    SHIM_LEAVE();
