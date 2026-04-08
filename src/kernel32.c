@@ -458,3 +458,4 @@ static int WINAPI GetTimeFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
         tm.tm_hour = st->wHour; tm.tm_min = st->wMinute; tm.tm_sec = st->wSecond;
     } else { time_t t = time(NULL); localtime_r(&t, &tm); }
     if (!format) format = "%H:%M:%S";
+    size_t n = strftime(buf, cch, format, &tm);
