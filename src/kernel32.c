@@ -483,3 +483,4 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
                                      WCHAR *dst, int dstlen)
 {
     SHIM_ENTER();
+    if (len < 0) len = strlen(src);
