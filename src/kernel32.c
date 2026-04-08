@@ -472,3 +472,4 @@ static int WINAPI GetDateFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
         tm.tm_year = st->wYear - 1900; tm.tm_mon = st->wMonth - 1;
         tm.tm_mday = st->wDay; tm.tm_wday = st->wDayOfWeek;
     } else { time_t t = time(NULL); localtime_r(&t, &tm); }
+    if (!format) format = "%d/%m/%Y";
