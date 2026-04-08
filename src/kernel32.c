@@ -461,3 +461,4 @@ static int WINAPI GetTimeFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
     size_t n = strftime(buf, cch, format, &tm);
     SHIM_LEAVE();
     return (int)n;
+}
