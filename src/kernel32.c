@@ -468,3 +468,4 @@ static int WINAPI GetDateFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
 {
     SHIM_ENTER();
     struct tm tm = {0};
+    if (st) {
