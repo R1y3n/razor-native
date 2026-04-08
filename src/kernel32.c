@@ -487,3 +487,4 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
     int need = 0;
     if (cp == CP_UTF8) {
         for (int i = 0; i < len; ) {
+            unsigned char c = src[i];
