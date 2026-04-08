@@ -479,3 +479,4 @@ static int WINAPI GetDateFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
 }
 
 /* ---------------- strings / locale ---------------- */
+static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, int len,
