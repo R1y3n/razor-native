@@ -469,3 +469,5 @@ static int WINAPI GetDateFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
     SHIM_ENTER();
     struct tm tm = {0};
     if (st) {
+        tm.tm_year = st->wYear - 1900; tm.tm_mon = st->wMonth - 1;
+        tm.tm_mday = st->wDay; tm.tm_wday = st->wDayOfWeek;
