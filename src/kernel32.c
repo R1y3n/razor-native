@@ -500,3 +500,4 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
             unsigned char c = src[i];
             int n = c < 0x80 ? 1 : c < 0xe0 ? 2 : c < 0xf0 ? 3 : 4;
             unsigned int cpv = c & (0x7f >> n);
+            for (int k = 1; k < n && i + k < len; k++) cpv = (cpv << 6) | (src[i + k] & 0x3f);
