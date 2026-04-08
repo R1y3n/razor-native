@@ -482,3 +482,4 @@ static int WINAPI GetDateFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
 static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, int len,
                                      WCHAR *dst, int dstlen)
 {
+    SHIM_ENTER();
