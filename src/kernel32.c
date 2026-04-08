@@ -493,3 +493,4 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
             i += n; need++;
         }
     } else need = len;
+    if (!dst || dstlen <= 0) { SHIM_LEAVE(); return need; }
