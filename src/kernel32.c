@@ -478,3 +478,4 @@ static int WINAPI GetDateFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
     return (int)n;
 }
 
+/* ---------------- strings / locale ---------------- */
