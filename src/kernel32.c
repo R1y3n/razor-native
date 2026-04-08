@@ -467,3 +467,4 @@ static int WINAPI GetDateFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
                                  const char *format, char *buf, int cch)
 {
     SHIM_ENTER();
+    struct tm tm = {0};
