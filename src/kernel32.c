@@ -454,3 +454,5 @@ static int WINAPI GetTimeFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
 {
     SHIM_ENTER();
     struct tm tm = {0};
+    if (st) {
+        tm.tm_hour = st->wHour; tm.tm_min = st->wMinute; tm.tm_sec = st->wSecond;
