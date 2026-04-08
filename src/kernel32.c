@@ -495,3 +495,4 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
     } else need = len;
     if (!dst || dstlen <= 0) { SHIM_LEAVE(); return need; }
     int out = 0;
+    if (cp == CP_UTF8) {
