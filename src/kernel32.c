@@ -492,3 +492,4 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
             if (i + n > len) n = 1;
             i += n; need++;
         }
+    } else need = len;
