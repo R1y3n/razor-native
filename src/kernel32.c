@@ -475,3 +475,5 @@ static int WINAPI GetDateFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
     if (!format) format = "%d/%m/%Y";
     size_t n = strftime(buf, cch, format, &tm);
     SHIM_LEAVE();
+    return (int)n;
+}
