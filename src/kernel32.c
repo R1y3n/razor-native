@@ -477,3 +477,4 @@ static int WINAPI GetDateFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
     SHIM_LEAVE();
     return (int)n;
 }
+
