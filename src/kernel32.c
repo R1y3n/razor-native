@@ -456,3 +456,4 @@ static int WINAPI GetTimeFormatA(DWORD lcid, DWORD flags, const SYSTEMTIME *st,
     struct tm tm = {0};
     if (st) {
         tm.tm_hour = st->wHour; tm.tm_min = st->wMinute; tm.tm_sec = st->wSecond;
+    } else { time_t t = time(NULL); localtime_r(&t, &tm); }
