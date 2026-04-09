@@ -521,3 +521,4 @@ static int WINAPI WideCharToMultiByte(DWORD cp, DWORD flags, const WCHAR *src, i
     SHIM_ENTER();
     if (len < 0) len = wstrlen16(src);
     if (!dst || dstlen <= 0) { SHIM_LEAVE(); return len; }
+    int out = 0;
