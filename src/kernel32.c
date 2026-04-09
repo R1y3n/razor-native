@@ -525,3 +525,4 @@ static int WINAPI WideCharToMultiByte(DWORD cp, DWORD flags, const WCHAR *src, i
     if (cp == CP_UTF8) {
         for (int i = 0; i < len && out < dstlen; i++) {
             unsigned int c = src[i];
+            if (c < 0x80) dst[out++] = c;
