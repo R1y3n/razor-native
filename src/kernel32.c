@@ -517,3 +517,5 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
 
 static int WINAPI WideCharToMultiByte(DWORD cp, DWORD flags, const WCHAR *src, int len,
                                      char *dst, int dstlen, const char *def, int *used)
+{
+    SHIM_ENTER();
