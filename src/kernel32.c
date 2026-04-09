@@ -505,3 +505,4 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
             if (cpv > 0xffff && out + 1 < dstlen) {
                 cpv -= 0x10000;
                 dst[out++] = 0xd800 + (cpv >> 10);
+                dst[out++] = 0xdc00 + (cpv & 0x3ff);
