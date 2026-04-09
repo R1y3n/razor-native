@@ -537,3 +537,4 @@ static int WINAPI WideCharToMultiByte(DWORD cp, DWORD flags, const WCHAR *src, i
     return out;
 }
 
+static int WINAPI lstrcmpA(const char *a, const char *b) { SHIM_ENTER(); int r = strcmp(a, b); SHIM_LEAVE(); return r; }
