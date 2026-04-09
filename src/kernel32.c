@@ -515,3 +515,4 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
     return out;
 }
 
+static int WINAPI WideCharToMultiByte(DWORD cp, DWORD flags, const WCHAR *src, int len,
