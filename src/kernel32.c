@@ -506,3 +506,5 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
                 cpv -= 0x10000;
                 dst[out++] = 0xd800 + (cpv >> 10);
                 dst[out++] = 0xdc00 + (cpv & 0x3ff);
+            } else dst[out++] = (WCHAR)cpv;
+        }
