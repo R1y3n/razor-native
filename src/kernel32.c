@@ -536,3 +536,4 @@ static int WINAPI WideCharToMultiByte(DWORD cp, DWORD flags, const WCHAR *src, i
     SHIM_LEAVE();
     return out;
 }
+
