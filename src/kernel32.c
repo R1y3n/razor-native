@@ -511,3 +511,5 @@ static int WINAPI MultiByteToWideChar(DWORD cp, DWORD flags, const char *src, in
     } else {
         for (int i = 0; i < len && out < dstlen; i++) dst[out++] = (WCHAR)(unsigned char)src[i];
     }
+    SHIM_LEAVE();
+    return out;
