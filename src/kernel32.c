@@ -530,3 +530,4 @@ static int WINAPI WideCharToMultiByte(DWORD cp, DWORD flags, const WCHAR *src, i
             else { dst[out++] = 0xe0 | (c >> 12); if (out < dstlen) dst[out++] = 0x80 | ((c >> 6) & 0x3f); if (out < dstlen) dst[out++] = 0x80 | (c & 0x3f); }
         }
     } else {
+        for (int i = 0; i < len && out < dstlen; i++) dst[out++] = (char)(src[i] & 0xff);
