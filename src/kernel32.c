@@ -552,3 +552,4 @@ static int WINAPI CompareStringA(DWORD lcid, DWORD flags, const char *a, int la,
         unsigned char ca = a[i], cb = b[i];
         if (flags & 1) { ca = toupper(ca); cb = toupper(cb); }
         if (ca != cb) { r = ca < cb ? -1 : 1; break; }
+    }
