@@ -542,3 +542,4 @@ static DWORD WINAPI lstrlenA(const char *s) { SHIM_ENTER(); DWORD r = (DWORD)str
 
 static int WINAPI CompareStringA(DWORD lcid, DWORD flags, const char *a, int la,
                                  const char *b, int lb)
+{
