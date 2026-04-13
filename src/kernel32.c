@@ -559,3 +559,5 @@ static int WINAPI CompareStringA(DWORD lcid, DWORD flags, const char *a, int la,
     return out;
 }
 
+static int WINAPI CompareStringW(DWORD lcid, DWORD flags, const WCHAR *a, int la,
+                                 const WCHAR *b, int lb)
