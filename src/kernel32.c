@@ -563,3 +563,4 @@ static int WINAPI CompareStringW(DWORD lcid, DWORD flags, const WCHAR *a, int la
                                  const WCHAR *b, int lb)
 {
     SHIM_ENTER();
+    if (la < 0) la = wstrlen16(a);
