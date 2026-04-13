@@ -547,3 +547,4 @@ static int WINAPI CompareStringA(DWORD lcid, DWORD flags, const char *a, int la,
     if (la < 0) la = strlen(a);
     if (lb < 0) lb = strlen(b);
     int n = la < lb ? la : lb;
+    int r = 0;
