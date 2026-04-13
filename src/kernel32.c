@@ -572,3 +572,4 @@ static int WINAPI CompareStringW(DWORD lcid, DWORD flags, const WCHAR *a, int la
     SHIM_LEAVE();
     return out;
 }
+
