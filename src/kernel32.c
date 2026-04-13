@@ -562,3 +562,4 @@ static int WINAPI CompareStringA(DWORD lcid, DWORD flags, const char *a, int la,
 static int WINAPI CompareStringW(DWORD lcid, DWORD flags, const WCHAR *a, int la,
                                  const WCHAR *b, int lb)
 {
+    SHIM_ENTER();
