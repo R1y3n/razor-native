@@ -589,3 +589,4 @@ static BOOL WINAPI IsValidCodePage(DWORD cp)
 static BOOL WINAPI IsValidLocale(DWORD lcid, DWORD flags)
 {
     SHIM_ENTER(); SHIM_LEAVE(); return lcid == 0x0409;
+}
