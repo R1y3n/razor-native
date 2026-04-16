@@ -599,3 +599,4 @@ static BOOL WINAPI EnumSystemLocalesA(void *cb, DWORD flags)
         GAME_FS_OFF();
     }
     SHIM_LEAVE(); return TRUE;
+}
