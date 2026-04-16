@@ -590,3 +590,5 @@ static BOOL WINAPI IsValidLocale(DWORD lcid, DWORD flags)
 {
     SHIM_ENTER(); SHIM_LEAVE(); return lcid == 0x0409;
 }
+static BOOL WINAPI EnumSystemLocalesA(void *cb, DWORD flags)
+{
