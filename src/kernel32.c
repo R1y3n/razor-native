@@ -598,3 +598,4 @@ static BOOL WINAPI EnumSystemLocalesA(void *cb, DWORD flags)
         ((BOOL(WINAPI *)(char *))cb)("en-US");
         GAME_FS_OFF();
     }
+    SHIM_LEAVE(); return TRUE;
