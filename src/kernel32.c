@@ -579,3 +579,4 @@ static BOOL WINAPI GetCPInfo(DWORD cp, void *info)
     if (info) memset(info, 0, 12);
     SHIM_LEAVE();
     return TRUE;
+}
