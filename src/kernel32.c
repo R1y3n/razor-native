@@ -580,3 +580,5 @@ static BOOL WINAPI GetCPInfo(DWORD cp, void *info)
     SHIM_LEAVE();
     return TRUE;
 }
+static BOOL WINAPI IsValidCodePage(DWORD cp)
+{
