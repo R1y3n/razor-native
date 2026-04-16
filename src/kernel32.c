@@ -584,3 +584,4 @@ static BOOL WINAPI IsValidCodePage(DWORD cp)
 {
     SHIM_ENTER();
     BOOL r = cp == 0 || cp == 1252 || cp == 437 || cp == 65001;
+    SHIM_LEAVE(); return r;
