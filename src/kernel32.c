@@ -595,3 +595,5 @@ static BOOL WINAPI EnumSystemLocalesA(void *cb, DWORD flags)
     SHIM_ENTER();
     if (cb) {
         GAME_FS_ON();
+        ((BOOL(WINAPI *)(char *))cb)("en-US");
+        GAME_FS_OFF();
