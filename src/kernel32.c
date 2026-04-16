@@ -594,3 +594,4 @@ static BOOL WINAPI EnumSystemLocalesA(void *cb, DWORD flags)
 {
     SHIM_ENTER();
     if (cb) {
+        GAME_FS_ON();
