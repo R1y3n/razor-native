@@ -574,3 +574,5 @@ static int WINAPI CompareStringW(DWORD lcid, DWORD flags, const WCHAR *a, int la
 }
 
 static BOOL WINAPI GetCPInfo(DWORD cp, void *info)
+{
+    SHIM_ENTER();
