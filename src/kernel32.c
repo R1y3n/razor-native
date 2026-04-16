@@ -592,3 +592,4 @@ static BOOL WINAPI IsValidLocale(DWORD lcid, DWORD flags)
 }
 static BOOL WINAPI EnumSystemLocalesA(void *cb, DWORD flags)
 {
+    SHIM_ENTER();
