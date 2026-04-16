@@ -603,3 +603,4 @@ static BOOL WINAPI EnumSystemLocalesA(void *cb, DWORD flags)
 static BOOL WINAPI GetStringTypeA(DWORD lcid, DWORD type, const char *src, int len, WORD *out)
 {
     SHIM_ENTER();
+    if (len < 0) len = strlen(src);
