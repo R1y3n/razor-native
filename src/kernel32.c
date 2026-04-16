@@ -587,3 +587,4 @@ static BOOL WINAPI IsValidCodePage(DWORD cp)
     SHIM_LEAVE(); return r;
 }
 static BOOL WINAPI IsValidLocale(DWORD lcid, DWORD flags)
+{
