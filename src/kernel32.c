@@ -639,3 +639,4 @@ static int WINAPI GetLocaleInfoA(DWORD lcid, DWORD lctype, char *buf, int len)
         case 0x1002: s = "en"; break;       /* LOCALE_SISO639LANGNAME */
         case 0x100c: s = "US"; break;       /* LOCALE_SISO3166CTRYNAME */
         case 0x0009: s = ","; break;        /* LOCALE_SLIST */
+        case 0x001d: s = "."; break;        /* LOCALE_SDECIMAL */
