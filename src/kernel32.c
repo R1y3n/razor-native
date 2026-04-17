@@ -648,3 +648,5 @@ static int WINAPI GetLocaleInfoA(DWORD lcid, DWORD lctype, char *buf, int len)
 }
 static int WINAPI GetLocaleInfoW(DWORD lcid, DWORD lctype, WCHAR *buf, int len)
 {
+    SHIM_ENTER();
+    char tmp[128]; int n = GetLocaleInfoA(lcid, lctype, tmp, sizeof(tmp));
