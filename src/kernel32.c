@@ -657,3 +657,4 @@ static int WINAPI GetLocaleInfoW(DWORD lcid, DWORD lctype, WCHAR *buf, int len)
     }
     SHIM_LEAVE(); return n;
 }
+
