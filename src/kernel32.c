@@ -608,3 +608,4 @@ static BOOL WINAPI GetStringTypeA(DWORD lcid, DWORD type, const char *src, int l
                                           isdigit((unsigned char)src[i]) ? 0x8000 : 0x1000;
     SHIM_LEAVE(); return TRUE;
 }
+static BOOL WINAPI GetStringTypeW(DWORD type, const WCHAR *src, int len, WORD *out)
