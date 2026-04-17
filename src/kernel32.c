@@ -629,3 +629,4 @@ static int WINAPI LCMapStringW(DWORD lcid, DWORD flags, const WCHAR *src, int le
     SHIM_ENTER();
     if (len < 0) len = wstrlen16(src);
     if (dst && dstlen > len) { memcpy(dst, src, len * 2); dst[len] = 0; }
+    SHIM_LEAVE(); return len;
