@@ -636,3 +636,4 @@ static int WINAPI GetLocaleInfoA(DWORD lcid, DWORD lctype, char *buf, int len)
     SHIM_ENTER();
     const char *s = "en-US";
     switch (lctype) {
+        case 0x1002: s = "en"; break;       /* LOCALE_SISO639LANGNAME */
