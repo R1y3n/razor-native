@@ -606,3 +606,5 @@ static BOOL WINAPI GetStringTypeA(DWORD lcid, DWORD type, const char *src, int l
     if (len < 0) len = strlen(src);
     for (int i = 0; i < len; i++) out[i] = isalpha((unsigned char)src[i]) ? 0x4000 :
                                           isdigit((unsigned char)src[i]) ? 0x8000 : 0x1000;
+    SHIM_LEAVE(); return TRUE;
+}
