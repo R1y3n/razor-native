@@ -616,3 +616,5 @@ static BOOL WINAPI GetStringTypeW(DWORD type, const WCHAR *src, int len, WORD *o
     SHIM_LEAVE(); return TRUE;
 }
 static int WINAPI LCMapStringA(DWORD lcid, DWORD flags, const char *src, int len,
+                               char *dst, int dstlen)
+{
