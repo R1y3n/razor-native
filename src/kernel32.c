@@ -658,3 +658,5 @@ static int WINAPI GetLocaleInfoW(DWORD lcid, DWORD lctype, WCHAR *buf, int len)
     SHIM_LEAVE(); return n;
 }
 
+static DWORD WINAPI FormatMessageA(DWORD flags, const void *src, DWORD msgid, DWORD lang,
+                                   char *buf, DWORD size, void *args)
