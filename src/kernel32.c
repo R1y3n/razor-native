@@ -641,3 +641,4 @@ static int WINAPI GetLocaleInfoA(DWORD lcid, DWORD lctype, char *buf, int len)
         case 0x0009: s = ","; break;        /* LOCALE_SLIST */
         case 0x001d: s = "."; break;        /* LOCALE_SDECIMAL */
         case 0x000d: s = "English"; break;
+    }
