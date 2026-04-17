@@ -609,3 +609,4 @@ static BOOL WINAPI GetStringTypeA(DWORD lcid, DWORD type, const char *src, int l
     SHIM_LEAVE(); return TRUE;
 }
 static BOOL WINAPI GetStringTypeW(DWORD type, const WCHAR *src, int len, WORD *out)
+{
