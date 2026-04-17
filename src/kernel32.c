@@ -632,3 +632,5 @@ static int WINAPI LCMapStringW(DWORD lcid, DWORD flags, const WCHAR *src, int le
     SHIM_LEAVE(); return len;
 }
 static int WINAPI GetLocaleInfoA(DWORD lcid, DWORD lctype, char *buf, int len)
+{
+    SHIM_ENTER();
