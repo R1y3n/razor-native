@@ -613,3 +613,4 @@ static BOOL WINAPI GetStringTypeW(DWORD type, const WCHAR *src, int len, WORD *o
     SHIM_ENTER();
     if (len < 0) len = wstrlen16(src);
     for (int i = 0; i < len; i++) out[i] = 0x4000;
+    SHIM_LEAVE(); return TRUE;
