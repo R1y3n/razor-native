@@ -645,3 +645,4 @@ static int WINAPI GetLocaleInfoA(DWORD lcid, DWORD lctype, char *buf, int len)
     if (buf && len > 0) { strncpy(buf, s, len); buf[len - 1] = 0; }
     int r = strlen(s) + 1;
     SHIM_LEAVE(); return r;
+}
