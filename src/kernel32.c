@@ -653,3 +653,5 @@ static int WINAPI GetLocaleInfoW(DWORD lcid, DWORD lctype, WCHAR *buf, int len)
     if (buf && len > 0) {
         int k = n - 1 < len - 1 ? n - 1 : len - 1;
         for (int i = 0; i < k; i++) buf[i] = (WCHAR)tmp[i];
+        buf[k] = 0;
+    }
