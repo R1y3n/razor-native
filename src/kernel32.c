@@ -610,3 +610,4 @@ static BOOL WINAPI GetStringTypeA(DWORD lcid, DWORD type, const char *src, int l
 }
 static BOOL WINAPI GetStringTypeW(DWORD type, const WCHAR *src, int len, WORD *out)
 {
+    SHIM_ENTER();
