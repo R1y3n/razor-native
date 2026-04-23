@@ -690,3 +690,5 @@ static char *WINAPI lstrcpyA(char *dst, const char *src)
     if (dst && src) strcpy(dst, src);
     SHIM_LEAVE(); return r;
 }
+
+static void WINAPI GlobalMemoryStatus(void *ms)
