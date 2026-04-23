@@ -667,3 +667,4 @@ static DWORD WINAPI FormatMessageA(DWORD flags, const void *src, DWORD msgid, DW
         snprintf(msg, sizeof(msg), "Windows error %u", msgid);
     else if (flags & 0x2000 && src) /* FROM_STRING */
         snprintf(msg, sizeof(msg), "%s", (const char *)src);
+    else msg[0] = 0;
