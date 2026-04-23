@@ -709,3 +709,4 @@ static void WINAPI GlobalMemoryStatus(void *ms)
             d[6] = 0x7fffffff; d[7] = 0x7ff00000;
         }
     }
+    SHIM_LEAVE();
