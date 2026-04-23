@@ -673,3 +673,4 @@ static DWORD WINAPI FormatMessageA(DWORD flags, const void *src, DWORD msgid, DW
         char *p = malloc(n + 1);
         if (p) memcpy(p, msg, n + 1);
         if (buf) *(char **)buf = p;
+    } else if (buf && size) {
