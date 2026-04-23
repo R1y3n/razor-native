@@ -708,3 +708,4 @@ static void WINAPI GlobalMemoryStatus(void *ms)
             d[4] = d[2]; d[5] = d[3];
             d[6] = 0x7fffffff; d[7] = 0x7ff00000;
         }
+    }
