@@ -678,3 +678,4 @@ static DWORD WINAPI FormatMessageA(DWORD flags, const void *src, DWORD msgid, DW
         memcpy(buf, msg, n);
         buf[n] = 0;
     }
+    SHIM_LEAVE(); return n;
