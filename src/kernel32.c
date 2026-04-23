@@ -700,3 +700,5 @@ static void WINAPI GlobalMemoryStatus(void *ms)
         *(DWORD *)ms = 32;
         if (sysinfo(&si) == 0) {
             uint64_t total = (uint64_t)si.totalram * si.mem_unit;
+            uint64_t avail = (uint64_t)si.freeram * si.mem_unit;
+            DWORD *d = ms;
