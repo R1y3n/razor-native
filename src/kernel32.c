@@ -705,3 +705,4 @@ static void WINAPI GlobalMemoryStatus(void *ms)
             d[1] = total ? (DWORD)((total - avail) * 100 / total) : 0;
             d[2] = (DWORD)(total >> 10);
             d[3] = (DWORD)(avail >> 10);
+            d[4] = d[2]; d[5] = d[3];
