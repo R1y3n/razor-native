@@ -682,3 +682,4 @@ static DWORD WINAPI FormatMessageA(DWORD flags, const void *src, DWORD msgid, DW
 }
 
 static void WINAPI LocalFree(void *p) { SHIM_ENTER(); free(p); SHIM_LEAVE(); }
+
