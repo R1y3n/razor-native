@@ -669,3 +669,5 @@ static DWORD WINAPI FormatMessageA(DWORD flags, const void *src, DWORD msgid, DW
         snprintf(msg, sizeof(msg), "%s", (const char *)src);
     else msg[0] = 0;
     DWORD n = strlen(msg);
+    if (flags & 0x100) { /* FORMAT_MESSAGE_ALLOCATE_BUFFER: buf is char ** */
+        char *p = malloc(n + 1);
