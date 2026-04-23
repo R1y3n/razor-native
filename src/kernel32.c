@@ -694,3 +694,4 @@ static char *WINAPI lstrcpyA(char *dst, const char *src)
 static void WINAPI GlobalMemoryStatus(void *ms)
 {
     SHIM_ENTER();
+    if (ms) {
