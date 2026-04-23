@@ -699,3 +699,4 @@ static void WINAPI GlobalMemoryStatus(void *ms)
         memset(ms, 0, 32);
         *(DWORD *)ms = 32;
         if (sysinfo(&si) == 0) {
+            uint64_t total = (uint64_t)si.totalram * si.mem_unit;
