@@ -698,3 +698,4 @@ static void WINAPI GlobalMemoryStatus(void *ms)
         struct sysinfo si;
         memset(ms, 0, 32);
         *(DWORD *)ms = 32;
+        if (sysinfo(&si) == 0) {
