@@ -685,3 +685,5 @@ static void WINAPI LocalFree(void *p) { SHIM_ENTER(); free(p); SHIM_LEAVE(); }
 
 static char *WINAPI lstrcpyA(char *dst, const char *src)
 {
+    SHIM_ENTER();
+    char *r = dst;
