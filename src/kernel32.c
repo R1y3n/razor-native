@@ -689,3 +689,4 @@ static char *WINAPI lstrcpyA(char *dst, const char *src)
     char *r = dst;
     if (dst && src) strcpy(dst, src);
     SHIM_LEAVE(); return r;
+}
