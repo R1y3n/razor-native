@@ -672,3 +672,4 @@ static DWORD WINAPI FormatMessageA(DWORD flags, const void *src, DWORD msgid, DW
     if (flags & 0x100) { /* FORMAT_MESSAGE_ALLOCATE_BUFFER: buf is char ** */
         char *p = malloc(n + 1);
         if (p) memcpy(p, msg, n + 1);
+        if (buf) *(char **)buf = p;
