@@ -662,3 +662,4 @@ static DWORD WINAPI FormatMessageA(DWORD flags, const void *src, DWORD msgid, DW
                                    char *buf, DWORD size, void *args)
 {
     SHIM_ENTER();
+    char msg[1024];
