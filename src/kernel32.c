@@ -668,3 +668,4 @@ static DWORD WINAPI FormatMessageA(DWORD flags, const void *src, DWORD msgid, DW
     else if (flags & 0x2000 && src) /* FROM_STRING */
         snprintf(msg, sizeof(msg), "%s", (const char *)src);
     else msg[0] = 0;
+    DWORD n = strlen(msg);
