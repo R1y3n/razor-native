@@ -695,3 +695,5 @@ static void WINAPI GlobalMemoryStatus(void *ms)
 {
     SHIM_ENTER();
     if (ms) {
+        struct sysinfo si;
+        memset(ms, 0, 32);
