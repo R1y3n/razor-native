@@ -676,3 +676,4 @@ static DWORD WINAPI FormatMessageA(DWORD flags, const void *src, DWORD msgid, DW
     } else if (buf && size) {
         if (n >= size) n = size - 1;
         memcpy(buf, msg, n);
+        buf[n] = 0;
