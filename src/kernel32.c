@@ -687,3 +687,4 @@ static char *WINAPI lstrcpyA(char *dst, const char *src)
 {
     SHIM_ENTER();
     char *r = dst;
+    if (dst && src) strcpy(dst, src);
