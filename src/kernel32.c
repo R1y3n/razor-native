@@ -718,3 +718,4 @@ static void WINAPI OutputDebugStringA(const char *s) { TRACE("dbg: %s", s ? s : 
 static DWORD WINAPI GetFileAttributesA(const char *path)
 {
     SHIM_ENTER();
+    DWORD r = (DWORD)-1;
