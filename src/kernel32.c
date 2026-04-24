@@ -727,3 +727,5 @@ static DWORD WINAPI GetFileAttributesA(const char *path)
     }
     TRACE("GetFileAttributesA('%s') -> '%s' = %#lx", path ? path : "(null)",
           p ? p : "(null)", (unsigned long)r);
+    free(p);
+    SHIM_LEAVE();
