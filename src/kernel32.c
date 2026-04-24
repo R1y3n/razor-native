@@ -714,3 +714,4 @@ static void WINAPI GlobalMemoryStatus(void *ms)
 
 static void WINAPI OutputDebugStringA(const char *s) { TRACE("dbg: %s", s ? s : ""); }
 
+/* ---------------- files ---------------- */
