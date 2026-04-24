@@ -729,3 +729,4 @@ static DWORD WINAPI GetFileAttributesA(const char *path)
           p ? p : "(null)", (unsigned long)r);
     free(p);
     SHIM_LEAVE();
+    return r;
