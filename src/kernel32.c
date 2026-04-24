@@ -726,3 +726,4 @@ static DWORD WINAPI GetFileAttributesA(const char *path)
         if (!(st.st_mode & 0222)) r |= 1;
     }
     TRACE("GetFileAttributesA('%s') -> '%s' = %#lx", path ? path : "(null)",
+          p ? p : "(null)", (unsigned long)r);
