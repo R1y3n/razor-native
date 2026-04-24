@@ -719,3 +719,4 @@ static DWORD WINAPI GetFileAttributesA(const char *path)
 {
     SHIM_ENTER();
     DWORD r = (DWORD)-1;
+    char *p = win_path(path);
