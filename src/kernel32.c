@@ -723,3 +723,4 @@ static DWORD WINAPI GetFileAttributesA(const char *path)
     struct stat st;
     if (p && stat(p, &st) == 0) {
         r = S_ISDIR(st.st_mode) ? 0x10 : 0x20;
+        if (!(st.st_mode & 0222)) r |= 1;
