@@ -711,3 +711,5 @@ static void WINAPI GlobalMemoryStatus(void *ms)
     }
     SHIM_LEAVE();
 }
+
+static void WINAPI OutputDebugStringA(const char *s) { TRACE("dbg: %s", s ? s : ""); }
