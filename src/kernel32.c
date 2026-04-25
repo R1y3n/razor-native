@@ -734,3 +734,4 @@ static DWORD WINAPI GetFileAttributesA(const char *path)
 
 static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
                                  void *security, DWORD disposition, DWORD flags, HANDLE tmpl)
+{
