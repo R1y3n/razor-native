@@ -737,3 +737,5 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
 {
     SHIM_ENTER();
     int fd = -1;
+    char *p = win_path(path);
+    int oflag = 0;
