@@ -744,3 +744,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
      * and made all PAK reads fail even with valid data files present. */
     if (access == 0) oflag = O_RDONLY;
     else if ((access & 0x80000000) && (access & 0x40000000)) oflag = O_RDWR;
+    else if (access & 0x80000000) oflag = O_RDONLY;   /* GENERIC_READ */
