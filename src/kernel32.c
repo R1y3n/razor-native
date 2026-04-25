@@ -751,3 +751,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
      * TRUNCATE_EXISTING=5.  The old mapping was off by one and truncated
      * every .fun archive opened with OPEN_EXISTING. */
     switch (disposition) {
+        case 1: oflag |= O_CREAT | O_EXCL; break;      /* CREATE_NEW */
