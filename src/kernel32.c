@@ -746,3 +746,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
     else if ((access & 0x80000000) && (access & 0x40000000)) oflag = O_RDWR;
     else if (access & 0x80000000) oflag = O_RDONLY;   /* GENERIC_READ */
     else if (access & 0x40000000) oflag = O_WRONLY;   /* GENERIC_WRITE */
+    else oflag = O_RDONLY;
