@@ -739,3 +739,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
     int fd = -1;
     char *p = win_path(path);
     int oflag = 0;
+    /* Win32 GENERIC_READ is 0x80000000 and GENERIC_WRITE is 0x40000000;
