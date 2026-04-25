@@ -736,3 +736,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
                                  void *security, DWORD disposition, DWORD flags, HANDLE tmpl)
 {
     SHIM_ENTER();
+    int fd = -1;
