@@ -750,3 +750,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
     /* CREATE_NEW=1, CREATE_ALWAYS=2, OPEN_EXISTING=3, OPEN_ALWAYS=4,
      * TRUNCATE_EXISTING=5.  The old mapping was off by one and truncated
      * every .fun archive opened with OPEN_EXISTING. */
+    switch (disposition) {
