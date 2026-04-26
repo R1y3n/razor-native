@@ -752,3 +752,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
      * every .fun archive opened with OPEN_EXISTING. */
     switch (disposition) {
         case 1: oflag |= O_CREAT | O_EXCL; break;      /* CREATE_NEW */
+        case 2: oflag |= O_CREAT | O_TRUNC; break;     /* CREATE_ALWAYS */
