@@ -765,3 +765,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
         SHIM_LEAVE(); return INVALID_HANDLE_VALUE;
     }
     int slot;
+    for (slot = 0; slot < MAX_FILES && files[slot]; slot++) {}
