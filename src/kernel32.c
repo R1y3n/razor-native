@@ -758,3 +758,5 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
         case 5: oflag |= O_TRUNC; break;               /* TRUNCATE_EXISTING */
         default: break;
     }
+    if (p) fd = open(p, oflag, 0666);
+    free(p);
