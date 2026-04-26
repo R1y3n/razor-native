@@ -753,3 +753,5 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
     switch (disposition) {
         case 1: oflag |= O_CREAT | O_EXCL; break;      /* CREATE_NEW */
         case 2: oflag |= O_CREAT | O_TRUNC; break;     /* CREATE_ALWAYS */
+        case 3: break;                                 /* OPEN_EXISTING */
+        case 4: oflag |= O_CREAT; break;               /* OPEN_ALWAYS */
