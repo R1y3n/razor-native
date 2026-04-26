@@ -771,3 +771,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
     f->fd = fd; f->path = strdup(path ? path : "");
     files[slot] = f;
     HANDLE h = (HANDLE)(intptr_t)slot;
+    SHIM_LEAVE();
