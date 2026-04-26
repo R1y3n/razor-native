@@ -776,3 +776,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
 }
 
 static BOOL WINAPI ReadFile(HANDLE h, void *buf, DWORD len, DWORD *got, void *ovl)
+{
