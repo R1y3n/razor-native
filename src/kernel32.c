@@ -762,3 +762,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
     free(p);
     if (fd < 0) {
         rtl_set_last_error(errno == ENOENT ? ERROR_FILE_NOT_FOUND : ERROR_ACCESS_DENIED);
+        SHIM_LEAVE(); return INVALID_HANDLE_VALUE;
