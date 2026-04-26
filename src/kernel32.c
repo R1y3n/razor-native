@@ -760,3 +760,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
     }
     if (p) fd = open(p, oflag, 0666);
     free(p);
+    if (fd < 0) {
