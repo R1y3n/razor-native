@@ -769,3 +769,5 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
     if (slot == MAX_FILES) { close(fd); SHIM_LEAVE(); return INVALID_HANDLE_VALUE; }
     file_obj *f = calloc(1, sizeof(*f));
     f->fd = fd; f->path = strdup(path ? path : "");
+    files[slot] = f;
+    HANDLE h = (HANDLE)(intptr_t)slot;
