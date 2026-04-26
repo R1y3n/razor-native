@@ -773,3 +773,4 @@ static HANDLE WINAPI CreateFileA(const char *path, DWORD access, DWORD share,
     HANDLE h = (HANDLE)(intptr_t)slot;
     SHIM_LEAVE();
     return h;
+}
