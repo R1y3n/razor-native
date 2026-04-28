@@ -835,3 +835,4 @@ static BOOL WINAPI CloseHandle(HANDLE h)
 
 static DWORD WINAPI GetFileType(HANDLE h)
 {
+    SHIM_ENTER();
