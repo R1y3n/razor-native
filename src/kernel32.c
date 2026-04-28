@@ -803,3 +803,4 @@ static DWORD WINAPI SetFilePointer(HANDLE h, LONG dist, LONG *dist_high, DWORD w
     int w = whence == FILE_BEGIN ? SEEK_SET : whence == FILE_END ? SEEK_END : SEEK_CUR;
     off_t n = fd < 0 ? (off_t)-1 : lseek(fd, dist, w);
     SHIM_LEAVE();
+    return n == (off_t)-1 ? INVALID_SET_FILE_POINTER : (DWORD)n;
