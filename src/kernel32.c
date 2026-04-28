@@ -779,3 +779,5 @@ static BOOL WINAPI ReadFile(HANDLE h, void *buf, DWORD len, DWORD *got, void *ov
 {
     SHIM_ENTER();
     int fd = handle_to_fd(h);
+    ssize_t n = fd < 0 ? -1 : read(fd, buf, len);
+    if (got) *got = n > 0 ? (DWORD)n : 0;
