@@ -813,3 +813,4 @@ static BOOL WINAPI SetEndOfFile(HANDLE h)
     off_t pos = fd < 0 ? -1 : lseek(fd, 0, SEEK_CUR);
     BOOL r = pos >= 0 && ftruncate(fd, pos) == 0;
     SHIM_LEAVE(); return r;
+}
