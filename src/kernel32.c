@@ -782,3 +782,4 @@ static BOOL WINAPI ReadFile(HANDLE h, void *buf, DWORD len, DWORD *got, void *ov
     ssize_t n = fd < 0 ? -1 : read(fd, buf, len);
     if (got) *got = n > 0 ? (DWORD)n : 0;
     if (n < 0) rtl_set_last_error(ERROR_INVALID_HANDLE);
+    SHIM_LEAVE();
