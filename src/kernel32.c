@@ -810,3 +810,4 @@ static BOOL WINAPI SetEndOfFile(HANDLE h)
 {
     SHIM_ENTER();
     int fd = handle_to_fd(h);
+    off_t pos = fd < 0 ? -1 : lseek(fd, 0, SEEK_CUR);
