@@ -786,3 +786,4 @@ static BOOL WINAPI ReadFile(HANDLE h, void *buf, DWORD len, DWORD *got, void *ov
     return n >= 0;
 }
 
+static BOOL WINAPI WriteFile(HANDLE h, const void *buf, DWORD len, DWORD *wrote, void *ovl)
