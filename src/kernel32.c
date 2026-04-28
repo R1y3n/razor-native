@@ -837,3 +837,5 @@ static DWORD WINAPI GetFileType(HANDLE h)
 {
     SHIM_ENTER();
     DWORD r = FILE_TYPE_DISK;
+    intptr_t v = (intptr_t)h;
+    if (v == -10 || v == -11 || v == -12) r = FILE_TYPE_CHAR;
