@@ -824,3 +824,4 @@ static BOOL WINAPI CloseHandle(HANDLE h)
     SHIM_ENTER();
     intptr_t v = (intptr_t)h;
     BOOL r = TRUE;
+    if (v >= 0 && v < MAX_FILES && files[v]) {
