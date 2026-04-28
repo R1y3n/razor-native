@@ -815,3 +815,4 @@ static BOOL WINAPI SetEndOfFile(HANDLE h)
     SHIM_LEAVE(); return r;
 }
 static BOOL WINAPI FlushFileBuffers(HANDLE h)
+{
