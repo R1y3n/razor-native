@@ -784,3 +784,5 @@ static BOOL WINAPI ReadFile(HANDLE h, void *buf, DWORD len, DWORD *got, void *ov
     if (n < 0) rtl_set_last_error(ERROR_INVALID_HANDLE);
     SHIM_LEAVE();
     return n >= 0;
+}
+
