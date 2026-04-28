@@ -789,3 +789,4 @@ static BOOL WINAPI ReadFile(HANDLE h, void *buf, DWORD len, DWORD *got, void *ov
 static BOOL WINAPI WriteFile(HANDLE h, const void *buf, DWORD len, DWORD *wrote, void *ovl)
 {
     SHIM_ENTER();
+    int fd = handle_to_fd(h);
