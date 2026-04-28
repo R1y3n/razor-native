@@ -805,3 +805,5 @@ static DWORD WINAPI SetFilePointer(HANDLE h, LONG dist, LONG *dist_high, DWORD w
     SHIM_LEAVE();
     return n == (off_t)-1 ? INVALID_SET_FILE_POINTER : (DWORD)n;
 }
+
+static BOOL WINAPI SetEndOfFile(HANDLE h)
