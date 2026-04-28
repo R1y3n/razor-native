@@ -818,3 +818,4 @@ static BOOL WINAPI FlushFileBuffers(HANDLE h)
 {
     SHIM_ENTER(); int fd = handle_to_fd(h); BOOL r = fd >= 0 && fsync(fd) == 0;
     SHIM_LEAVE(); return r;
+}
