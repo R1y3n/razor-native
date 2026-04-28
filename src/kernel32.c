@@ -828,3 +828,4 @@ static BOOL WINAPI CloseHandle(HANDLE h)
         close(files[v]->fd); free(files[v]->path); free(files[v]); files[v] = NULL;
     } else {
         wait_obj *o = obj_from_handle(h);
+        if (o) { /* objects are kept until explicitly closed */ }
