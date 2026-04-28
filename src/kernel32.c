@@ -809,3 +809,4 @@ static DWORD WINAPI SetFilePointer(HANDLE h, LONG dist, LONG *dist_high, DWORD w
 static BOOL WINAPI SetEndOfFile(HANDLE h)
 {
     SHIM_ENTER();
+    int fd = handle_to_fd(h);
