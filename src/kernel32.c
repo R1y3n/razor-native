@@ -792,3 +792,4 @@ static BOOL WINAPI WriteFile(HANDLE h, const void *buf, DWORD len, DWORD *wrote,
     int fd = handle_to_fd(h);
     ssize_t n = fd < 0 ? -1 : write(fd, buf, len);
     if (wrote) *wrote = n > 0 ? (DWORD)n : 0;
+    SHIM_LEAVE();
