@@ -830,3 +830,4 @@ static BOOL WINAPI CloseHandle(HANDLE h)
         wait_obj *o = obj_from_handle(h);
         if (o) { /* objects are kept until explicitly closed */ }
     }
+    SHIM_LEAVE(); return r;
