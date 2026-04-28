@@ -826,3 +826,5 @@ static BOOL WINAPI CloseHandle(HANDLE h)
     BOOL r = TRUE;
     if (v >= 0 && v < MAX_FILES && files[v]) {
         close(files[v]->fd); free(files[v]->path); free(files[v]); files[v] = NULL;
+    } else {
+        wait_obj *o = obj_from_handle(h);
