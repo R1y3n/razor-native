@@ -832,3 +832,5 @@ static BOOL WINAPI CloseHandle(HANDLE h)
     }
     SHIM_LEAVE(); return r;
 }
+
+static DWORD WINAPI GetFileType(HANDLE h)
