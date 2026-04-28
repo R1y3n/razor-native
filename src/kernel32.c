@@ -825,3 +825,4 @@ static BOOL WINAPI CloseHandle(HANDLE h)
     intptr_t v = (intptr_t)h;
     BOOL r = TRUE;
     if (v >= 0 && v < MAX_FILES && files[v]) {
+        close(files[v]->fd); free(files[v]->path); free(files[v]); files[v] = NULL;
