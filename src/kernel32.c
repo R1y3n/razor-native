@@ -820,3 +820,4 @@ static BOOL WINAPI FlushFileBuffers(HANDLE h)
     SHIM_LEAVE(); return r;
 }
 static BOOL WINAPI CloseHandle(HANDLE h)
+{
