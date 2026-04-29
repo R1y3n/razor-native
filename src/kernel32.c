@@ -857,3 +857,4 @@ static BOOL WINAPI MoveFileA(const char *src, const char *dst)
 static BOOL WINAPI CreateDirectoryA(const char *path, void *sec)
 {
     SHIM_ENTER();
+    char *p = win_path(path);
