@@ -842,3 +842,5 @@ static DWORD WINAPI GetFileType(HANDLE h)
     SHIM_LEAVE(); return r;
 }
 
+static BOOL WINAPI DeleteFileA(const char *path)
+{
