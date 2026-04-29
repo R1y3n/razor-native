@@ -849,3 +849,4 @@ static BOOL WINAPI DeleteFileA(const char *path)
 }
 static BOOL WINAPI MoveFileA(const char *src, const char *dst)
 {
+    SHIM_ENTER();
