@@ -851,3 +851,4 @@ static BOOL WINAPI MoveFileA(const char *src, const char *dst)
 {
     SHIM_ENTER();
     char *a = win_path(src), *b = win_path(dst);
+    BOOL r = a && b && rename(a, b) == 0;
