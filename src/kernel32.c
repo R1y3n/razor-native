@@ -847,3 +847,5 @@ static BOOL WINAPI DeleteFileA(const char *path)
     SHIM_ENTER(); char *p = win_path(path); BOOL r = p && unlink(p) == 0; free(p);
     SHIM_LEAVE(); return r;
 }
+static BOOL WINAPI MoveFileA(const char *src, const char *dst)
+{
