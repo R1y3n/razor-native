@@ -853,3 +853,5 @@ static BOOL WINAPI MoveFileA(const char *src, const char *dst)
     char *a = win_path(src), *b = win_path(dst);
     BOOL r = a && b && rename(a, b) == 0;
     free(a); free(b); SHIM_LEAVE(); return r;
+}
+static BOOL WINAPI CreateDirectoryA(const char *path, void *sec)
