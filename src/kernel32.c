@@ -876,3 +876,4 @@ static DWORD WINAPI GetDriveTypeA(const char *path) { SHIM_ENTER(); SHIM_LEAVE()
  * expects.  The host root is Z:; only the small C: sandbox is mapped to C:. */
 static void host_to_win_path(const char *host, char *out, size_t len)
 {
+    char cprefix[PATH_MAX];
