@@ -908,3 +908,4 @@ static BOOL WINAPI GetCurrentDirectoryA(DWORD len, char *buf)
     SHIM_LEAVE(); return TRUE;
 }
 static BOOL WINAPI SetCurrentDirectoryA(const char *path)
+{
