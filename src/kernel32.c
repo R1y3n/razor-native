@@ -861,3 +861,4 @@ static BOOL WINAPI CreateDirectoryA(const char *path, void *sec)
     BOOL r = FALSE;
     if (p) {
         int e = 0;
+        if (mkdir(p, 0777) == 0) r = TRUE;
