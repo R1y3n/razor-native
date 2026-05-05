@@ -868,3 +868,5 @@ static BOOL WINAPI CreateDirectoryA(const char *path, void *sec)
         TRACE("CreateDirectoryA(%s) -> %s [cwd=%s] = %d errno=%d", path ? path : "?", p, cwd, r, e);
     }
     free(p);
+    SHIM_LEAVE(); return r;
+}
