@@ -865,3 +865,4 @@ static BOOL WINAPI CreateDirectoryA(const char *path, void *sec)
         else { e = errno; if (e == EEXIST) { r = TRUE; rtl_set_last_error(ERROR_ALREADY_EXISTS); }
                else rtl_set_last_error(ERROR_ACCESS_DENIED); }
         char cwd[PATH_MAX]; if (!getcwd(cwd, sizeof(cwd))) strcpy(cwd, "?");
+        TRACE("CreateDirectoryA(%s) -> %s [cwd=%s] = %d errno=%d", path ? path : "?", p, cwd, r, e);
