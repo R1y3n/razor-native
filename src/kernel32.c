@@ -860,3 +860,4 @@ static BOOL WINAPI CreateDirectoryA(const char *path, void *sec)
     char *p = win_path(path);
     BOOL r = FALSE;
     if (p) {
+        int e = 0;
