@@ -894,3 +894,4 @@ static void host_to_win_path(const char *host, char *out, size_t len)
         out[pos++] = (*p == '/') ? '\\' : *p;
     out[pos] = 0;
 }
+
