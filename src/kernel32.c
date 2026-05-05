@@ -870,3 +870,4 @@ static BOOL WINAPI CreateDirectoryA(const char *path, void *sec)
     free(p);
     SHIM_LEAVE(); return r;
 }
+static DWORD WINAPI GetDriveTypeA(const char *path) { SHIM_ENTER(); SHIM_LEAVE(); return 3; }
