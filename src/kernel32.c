@@ -867,3 +867,4 @@ static BOOL WINAPI CreateDirectoryA(const char *path, void *sec)
         char cwd[PATH_MAX]; if (!getcwd(cwd, sizeof(cwd))) strcpy(cwd, "?");
         TRACE("CreateDirectoryA(%s) -> %s [cwd=%s] = %d errno=%d", path ? path : "?", p, cwd, r, e);
     }
+    free(p);
