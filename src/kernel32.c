@@ -898,3 +898,4 @@ static void host_to_win_path(const char *host, char *out, size_t len)
 static BOOL WINAPI GetCurrentDirectoryA(DWORD len, char *buf)
 {
     SHIM_ENTER();
+    char host[PATH_MAX];
