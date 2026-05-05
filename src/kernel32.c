@@ -902,3 +902,4 @@ static BOOL WINAPI GetCurrentDirectoryA(DWORD len, char *buf)
     if (!getcwd(host, sizeof(host))) {
         TRACE("GetCurrentDirectoryA(%u) failed errno=%d", len, errno);
         SHIM_LEAVE(); return FALSE;
+    }
