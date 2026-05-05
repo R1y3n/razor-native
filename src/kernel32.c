@@ -878,3 +878,4 @@ static void host_to_win_path(const char *host, char *out, size_t len)
 {
     char cprefix[PATH_MAX];
     const char *rest = host;
+    char drive = 'Z';
