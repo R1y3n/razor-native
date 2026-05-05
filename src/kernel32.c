@@ -873,3 +873,4 @@ static BOOL WINAPI CreateDirectoryA(const char *path, void *sec)
 static DWORD WINAPI GetDriveTypeA(const char *path) { SHIM_ENTER(); SHIM_LEAVE(); return 3; }
 
 /* Convert an absolute host path into the Wine-style Windows path the game
+ * expects.  The host root is Z:; only the small C: sandbox is mapped to C:. */
