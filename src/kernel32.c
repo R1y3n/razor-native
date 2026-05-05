@@ -910,3 +910,5 @@ static BOOL WINAPI GetCurrentDirectoryA(DWORD len, char *buf)
 static BOOL WINAPI SetCurrentDirectoryA(const char *path)
 {
     SHIM_ENTER();
+    char *p = win_path(path);
+    BOOL r = p && chdir(p) == 0;
