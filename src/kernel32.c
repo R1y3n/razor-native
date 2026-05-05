@@ -881,3 +881,4 @@ static void host_to_win_path(const char *host, char *out, size_t len)
     char drive = 'Z';
 
     snprintf(cprefix, sizeof(cprefix), "%s/sandbox/c", g_game_dir);
+    size_t clen = strlen(cprefix);
