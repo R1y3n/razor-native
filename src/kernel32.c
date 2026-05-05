@@ -900,3 +900,5 @@ static BOOL WINAPI GetCurrentDirectoryA(DWORD len, char *buf)
     SHIM_ENTER();
     char host[PATH_MAX];
     if (!getcwd(host, sizeof(host))) {
+        TRACE("GetCurrentDirectoryA(%u) failed errno=%d", len, errno);
+        SHIM_LEAVE(); return FALSE;
