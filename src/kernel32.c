@@ -874,3 +874,5 @@ static DWORD WINAPI GetDriveTypeA(const char *path) { SHIM_ENTER(); SHIM_LEAVE()
 
 /* Convert an absolute host path into the Wine-style Windows path the game
  * expects.  The host root is Z:; only the small C: sandbox is mapped to C:. */
+static void host_to_win_path(const char *host, char *out, size_t len)
+{
