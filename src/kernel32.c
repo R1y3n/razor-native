@@ -892,3 +892,4 @@ static void host_to_win_path(const char *host, char *out, size_t len)
     if (pos + 3 < len) { out[pos++] = drive; out[pos++] = ':'; out[pos++] = '\\'; }
     for (const char *p = rest; *p && pos + 1 < len; p++)
         out[pos++] = (*p == '/') ? '\\' : *p;
+    out[pos] = 0;
