@@ -913,3 +913,4 @@ static BOOL WINAPI SetCurrentDirectoryA(const char *path)
     char *p = win_path(path);
     BOOL r = p && chdir(p) == 0;
     TRACE("SetCurrentDirectoryA(%s) -> %s = %d errno=%d",
+          path ? path : "?", p ? p : "(null)", r, errno);
