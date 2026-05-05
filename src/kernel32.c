@@ -862,3 +862,4 @@ static BOOL WINAPI CreateDirectoryA(const char *path, void *sec)
     if (p) {
         int e = 0;
         if (mkdir(p, 0777) == 0) r = TRUE;
+        else { e = errno; if (e == EEXIST) { r = TRUE; rtl_set_last_error(ERROR_ALREADY_EXISTS); }
