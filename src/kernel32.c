@@ -937,3 +937,5 @@ static DWORD WINAPI GetFullPathNameA(const char *path, DWORD len, char *buf, cha
     }
     SHIM_LEAVE(); return (DWORD)n;
 }
+
+static DWORD WINAPI GetModuleFileNameA(HMODULE mod, char *buf, DWORD len)
