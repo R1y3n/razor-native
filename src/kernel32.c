@@ -926,3 +926,5 @@ static DWORD WINAPI GetFullPathNameA(const char *path, DWORD len, char *buf, cha
     else {
         char cwd[PATH_MAX]; getcwd(cwd, sizeof(cwd));
         snprintf(host, sizeof(host), "%s/%s", cwd, p ? p : "");
+    }
+    free(p);
