@@ -941,3 +941,4 @@ static DWORD WINAPI GetFullPathNameA(const char *path, DWORD len, char *buf, cha
 static DWORD WINAPI GetModuleFileNameA(HMODULE mod, char *buf, DWORD len)
 {
     SHIM_ENTER();
+    char host[PATH_MAX], exe[PATH_MAX];
