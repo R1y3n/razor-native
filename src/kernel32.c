@@ -916,3 +916,5 @@ static BOOL WINAPI SetCurrentDirectoryA(const char *path)
           path ? path : "?", p ? p : "(null)", r, errno);
     free(p);
     SHIM_LEAVE(); return r;
+}
+static DWORD WINAPI GetFullPathNameA(const char *path, DWORD len, char *buf, char **filepart)
