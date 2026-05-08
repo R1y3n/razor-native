@@ -933,3 +933,4 @@ static DWORD WINAPI GetFullPathNameA(const char *path, DWORD len, char *buf, cha
     if (buf && len) { size_t k = n < len ? n : len - 1; memcpy(buf, abs, k); buf[k] = 0; }
     if (filepart && buf) {
         char *slash = strrchr(abs, '\\');
+        *filepart = buf + (slash ? (size_t)(slash - abs) + 1 : 0);
