@@ -930,3 +930,4 @@ static DWORD WINAPI GetFullPathNameA(const char *path, DWORD len, char *buf, cha
     free(p);
     host_to_win_path(host, abs, sizeof(abs));
     size_t n = strlen(abs);
+    if (buf && len) { size_t k = n < len ? n : len - 1; memcpy(buf, abs, k); buf[k] = 0; }
