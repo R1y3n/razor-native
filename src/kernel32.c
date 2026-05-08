@@ -942,3 +942,5 @@ static DWORD WINAPI GetModuleFileNameA(HMODULE mod, char *buf, DWORD len)
 {
     SHIM_ENTER();
     char host[PATH_MAX], exe[PATH_MAX];
+    snprintf(host, sizeof(host), "%s/Razor.exe", g_bin_dir);
+    host_to_win_path(host, exe, sizeof(exe));
