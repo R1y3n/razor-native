@@ -915,3 +915,4 @@ static BOOL WINAPI SetCurrentDirectoryA(const char *path)
     TRACE("SetCurrentDirectoryA(%s) -> %s = %d errno=%d",
           path ? path : "?", p ? p : "(null)", r, errno);
     free(p);
+    SHIM_LEAVE(); return r;
