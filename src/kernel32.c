@@ -962,3 +962,4 @@ static HMODULE WINAPI GetModuleHandleA(const char *name)
 static void *WINAPI GetProcAddress(HMODULE mod, const char *name)
 {
     SHIM_ENTER();
+    const char *dll = registry_module_name(mod);
