@@ -970,3 +970,4 @@ static void *WINAPI GetProcAddress(HMODULE mod, const char *name)
     SHIM_LEAVE(); return r;
 }
 
+static HMODULE WINAPI LoadLibraryA(const char *name)
