@@ -957,3 +957,4 @@ static HMODULE WINAPI GetModuleHandleA(const char *name)
     else r = registry_module(name);
     if (!r) rtl_set_last_error(ERROR_FILE_NOT_FOUND);
     SHIM_LEAVE(); return r;
+}
