@@ -965,3 +965,4 @@ static void *WINAPI GetProcAddress(HMODULE mod, const char *name)
     const char *dll = registry_module_name(mod);
     void *r = NULL;
     if (dll) r = (void *)registry_find(dll, name);
+    if (!r && name && name[0] == '#') r = (void *)registry_find_ordinal(dll, strtoul(name + 1, NULL, 10));
