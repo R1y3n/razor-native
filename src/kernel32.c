@@ -982,3 +982,4 @@ static HMODULE WINAPI LoadLibraryA(const char *name)
     if (!r) rtl_set_last_error(ERROR_FILE_NOT_FOUND);
     TRACE("LoadLibraryA(%s) = %p", name, r);
     SHIM_LEAVE(); return r;
+}
