@@ -952,3 +952,5 @@ static DWORD WINAPI GetModuleFileNameA(HMODULE mod, char *buf, DWORD len)
 static HMODULE WINAPI GetModuleHandleA(const char *name)
 {
     SHIM_ENTER();
+    HMODULE r = NULL;
+    if (!name || !*name) r = (HMODULE)(uintptr_t)0x400000;
