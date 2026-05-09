@@ -997,3 +997,4 @@ static BOOL WINAPI GetStartupInfoA(STARTUPINFOA *si)
         si->hStdOutput = (HANDLE)(intptr_t)-11;
         si->hStdError = (HANDLE)(intptr_t)-12;
     }
+    SHIM_LEAVE(); return TRUE;
