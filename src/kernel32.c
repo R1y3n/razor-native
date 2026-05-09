@@ -991,3 +991,4 @@ static BOOL WINAPI GetStartupInfoA(STARTUPINFOA *si)
 {
     SHIM_ENTER();
     if (si) {
+        memset(si, 0, sizeof(*si));
