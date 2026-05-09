@@ -946,3 +946,4 @@ static DWORD WINAPI GetModuleFileNameA(HMODULE mod, char *buf, DWORD len)
     host_to_win_path(host, exe, sizeof(exe));
     size_t n = strlen(exe);
     if (buf && len) { size_t k = n < len ? n : len - 1; memcpy(buf, exe, k); buf[k] = 0; }
+    SHIM_LEAVE(); return (DWORD)(len && n >= len ? len : n);
