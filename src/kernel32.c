@@ -989,3 +989,5 @@ static WCHAR *WINAPI GetCommandLineW(void) { SHIM_ENTER(); WCHAR *s = g_unicode_
 
 static BOOL WINAPI GetStartupInfoA(STARTUPINFOA *si)
 {
+    SHIM_ENTER();
+    if (si) {
