@@ -1003,3 +1003,4 @@ static BOOL WINAPI GetStartupInfoA(STARTUPINFOA *si)
 static HANDLE WINAPI GetStdHandle(DWORD which)
 {
     SHIM_ENTER();
+    HANDLE h = (HANDLE)(intptr_t)(which == STD_INPUT_HANDLE_V ? -10 : which == -11 ? -11 : -12);
