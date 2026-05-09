@@ -994,3 +994,5 @@ static BOOL WINAPI GetStartupInfoA(STARTUPINFOA *si)
         memset(si, 0, sizeof(*si));
         si->dwFlags = 0;
         si->hStdInput = (HANDLE)(intptr_t)-10;
+        si->hStdOutput = (HANDLE)(intptr_t)-11;
+        si->hStdError = (HANDLE)(intptr_t)-12;
