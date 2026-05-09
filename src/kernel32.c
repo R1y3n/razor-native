@@ -999,3 +999,4 @@ static BOOL WINAPI GetStartupInfoA(STARTUPINFOA *si)
     }
     SHIM_LEAVE(); return TRUE;
 }
+
