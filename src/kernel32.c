@@ -949,3 +949,4 @@ static DWORD WINAPI GetModuleFileNameA(HMODULE mod, char *buf, DWORD len)
     SHIM_LEAVE(); return (DWORD)(len && n >= len ? len : n);
 }
 
+static HMODULE WINAPI GetModuleHandleA(const char *name)
