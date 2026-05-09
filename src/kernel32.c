@@ -973,3 +973,5 @@ static void *WINAPI GetProcAddress(HMODULE mod, const char *name)
 static HMODULE WINAPI LoadLibraryA(const char *name)
 {
     SHIM_ENTER();
+    HMODULE r = registry_module(name);
+    if (!r) {
