@@ -1007,3 +1007,4 @@ static HANDLE WINAPI GetStdHandle(DWORD which)
     SHIM_LEAVE(); return h;
 }
 static BOOL WINAPI SetStdHandle(DWORD which, HANDLE h) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
+static BOOL WINAPI SetHandleCount(DWORD n) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
