@@ -1008,3 +1008,4 @@ static HANDLE WINAPI GetStdHandle(DWORD which)
 }
 static BOOL WINAPI SetStdHandle(DWORD which, HANDLE h) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
 static BOOL WINAPI SetHandleCount(DWORD n) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
+static BOOL WINAPI SetConsoleScreenBufferSize(HANDLE h, void *size) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
