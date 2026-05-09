@@ -984,3 +984,5 @@ static HMODULE WINAPI LoadLibraryA(const char *name)
     SHIM_LEAVE(); return r;
 }
 
+static char *WINAPI GetCommandLineA(void) { SHIM_ENTER(); char *s = g_cmdline; SHIM_LEAVE(); return s; }
+static WCHAR *WINAPI GetCommandLineW(void) { SHIM_ENTER(); WCHAR *s = g_unicode_cmdline; SHIM_LEAVE(); return s; }
