@@ -988,3 +988,4 @@ static char *WINAPI GetCommandLineA(void) { SHIM_ENTER(); char *s = g_cmdline; S
 static WCHAR *WINAPI GetCommandLineW(void) { SHIM_ENTER(); WCHAR *s = g_unicode_cmdline; SHIM_LEAVE(); return s; }
 
 static BOOL WINAPI GetStartupInfoA(STARTUPINFOA *si)
+{
