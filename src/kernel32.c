@@ -979,3 +979,5 @@ static HMODULE WINAPI LoadLibraryA(const char *name)
         const char *slash = strrchr(name, '\\');
         if (slash) r = registry_module(slash + 1);
     }
+    if (!r) rtl_set_last_error(ERROR_FILE_NOT_FOUND);
+    TRACE("LoadLibraryA(%s) = %p", name, r);
