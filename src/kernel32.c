@@ -1000,3 +1000,5 @@ static BOOL WINAPI GetStartupInfoA(STARTUPINFOA *si)
     SHIM_LEAVE(); return TRUE;
 }
 
+static HANDLE WINAPI GetStdHandle(DWORD which)
+{
