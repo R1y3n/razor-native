@@ -983,3 +983,4 @@ static HMODULE WINAPI LoadLibraryA(const char *name)
     TRACE("LoadLibraryA(%s) = %p", name, r);
     SHIM_LEAVE(); return r;
 }
+
