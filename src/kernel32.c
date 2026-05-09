@@ -977,3 +977,4 @@ static HMODULE WINAPI LoadLibraryA(const char *name)
     if (!r) {
         /* strip path */
         const char *slash = strrchr(name, '\\');
+        if (slash) r = registry_module(slash + 1);
