@@ -1039,3 +1039,4 @@ static WCHAR *WINAPI GetEnvironmentStringsW(void)
         for (char *q = p; *q && n < 16380; q++) buf[n++] = (WCHAR)(unsigned char)*q;
         if (n < 16380) buf[n++] = 0;
     }
+    if (n < 16382) buf[n++] = 0;
