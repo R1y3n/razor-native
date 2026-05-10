@@ -1067,3 +1067,4 @@ static BOOL WINAPI SetEnvironmentVariableA(const char *name, const char *val)
         TRACE("SetEnvironmentVariableA(%s) = %s (hidden drive var)", name, val ? val : "(null)");
     } else {
         r = (val ? setenv(name, val, 1) : unsetenv(name)) == 0;
+    }
