@@ -1028,3 +1028,4 @@ static char *WINAPI GetEnvironmentStrings(void)
         for (int i = 0; i < count; i++) g_env[i] = strdup(environ[i]);
     }
     SHIM_LEAVE(); return *g_env;
+}
