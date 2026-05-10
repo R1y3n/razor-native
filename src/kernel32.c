@@ -1084,3 +1084,5 @@ static HANDLE WINAPI FindFirstFileA(const char *pattern, WIN32_FIND_DATAA *out)
     if (slash) {
         *slash = 0;
         snprintf(ctx->pattern, sizeof(ctx->pattern), "%s", slash + 1);
+    } else snprintf(ctx->pattern, sizeof(ctx->pattern), "*");
+    /* Win32's canonical "*.*" means "all entries", including names without
