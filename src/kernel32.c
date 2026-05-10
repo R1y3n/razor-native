@@ -1062,3 +1062,4 @@ static BOOL WINAPI SetEnvironmentVariableA(const char *name, const char *val)
     /* Windows allows hidden drive-current-directory variables such as "=Z:";
      * POSIX setenv rejects names containing '='.  The game only needs the
      * call to succeed, so track these in a tiny table instead. */
+    BOOL r = TRUE;
