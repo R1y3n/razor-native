@@ -1030,3 +1030,4 @@ static char *WINAPI GetEnvironmentStrings(void)
     SHIM_LEAVE(); return *g_env;
 }
 static WCHAR *WINAPI GetEnvironmentStringsW(void)
+{
