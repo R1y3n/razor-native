@@ -1080,3 +1080,4 @@ static HANDLE WINAPI FindFirstFileA(const char *pattern, WIN32_FIND_DATAA *out)
     SHIM_ENTER();
     char *p = win_path(pattern);
     char *slash = strrchr(p, '/');
+    find_ctx *ctx = calloc(1, sizeof(*ctx));
