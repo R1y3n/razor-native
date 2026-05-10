@@ -1077,3 +1077,4 @@ static BOOL WINAPI FindClose(HANDLE h);
 
 static HANDLE WINAPI FindFirstFileA(const char *pattern, WIN32_FIND_DATAA *out)
 {
+    SHIM_ENTER();
