@@ -1068,3 +1068,5 @@ static BOOL WINAPI SetEnvironmentVariableA(const char *name, const char *val)
     } else {
         r = (val ? setenv(name, val, 1) : unsetenv(name)) == 0;
     }
+    SHIM_LEAVE(); return r;
+}
