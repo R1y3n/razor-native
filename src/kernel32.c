@@ -1021,3 +1021,5 @@ static char **g_env = NULL;
 static char *WINAPI GetEnvironmentStrings(void)
 {
     SHIM_ENTER();
+    if (!g_env) {
+        extern char **environ;
