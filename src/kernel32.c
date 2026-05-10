@@ -1042,3 +1042,5 @@ static WCHAR *WINAPI GetEnvironmentStringsW(void)
     if (n < 16382) buf[n++] = 0;
     buf[n] = 0;
     SHIM_LEAVE(); return buf;
+}
+static BOOL WINAPI FreeEnvironmentStringsA(char *e) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
