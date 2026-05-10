@@ -1031,3 +1031,5 @@ static char *WINAPI GetEnvironmentStrings(void)
 }
 static WCHAR *WINAPI GetEnvironmentStringsW(void)
 {
+    SHIM_ENTER();
+    char *e = GetEnvironmentStrings();
