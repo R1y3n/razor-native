@@ -1086,3 +1086,4 @@ static HANDLE WINAPI FindFirstFileA(const char *pattern, WIN32_FIND_DATAA *out)
         snprintf(ctx->pattern, sizeof(ctx->pattern), "%s", slash + 1);
     } else snprintf(ctx->pattern, sizeof(ctx->pattern), "*");
     /* Win32's canonical "*.*" means "all entries", including names without
+     * a dot (directories such as Cfg/Music, README, etc).  POSIX fnmatch
