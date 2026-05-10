@@ -1059,3 +1059,4 @@ static DWORD WINAPI GetEnvironmentVariableA(const char *name, char *buf, DWORD l
 static BOOL WINAPI SetEnvironmentVariableA(const char *name, const char *val)
 {
     SHIM_ENTER();
+    /* Windows allows hidden drive-current-directory variables such as "=Z:";
