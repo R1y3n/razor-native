@@ -1051,3 +1051,4 @@ static DWORD WINAPI GetEnvironmentVariableA(const char *name, char *buf, DWORD l
     const char *v = getenv(name);
     DWORD n = 0;
     if (v) {
+        n = strlen(v);
