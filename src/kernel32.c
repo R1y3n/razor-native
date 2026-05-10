@@ -1073,3 +1073,5 @@ static BOOL WINAPI SetEnvironmentVariableA(const char *name, const char *val)
 
 /* ---------------- directory enumeration ---------------- */
 static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out);
+static BOOL WINAPI FindClose(HANDLE h);
+
