@@ -1063,3 +1063,5 @@ static BOOL WINAPI SetEnvironmentVariableA(const char *name, const char *val)
      * POSIX setenv rejects names containing '='.  The game only needs the
      * call to succeed, so track these in a tiny table instead. */
     BOOL r = TRUE;
+    if (name && name[0] == '=') {
+        TRACE("SetEnvironmentVariableA(%s) = %s (hidden drive var)", name, val ? val : "(null)");
