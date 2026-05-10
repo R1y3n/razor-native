@@ -1010,3 +1010,5 @@ static BOOL WINAPI SetStdHandle(DWORD which, HANDLE h) { SHIM_ENTER(); SHIM_LEAV
 static BOOL WINAPI SetHandleCount(DWORD n) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
 static BOOL WINAPI SetConsoleScreenBufferSize(HANDLE h, void *size) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
 static BOOL WINAPI AllocConsole(void) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
+static BOOL WINAPI FreeConsole(void) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
+static DWORD WINAPI GetConsoleTitleA(char *buf, DWORD n)
