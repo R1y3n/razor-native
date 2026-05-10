@@ -1044,3 +1044,4 @@ static WCHAR *WINAPI GetEnvironmentStringsW(void)
     SHIM_LEAVE(); return buf;
 }
 static BOOL WINAPI FreeEnvironmentStringsA(char *e) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
+static BOOL WINAPI FreeEnvironmentStringsW(WCHAR *e) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
