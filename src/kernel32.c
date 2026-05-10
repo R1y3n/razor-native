@@ -1015,3 +1015,5 @@ static DWORD WINAPI GetConsoleTitleA(char *buf, DWORD n)
 {
     SHIM_ENTER(); if (buf && n) buf[0] = 0; SHIM_LEAVE(); return 0;
 }
+
+/* environment */
