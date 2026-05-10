@@ -1019,3 +1019,4 @@ static DWORD WINAPI GetConsoleTitleA(char *buf, DWORD n)
 /* environment */
 static char **g_env = NULL;
 static char *WINAPI GetEnvironmentStrings(void)
+{
