@@ -1056,3 +1056,4 @@ static DWORD WINAPI GetEnvironmentVariableA(const char *name, char *buf, DWORD l
     } else rtl_set_last_error(ERROR_FILE_NOT_FOUND);
     SHIM_LEAVE(); return n;
 }
+static BOOL WINAPI SetEnvironmentVariableA(const char *name, const char *val)
