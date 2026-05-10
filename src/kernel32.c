@@ -1054,3 +1054,4 @@ static DWORD WINAPI GetEnvironmentVariableA(const char *name, char *buf, DWORD l
         n = strlen(v);
         if (buf && len) { DWORD k = n < len ? n : len - 1; memcpy(buf, v, k); buf[k] = 0; }
     } else rtl_set_last_error(ERROR_FILE_NOT_FOUND);
+    SHIM_LEAVE(); return n;
