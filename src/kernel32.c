@@ -1049,3 +1049,4 @@ static DWORD WINAPI GetEnvironmentVariableA(const char *name, char *buf, DWORD l
 {
     SHIM_ENTER();
     const char *v = getenv(name);
+    DWORD n = 0;
