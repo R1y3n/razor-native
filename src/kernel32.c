@@ -1024,3 +1024,4 @@ static char *WINAPI GetEnvironmentStrings(void)
     if (!g_env) {
         extern char **environ;
         int count = 0; while (environ[count]) count++;
+        g_env = calloc(count + 2, sizeof(char *));
