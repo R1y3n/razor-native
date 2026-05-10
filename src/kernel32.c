@@ -1025,3 +1025,4 @@ static char *WINAPI GetEnvironmentStrings(void)
         extern char **environ;
         int count = 0; while (environ[count]) count++;
         g_env = calloc(count + 2, sizeof(char *));
+        for (int i = 0; i < count; i++) g_env[i] = strdup(environ[i]);
