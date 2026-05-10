@@ -1071,3 +1071,4 @@ static BOOL WINAPI SetEnvironmentVariableA(const char *name, const char *val)
     SHIM_LEAVE(); return r;
 }
 
+/* ---------------- directory enumeration ---------------- */
