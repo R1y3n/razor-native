@@ -1045,3 +1045,4 @@ static WCHAR *WINAPI GetEnvironmentStringsW(void)
 }
 static BOOL WINAPI FreeEnvironmentStringsA(char *e) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
 static BOOL WINAPI FreeEnvironmentStringsW(WCHAR *e) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
+static DWORD WINAPI GetEnvironmentVariableA(const char *name, char *buf, DWORD len)
