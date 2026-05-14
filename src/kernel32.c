@@ -1118,3 +1118,4 @@ static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out)
         out->ftLastAccessTime = out->ftCreationTime;
         out->ftLastWriteTime = out->ftCreationTime;
         out->nFileSizeHigh = (DWORD)(((uint64_t)st.st_size) >> 32);
+        out->nFileSizeLow = (DWORD)st.st_size;
