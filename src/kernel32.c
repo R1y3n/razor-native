@@ -1162,3 +1162,5 @@ static void WINAPI InitializeCriticalSection(void *cs) { get_cs(cs); }
 static void WINAPI DeleteCriticalSection(void *cs)
 {
     SHIM_ENTER();
+    pthread_mutex_lock(&g_lock);
+    cs_map **pp = &css;
