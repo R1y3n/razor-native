@@ -1138,3 +1138,4 @@ static BOOL WINAPI FindClose(HANDLE h)
     SHIM_LEAVE(); return TRUE;
 }
 
+/* ---------------- critical sections, TLS, interlocked ---------------- */
