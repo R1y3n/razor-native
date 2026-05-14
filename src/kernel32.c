@@ -1139,3 +1139,4 @@ static BOOL WINAPI FindClose(HANDLE h)
 }
 
 /* ---------------- critical sections, TLS, interlocked ---------------- */
+static cs_obj *get_cs(void *key)
