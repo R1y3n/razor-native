@@ -1109,3 +1109,4 @@ static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out)
     while ((de = readdir(ctx->dir)) != NULL) {
         if (fnmatch(ctx->pattern, de->d_name, FNM_CASEFOLD) != 0) continue;
         char full[PATH_MAX];
+        snprintf(full, sizeof(full), "%s/%s", ctx->base, de->d_name);
