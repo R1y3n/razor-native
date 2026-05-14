@@ -1115,3 +1115,5 @@ static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out)
         memset(out, 0, sizeof(*out));
         out->dwFileAttributes = S_ISDIR(st.st_mode) ? 0x10 : 0x20;
         FILETIME_from_time(&out->ftCreationTime, st.st_mtime);
+        out->ftLastAccessTime = out->ftCreationTime;
+        out->ftLastWriteTime = out->ftCreationTime;
