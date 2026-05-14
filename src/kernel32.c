@@ -1154,3 +1154,4 @@ static cs_obj *get_cs(void *key)
         m->cs.inited = 1;
         m->next = css; css = m;
     }
+    pthread_mutex_unlock(&g_lock);
