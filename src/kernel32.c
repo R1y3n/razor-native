@@ -1136,3 +1136,5 @@ static BOOL WINAPI FindClose(HANDLE h)
         free(ctx);
     }
     SHIM_LEAVE(); return TRUE;
+}
+
