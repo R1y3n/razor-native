@@ -1105,3 +1105,5 @@ static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out)
     find_ctx *ctx = (find_ctx *)h;
     BOOL r = FALSE;
     if (!ctx) { SHIM_LEAVE(); return FALSE; }
+    struct dirent *de;
+    while ((de = readdir(ctx->dir)) != NULL) {
