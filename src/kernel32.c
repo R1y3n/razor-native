@@ -1091,3 +1091,4 @@ static HANDLE WINAPI FindFirstFileA(const char *pattern, WIN32_FIND_DATAA *out)
     if (!strcmp(ctx->pattern, "*.*")) snprintf(ctx->pattern, sizeof(ctx->pattern), "*");
     snprintf(ctx->base, sizeof(ctx->base), "%s", p[0] ? p : ".");
     free(p);
+    ctx->dir = opendir(ctx->base);
