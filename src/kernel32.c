@@ -1151,3 +1151,4 @@ static cs_obj *get_cs(void *key)
         pthread_mutexattr_init(&attr);
         pthread_mutexattr_settype(&attr, PTHREAD_MUTEX_RECURSIVE);
         pthread_mutex_init(&m->cs.m, &attr);
+        m->cs.inited = 1;
