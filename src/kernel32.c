@@ -1157,3 +1157,5 @@ static cs_obj *get_cs(void *key)
     pthread_mutex_unlock(&g_lock);
     return &m->cs;
 }
+
+static void WINAPI InitializeCriticalSection(void *cs) { get_cs(cs); }
