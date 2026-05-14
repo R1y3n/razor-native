@@ -1161,3 +1161,4 @@ static cs_obj *get_cs(void *key)
 static void WINAPI InitializeCriticalSection(void *cs) { get_cs(cs); }
 static void WINAPI DeleteCriticalSection(void *cs)
 {
+    SHIM_ENTER();
