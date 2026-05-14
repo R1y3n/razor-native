@@ -1122,3 +1122,4 @@ static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out)
         snprintf(out->cFileName, sizeof(out->cFileName), "%s", de->d_name);
         r = TRUE;
         break;
+    }
