@@ -1099,3 +1099,5 @@ static HANDLE WINAPI FindFirstFileA(const char *pattern, WIN32_FIND_DATAA *out)
     return h;
 }
 
+static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out)
+{
