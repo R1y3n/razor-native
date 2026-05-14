@@ -1112,3 +1112,4 @@ static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out)
         snprintf(full, sizeof(full), "%s/%s", ctx->base, de->d_name);
         struct stat st;
         if (stat(full, &st) != 0) continue;
+        memset(out, 0, sizeof(*out));
