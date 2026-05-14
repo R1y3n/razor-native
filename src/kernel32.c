@@ -1135,3 +1135,4 @@ static BOOL WINAPI FindClose(HANDLE h)
         if (ctx->dir) closedir(ctx->dir);
         free(ctx);
     }
+    SHIM_LEAVE(); return TRUE;
