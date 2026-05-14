@@ -1097,3 +1097,4 @@ static HANDLE WINAPI FindFirstFileA(const char *pattern, WIN32_FIND_DATAA *out)
     HANDLE h = (HANDLE)ctx;
     if (!FindNextFileA(h, out)) { FindClose(h); rtl_set_last_error(ERROR_FILE_NOT_FOUND); return INVALID_HANDLE_VALUE; }
     return h;
+}
