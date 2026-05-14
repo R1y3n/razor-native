@@ -1147,3 +1147,5 @@ static cs_obj *get_cs(void *key)
     if (!m) {
         m = calloc(1, sizeof(*m));
         m->key = key;
+        pthread_mutexattr_t attr;
+        pthread_mutexattr_init(&attr);
