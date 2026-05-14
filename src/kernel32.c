@@ -1146,3 +1146,4 @@ static cs_obj *get_cs(void *key)
     while (m && m->key != key) m = m->next;
     if (!m) {
         m = calloc(1, sizeof(*m));
+        m->key = key;
