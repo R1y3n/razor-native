@@ -1131,3 +1131,5 @@ static BOOL WINAPI FindClose(HANDLE h)
 {
     SHIM_ENTER();
     if (h && h != INVALID_HANDLE_VALUE) {
+        find_ctx *ctx = (find_ctx *)h;
+        if (ctx->dir) closedir(ctx->dir);
