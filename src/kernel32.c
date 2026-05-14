@@ -1141,3 +1141,5 @@ static BOOL WINAPI FindClose(HANDLE h)
 /* ---------------- critical sections, TLS, interlocked ---------------- */
 static cs_obj *get_cs(void *key)
 {
+    pthread_mutex_lock(&g_lock);
+    cs_map *m = css;
