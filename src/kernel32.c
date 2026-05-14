@@ -1113,3 +1113,4 @@ static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out)
         struct stat st;
         if (stat(full, &st) != 0) continue;
         memset(out, 0, sizeof(*out));
+        out->dwFileAttributes = S_ISDIR(st.st_mode) ? 0x10 : 0x20;
