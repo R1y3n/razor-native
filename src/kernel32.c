@@ -1092,3 +1092,4 @@ static HANDLE WINAPI FindFirstFileA(const char *pattern, WIN32_FIND_DATAA *out)
     snprintf(ctx->base, sizeof(ctx->base), "%s", p[0] ? p : ".");
     free(p);
     ctx->dir = opendir(ctx->base);
+    if (!ctx->dir) { free(ctx); rtl_set_last_error(ERROR_FILE_NOT_FOUND); SHIM_LEAVE(); return INVALID_HANDLE_VALUE; }
