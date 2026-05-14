@@ -1143,3 +1143,4 @@ static cs_obj *get_cs(void *key)
 {
     pthread_mutex_lock(&g_lock);
     cs_map *m = css;
+    while (m && m->key != key) m = m->next;
