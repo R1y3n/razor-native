@@ -1120,3 +1120,5 @@ static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out)
         out->nFileSizeHigh = (DWORD)(((uint64_t)st.st_size) >> 32);
         out->nFileSizeLow = (DWORD)st.st_size;
         snprintf(out->cFileName, sizeof(out->cFileName), "%s", de->d_name);
+        r = TRUE;
+        break;
