@@ -1124,3 +1124,4 @@ static BOOL WINAPI FindNextFileA(HANDLE h, WIN32_FIND_DATAA *out)
         break;
     }
     if (!r) rtl_set_last_error(ERROR_NO_MORE_FILES);
+    SHIM_LEAVE(); return r;
