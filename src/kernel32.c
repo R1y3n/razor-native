@@ -1177,3 +1177,4 @@ static DWORD WINAPI TlsAlloc(void)
     SHIM_ENTER();
     DWORD r = __sync_fetch_and_add(&g_tls_next, 1);
     if (r >= 64) r = (DWORD)-1;
+    SHIM_LEAVE(); return r;
