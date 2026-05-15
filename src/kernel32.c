@@ -1199,3 +1199,5 @@ static HANDLE WINAPI CreateEventA(void *sec, BOOL manual, BOOL initial, const ch
     SHIM_ENTER();
     wait_obj *o = calloc(1, sizeof(*o));
     o->kind = OBJ_EVENT; o->manual = manual; o->signaled = initial;
+    pthread_mutex_init(&o->m, NULL); pthread_cond_init(&o->cv, NULL);
+    SHIM_LEAVE(); return (HANDLE)o;
