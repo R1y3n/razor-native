@@ -1207,3 +1207,4 @@ static HANDLE WINAPI CreateMutexA(void *sec, BOOL initial, const char *name)
     SHIM_ENTER();
     wait_obj *o = calloc(1, sizeof(*o));
     o->kind = OBJ_MUTEX;
+    pthread_mutex_init(&o->m, NULL); pthread_cond_init(&o->cv, NULL);
