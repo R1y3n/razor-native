@@ -1189,3 +1189,5 @@ static void *WINAPI TlsGetValue(DWORD idx)
     SHIM_LEAVE(); return r;
 }
 
+static LONG WINAPI InterlockedIncrement(LONG *p) { return __sync_add_and_fetch(p, 1); }
+static LONG WINAPI InterlockedDecrement(LONG *p) { return __sync_sub_and_fetch(p, 1); }
