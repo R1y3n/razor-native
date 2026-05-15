@@ -1194,3 +1194,5 @@ static LONG WINAPI InterlockedDecrement(LONG *p) { return __sync_sub_and_fetch(p
 static LONG WINAPI InterlockedExchange(LONG *p, LONG v) { return __sync_lock_test_and_set(p, v); }
 
 /* ---------------- objects / threads ---------------- */
+static HANDLE WINAPI CreateEventA(void *sec, BOOL manual, BOOL initial, const char *name)
+{
