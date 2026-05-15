@@ -1168,3 +1168,5 @@ static void WINAPI DeleteCriticalSection(void *cs)
     if (*pp) { cs_map *m = *pp; *pp = m->next; pthread_mutex_destroy(&m->cs.m); free(m); }
     pthread_mutex_unlock(&g_lock);
     SHIM_LEAVE();
+}
+static void WINAPI EnterCriticalSection(void *cs) { SHIM_ENTER(); pthread_mutex_lock(&get_cs(cs)->m); SHIM_LEAVE(); }
