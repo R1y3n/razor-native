@@ -1196,3 +1196,4 @@ static LONG WINAPI InterlockedExchange(LONG *p, LONG v) { return __sync_lock_tes
 /* ---------------- objects / threads ---------------- */
 static HANDLE WINAPI CreateEventA(void *sec, BOOL manual, BOOL initial, const char *name)
 {
+    SHIM_ENTER();
