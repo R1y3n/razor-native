@@ -1204,3 +1204,5 @@ static HANDLE WINAPI CreateEventA(void *sec, BOOL manual, BOOL initial, const ch
 }
 static HANDLE WINAPI CreateMutexA(void *sec, BOOL initial, const char *name)
 {
+    SHIM_ENTER();
+    wait_obj *o = calloc(1, sizeof(*o));
