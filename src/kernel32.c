@@ -1186,3 +1186,4 @@ static BOOL WINAPI TlsSetValue(DWORD idx, void *val)
 static void *WINAPI TlsGetValue(DWORD idx)
 {
     SHIM_ENTER(); void *r = idx < 64 ? (void *)(uintptr_t)g_tls_slots[idx] : NULL;
+    SHIM_LEAVE(); return r;
