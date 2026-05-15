@@ -1178,3 +1178,5 @@ static DWORD WINAPI TlsAlloc(void)
     DWORD r = __sync_fetch_and_add(&g_tls_next, 1);
     if (r >= 64) r = (DWORD)-1;
     SHIM_LEAVE(); return r;
+}
+static BOOL WINAPI TlsSetValue(DWORD idx, void *val)
