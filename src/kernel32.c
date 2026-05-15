@@ -1180,3 +1180,4 @@ static DWORD WINAPI TlsAlloc(void)
     SHIM_LEAVE(); return r;
 }
 static BOOL WINAPI TlsSetValue(DWORD idx, void *val)
+{
