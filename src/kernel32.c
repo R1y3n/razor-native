@@ -1173,3 +1173,5 @@ static void WINAPI EnterCriticalSection(void *cs) { SHIM_ENTER(); pthread_mutex_
 static void WINAPI LeaveCriticalSection(void *cs) { SHIM_ENTER(); pthread_mutex_unlock(&get_cs(cs)->m); SHIM_LEAVE(); }
 
 static DWORD WINAPI TlsAlloc(void)
+{
+    SHIM_ENTER();
