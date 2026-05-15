@@ -1203,3 +1203,4 @@ static HANDLE WINAPI CreateEventA(void *sec, BOOL manual, BOOL initial, const ch
     SHIM_LEAVE(); return (HANDLE)o;
 }
 static HANDLE WINAPI CreateMutexA(void *sec, BOOL initial, const char *name)
+{
