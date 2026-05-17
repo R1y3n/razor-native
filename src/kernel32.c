@@ -1233,3 +1233,4 @@ static BOOL WINAPI ResetEvent(HANDLE h)
 }
 static BOOL WINAPI ReleaseMutex(HANDLE h)
 {
+    SHIM_ENTER();
