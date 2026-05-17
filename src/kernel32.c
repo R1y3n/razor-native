@@ -1209,3 +1209,4 @@ static HANDLE WINAPI CreateMutexA(void *sec, BOOL initial, const char *name)
     o->kind = OBJ_MUTEX;
     pthread_mutex_init(&o->m, NULL); pthread_cond_init(&o->cv, NULL);
     if (initial) { o->signaled = 1; o->owner_tid = GetCurrentThreadId(); o->recursion = 1; }
+    SHIM_LEAVE(); return (HANDLE)o;
