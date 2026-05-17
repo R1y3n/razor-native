@@ -1246,3 +1246,5 @@ static BOOL WINAPI ReleaseMutex(HANDLE h)
     SHIM_LEAVE(); return r;
 }
 
+typedef DWORD (WINAPI *thread_proc)(void *);
+static void *thread_trampoline(void *arg)
