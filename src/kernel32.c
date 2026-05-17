@@ -1245,3 +1245,4 @@ static BOOL WINAPI ReleaseMutex(HANDLE h)
     }
     SHIM_LEAVE(); return r;
 }
+
