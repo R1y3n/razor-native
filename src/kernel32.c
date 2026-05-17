@@ -1244,3 +1244,4 @@ static BOOL WINAPI ReleaseMutex(HANDLE h)
         pthread_mutex_unlock(&o->m);
     }
     SHIM_LEAVE(); return r;
+}
