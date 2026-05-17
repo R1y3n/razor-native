@@ -1210,3 +1210,5 @@ static HANDLE WINAPI CreateMutexA(void *sec, BOOL initial, const char *name)
     pthread_mutex_init(&o->m, NULL); pthread_cond_init(&o->cv, NULL);
     if (initial) { o->signaled = 1; o->owner_tid = GetCurrentThreadId(); o->recursion = 1; }
     SHIM_LEAVE(); return (HANDLE)o;
+}
+static BOOL WINAPI SetEvent(HANDLE h)
