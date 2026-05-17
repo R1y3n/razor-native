@@ -1220,3 +1220,5 @@ static BOOL WINAPI SetEvent(HANDLE h)
         o->signaled = 1; pthread_cond_broadcast(&o->cv);
         pthread_mutex_unlock(&o->m); r = TRUE;
     }
+    SHIM_LEAVE(); return r;
+}
