@@ -1235,3 +1235,4 @@ static BOOL WINAPI ReleaseMutex(HANDLE h)
 {
     SHIM_ENTER();
     wait_obj *o = obj_from_handle(h); BOOL r = FALSE;
+    if (o && o->kind == OBJ_MUTEX) {
