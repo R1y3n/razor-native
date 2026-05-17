@@ -1222,3 +1222,4 @@ static BOOL WINAPI SetEvent(HANDLE h)
     }
     SHIM_LEAVE(); return r;
 }
+static BOOL WINAPI ResetEvent(HANDLE h)
