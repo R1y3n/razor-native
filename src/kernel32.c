@@ -1217,3 +1217,4 @@ static BOOL WINAPI SetEvent(HANDLE h)
     wait_obj *o = obj_from_handle(h); BOOL r = FALSE;
     if (o && o->kind == OBJ_EVENT) {
         pthread_mutex_lock(&o->m);
+        o->signaled = 1; pthread_cond_broadcast(&o->cv);
