@@ -1229,3 +1229,4 @@ static BOOL WINAPI ResetEvent(HANDLE h)
     if (o && o->kind == OBJ_EVENT) {
         pthread_mutex_lock(&o->m); o->signaled = 0; pthread_mutex_unlock(&o->m); r = TRUE;
     }
+    SHIM_LEAVE(); return r;
