@@ -1239,3 +1239,4 @@ static BOOL WINAPI ReleaseMutex(HANDLE h)
         pthread_mutex_lock(&o->m);
         if (o->owner_tid == GetCurrentThreadId() && o->recursion > 0) {
             if (--o->recursion == 0) { o->signaled = 0; o->owner_tid = 0; pthread_cond_broadcast(&o->cv); }
+            r = TRUE;
