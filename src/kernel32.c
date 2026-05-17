@@ -1236,3 +1236,5 @@ static BOOL WINAPI ReleaseMutex(HANDLE h)
     SHIM_ENTER();
     wait_obj *o = obj_from_handle(h); BOOL r = FALSE;
     if (o && o->kind == OBJ_MUTEX) {
+        pthread_mutex_lock(&o->m);
+        if (o->owner_tid == GetCurrentThreadId() && o->recursion > 0) {
