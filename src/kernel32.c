@@ -1224,3 +1224,4 @@ static BOOL WINAPI SetEvent(HANDLE h)
 }
 static BOOL WINAPI ResetEvent(HANDLE h)
 {
+    SHIM_ENTER();
