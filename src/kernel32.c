@@ -1214,3 +1214,4 @@ static HANDLE WINAPI CreateMutexA(void *sec, BOOL initial, const char *name)
 static BOOL WINAPI SetEvent(HANDLE h)
 {
     SHIM_ENTER();
+    wait_obj *o = obj_from_handle(h); BOOL r = FALSE;
