@@ -1212,3 +1212,4 @@ static HANDLE WINAPI CreateMutexA(void *sec, BOOL initial, const char *name)
     SHIM_LEAVE(); return (HANDLE)o;
 }
 static BOOL WINAPI SetEvent(HANDLE h)
+{
