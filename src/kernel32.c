@@ -1225,3 +1225,5 @@ static BOOL WINAPI SetEvent(HANDLE h)
 static BOOL WINAPI ResetEvent(HANDLE h)
 {
     SHIM_ENTER();
+    wait_obj *o = obj_from_handle(h); BOOL r = FALSE;
+    if (o && o->kind == OBJ_EVENT) {
