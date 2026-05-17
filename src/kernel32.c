@@ -1219,3 +1219,4 @@ static BOOL WINAPI SetEvent(HANDLE h)
         pthread_mutex_lock(&o->m);
         o->signaled = 1; pthread_cond_broadcast(&o->cv);
         pthread_mutex_unlock(&o->m); r = TRUE;
+    }
