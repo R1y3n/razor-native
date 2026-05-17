@@ -1231,3 +1231,5 @@ static BOOL WINAPI ResetEvent(HANDLE h)
     }
     SHIM_LEAVE(); return r;
 }
+static BOOL WINAPI ReleaseMutex(HANDLE h)
+{
