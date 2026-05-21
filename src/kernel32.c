@@ -1260,3 +1260,4 @@ static void *thread_trampoline(void *arg)
     return NULL;
 }
 
+static HANDLE WINAPI CreateThread(void *sec, size_t stack, thread_proc proc, void *param,
