@@ -1257,3 +1257,5 @@ static void *thread_trampoline(void *arg)
     o->exit_code = r; o->signaled = 1; o->joined = 1;
     pthread_cond_broadcast(&o->cv);
     pthread_mutex_unlock(&o->m);
+    return NULL;
+}
