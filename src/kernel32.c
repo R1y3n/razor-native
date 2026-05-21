@@ -1262,3 +1262,5 @@ static void *thread_trampoline(void *arg)
 
 static HANDLE WINAPI CreateThread(void *sec, size_t stack, thread_proc proc, void *param,
                                   DWORD flags, DWORD *tid)
+{
+    SHIM_ENTER();
