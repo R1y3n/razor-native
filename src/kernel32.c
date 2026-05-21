@@ -1255,3 +1255,4 @@ static void *thread_trampoline(void *arg)
     rtl_set_glibc_fs();
     pthread_mutex_lock(&o->m);
     o->exit_code = r; o->signaled = 1; o->joined = 1;
+    pthread_cond_broadcast(&o->cv);
