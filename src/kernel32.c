@@ -1269,3 +1269,4 @@ static HANDLE WINAPI CreateThread(void *sec, size_t stack, thread_proc proc, voi
     pthread_mutex_init(&o->m, NULL); pthread_cond_init(&o->cv, NULL);
     o->proc = (void *)proc;
     o->param = param;
+    pthread_attr_t attr; pthread_attr_init(&attr);
