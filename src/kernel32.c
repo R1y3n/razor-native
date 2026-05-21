@@ -1275,3 +1275,4 @@ static HANDLE WINAPI CreateThread(void *sec, size_t stack, thread_proc proc, voi
     if (pthread_create(&o->thread, NULL, thread_trampoline, o) != 0) {
         free(o); SHIM_LEAVE(); return NULL;
     }
+    if (tid) *tid = GetCurrentThreadId();
