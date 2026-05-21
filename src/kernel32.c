@@ -1259,3 +1259,4 @@ static void *thread_trampoline(void *arg)
     pthread_mutex_unlock(&o->m);
     return NULL;
 }
+
