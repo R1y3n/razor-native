@@ -1265,3 +1265,4 @@ static HANDLE WINAPI CreateThread(void *sec, size_t stack, thread_proc proc, voi
 {
     SHIM_ENTER();
     wait_obj *o = calloc(1, sizeof(*o));
+    o->kind = OBJ_THREAD;
