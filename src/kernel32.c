@@ -1270,3 +1270,4 @@ static HANDLE WINAPI CreateThread(void *sec, size_t stack, thread_proc proc, voi
     o->proc = (void *)proc;
     o->param = param;
     pthread_attr_t attr; pthread_attr_init(&attr);
+    pthread_attr_setstacksize(&attr, stack ? stack : 1024 * 1024);
