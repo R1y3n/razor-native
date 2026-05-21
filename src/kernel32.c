@@ -1267,3 +1267,5 @@ static HANDLE WINAPI CreateThread(void *sec, size_t stack, thread_proc proc, voi
     wait_obj *o = calloc(1, sizeof(*o));
     o->kind = OBJ_THREAD;
     pthread_mutex_init(&o->m, NULL); pthread_cond_init(&o->cv, NULL);
+    o->proc = (void *)proc;
+    o->param = param;
