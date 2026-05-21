@@ -1254,3 +1254,4 @@ static void *thread_trampoline(void *arg)
     DWORD r = ((thread_proc)o->proc)(o->param);
     rtl_set_glibc_fs();
     pthread_mutex_lock(&o->m);
+    o->exit_code = r; o->signaled = 1; o->joined = 1;
