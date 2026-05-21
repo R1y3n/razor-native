@@ -1250,3 +1250,4 @@ typedef DWORD (WINAPI *thread_proc)(void *);
 static void *thread_trampoline(void *arg)
 {
     wait_obj *o = arg;
+    rtl_init_thread();
