@@ -1297,3 +1297,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
             pthread_mutex_lock(&o->m);
             if (ms == 0xFFFFFFFF) {
                 while (!o->signaled) pthread_cond_wait(&o->cv, &o->m);
+                r = WAIT_OBJECT_0;
