@@ -1286,3 +1286,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
     DWORD r = WAIT_FAILED;
     if (o) {
         if (o->kind == OBJ_THREAD) {
+            intptr_t rc = pthread_join(o->thread, NULL);
