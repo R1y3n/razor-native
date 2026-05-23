@@ -1283,3 +1283,5 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
 {
     SHIM_ENTER();
     wait_obj *o = obj_from_handle(h);
+    DWORD r = WAIT_FAILED;
+    if (o) {
