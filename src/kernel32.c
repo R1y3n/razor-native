@@ -1308,3 +1308,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
             }
             pthread_mutex_unlock(&o->m);
         }
+    }
