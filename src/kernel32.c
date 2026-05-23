@@ -1285,3 +1285,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
     wait_obj *o = obj_from_handle(h);
     DWORD r = WAIT_FAILED;
     if (o) {
+        if (o->kind == OBJ_THREAD) {
