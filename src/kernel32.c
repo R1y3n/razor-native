@@ -1311,3 +1311,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
     }
     SHIM_LEAVE(); return r;
 }
+
