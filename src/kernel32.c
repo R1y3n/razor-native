@@ -1277,3 +1277,4 @@ static HANDLE WINAPI CreateThread(void *sec, size_t stack, thread_proc proc, voi
     }
     if (tid) *tid = GetCurrentThreadId();
     SHIM_LEAVE(); return (HANDLE)o;
+}
