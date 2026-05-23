@@ -1304,3 +1304,5 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
             }
             if (o->signaled && !o->manual && o->kind == OBJ_EVENT) o->signaled = 0;
             if (o->kind == OBJ_MUTEX && o->signaled) {
+                o->owner_tid = GetCurrentThreadId(); o->recursion++;
+            }
