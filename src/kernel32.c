@@ -1312,3 +1312,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
     SHIM_LEAVE(); return r;
 }
 
+static DWORD WINAPI WaitForMultipleObjects(DWORD count, HANDLE *handles, BOOL all, DWORD ms)
