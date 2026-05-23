@@ -1281,3 +1281,4 @@ static HANDLE WINAPI CreateThread(void *sec, size_t stack, thread_proc proc, voi
 
 static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
 {
+    SHIM_ENTER();
