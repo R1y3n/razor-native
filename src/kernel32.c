@@ -1303,3 +1303,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
                 r = o->signaled ? WAIT_OBJECT_0 : WAIT_TIMEOUT;
             }
             if (o->signaled && !o->manual && o->kind == OBJ_EVENT) o->signaled = 0;
+            if (o->kind == OBJ_MUTEX && o->signaled) {
