@@ -1296,3 +1296,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
             if (ts.tv_nsec >= 1000000000L) { ts.tv_sec++; ts.tv_nsec -= 1000000000L; }
             pthread_mutex_lock(&o->m);
             if (ms == 0xFFFFFFFF) {
+                while (!o->signaled) pthread_cond_wait(&o->cv, &o->m);
