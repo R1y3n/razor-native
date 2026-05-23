@@ -1301,3 +1301,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
             } else {
                 while (!o->signaled && pthread_cond_timedwait(&o->cv, &o->m, &ts) == 0) {}
                 r = o->signaled ? WAIT_OBJECT_0 : WAIT_TIMEOUT;
+            }
