@@ -1291,3 +1291,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
         } else {
             struct timespec ts;
             clock_gettime(CLOCK_REALTIME, &ts);
+            ts.tv_sec += ms / 1000;
