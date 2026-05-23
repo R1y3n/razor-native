@@ -1290,3 +1290,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
             r = rc == 0 ? WAIT_OBJECT_0 : WAIT_FAILED;
         } else {
             struct timespec ts;
+            clock_gettime(CLOCK_REALTIME, &ts);
