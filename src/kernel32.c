@@ -1374,3 +1374,4 @@ static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintp
     if (g_unhandled) {
         EXCEPTION_POINTERS ep = {0};
         EXCEPTION_RECORD er = {0};
+        CONTEXT cx = {0};
