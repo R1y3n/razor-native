@@ -1355,3 +1355,4 @@ typedef struct _EXCEPTION_RECORD {
 } EXCEPTION_RECORD;
 
 typedef struct _CONTEXT {
+    DWORD ContextFlags;
