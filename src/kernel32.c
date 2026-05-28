@@ -1365,3 +1365,4 @@ typedef struct _CONTEXT {
 
 typedef struct _EXCEPTION_POINTERS { EXCEPTION_RECORD *ExceptionRecord; CONTEXT *ContextRecord; } EXCEPTION_POINTERS;
 
+typedef void *PEXCEPTION_HANDLER;
