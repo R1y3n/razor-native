@@ -1362,3 +1362,5 @@ typedef struct _CONTEXT {
     DWORD Edi, Esi, Ebx, Edx, Ecx, Eax;
     DWORD Ebp, Eip, SegCs, EFlags, Esp, SegSs;
 } CONTEXT;
+
+typedef struct _EXCEPTION_POINTERS { EXCEPTION_RECORD *ExceptionRecord; CONTEXT *ContextRecord; } EXCEPTION_POINTERS;
