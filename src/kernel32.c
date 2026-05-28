@@ -1369,3 +1369,4 @@ typedef void *PEXCEPTION_HANDLER;
 
 static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintptr_t *args)
 {
+    SHIM_ENTER();
