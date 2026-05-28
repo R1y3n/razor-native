@@ -1377,3 +1377,4 @@ static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintp
         CONTEXT cx = {0};
         er.ExceptionCode = code; er.ExceptionFlags = flags; er.NumberParameters = n;
         if (n > 15) n = 15;
+        for (DWORD i = 0; i < n; i++) er.ExceptionInformation[i] = args[i];
