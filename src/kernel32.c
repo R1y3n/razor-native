@@ -1354,3 +1354,4 @@ typedef struct _EXCEPTION_RECORD {
     void *ExceptionAddress; DWORD NumberParameters; uintptr_t ExceptionInformation[15];
 } EXCEPTION_RECORD;
 
+typedef struct _CONTEXT {
