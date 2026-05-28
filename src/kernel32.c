@@ -1329,3 +1329,4 @@ static BOOL WINAPI SetThreadPriority(HANDLE h, int p) { SHIM_ENTER(); SHIM_LEAVE
 static int WINAPI GetThreadPriority(HANDLE h) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
 static DWORD WINAPI GetPriorityClass(HANDLE h) { SHIM_ENTER(); SHIM_LEAVE(); return 0x20; }
 static BOOL WINAPI SetPriorityClass(HANDLE h, DWORD p) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
+static BOOL WINAPI GetExitCodeProcess(HANDLE h, DWORD *code) { SHIM_ENTER(); if (code) *code = 0; SHIM_LEAVE(); return TRUE; }
