@@ -1324,3 +1324,4 @@ static DWORD WINAPI WaitForMultipleObjects(DWORD count, HANDLE *handles, BOOL al
     }
     SHIM_LEAVE(); return r;
 }
+
