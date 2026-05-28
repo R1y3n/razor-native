@@ -1380,3 +1380,4 @@ static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintp
         for (DWORD i = 0; i < n; i++) er.ExceptionInformation[i] = args[i];
         ep.ExceptionRecord = &er; ep.ContextRecord = &cx;
         GAME_FS_ON();
+        ((DWORD(WINAPI *)(EXCEPTION_POINTERS *))g_unhandled)(&ep);
