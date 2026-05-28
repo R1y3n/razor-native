@@ -1332,3 +1332,4 @@ static BOOL WINAPI SetPriorityClass(HANDLE h, DWORD p) { SHIM_ENTER(); SHIM_LEAV
 static BOOL WINAPI GetExitCodeProcess(HANDLE h, DWORD *code) { SHIM_ENTER(); if (code) *code = 0; SHIM_LEAVE(); return TRUE; }
 
 static BOOL WINAPI CreateProcessA(const char *app, char *cmd, void *pa, void *ta,
+                                  BOOL inherit, DWORD flags, void *env, const char *dir,
