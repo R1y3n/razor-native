@@ -1348,3 +1348,4 @@ static void WINAPI ExitProcess(DWORD code)
 }
 
 static void WINAPI TerminateProcess(HANDLE h, DWORD code) { exit(code); }
+
