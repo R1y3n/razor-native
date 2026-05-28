@@ -1344,3 +1344,4 @@ static BOOL WINAPI CreateProcessA(const char *app, char *cmd, void *pa, void *ta
 static void WINAPI ExitProcess(DWORD code)
 {
     fflush(NULL);
+    exit(code);
