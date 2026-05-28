@@ -1357,3 +1357,5 @@ typedef struct _EXCEPTION_RECORD {
 typedef struct _CONTEXT {
     DWORD ContextFlags;
     DWORD Dr0, Dr1, Dr2, Dr3, Dr6, Dr7;
+    DWORD FloatSave[28];
+    DWORD SegGs, SegFs, SegEs, SegDs;
