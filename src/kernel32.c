@@ -1327,3 +1327,4 @@ static DWORD WINAPI WaitForMultipleObjects(DWORD count, HANDLE *handles, BOOL al
 
 static BOOL WINAPI SetThreadPriority(HANDLE h, int p) { SHIM_ENTER(); SHIM_LEAVE(); return TRUE; }
 static int WINAPI GetThreadPriority(HANDLE h) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
+static DWORD WINAPI GetPriorityClass(HANDLE h) { SHIM_ENTER(); SHIM_LEAVE(); return 0x20; }
