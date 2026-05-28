@@ -1383,3 +1383,5 @@ static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintp
         ((DWORD(WINAPI *)(EXCEPTION_POINTERS *))g_unhandled)(&ep);
         GAME_FS_OFF();
     }
+    SHIM_LEAVE();
+    return 0;
