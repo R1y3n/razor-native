@@ -1360,3 +1360,4 @@ typedef struct _CONTEXT {
     DWORD FloatSave[28];
     DWORD SegGs, SegFs, SegEs, SegDs;
     DWORD Edi, Esi, Ebx, Edx, Ecx, Eax;
+    DWORD Ebp, Eip, SegCs, EFlags, Esp, SegSs;
