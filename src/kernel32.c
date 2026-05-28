@@ -1336,3 +1336,5 @@ static BOOL WINAPI CreateProcessA(const char *app, char *cmd, void *pa, void *ta
                                   void *si, void *pi)
 {
     SHIM_ENTER();
+    FIXME("CreateProcessA(%s) not implemented", app ? app : cmd);
+    rtl_set_last_error(ERROR_FILE_NOT_FOUND);
