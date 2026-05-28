@@ -1367,3 +1367,5 @@ typedef struct _EXCEPTION_POINTERS { EXCEPTION_RECORD *ExceptionRecord; CONTEXT 
 
 typedef void *PEXCEPTION_HANDLER;
 
+static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintptr_t *args)
+{
