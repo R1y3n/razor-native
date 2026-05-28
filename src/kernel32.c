@@ -1341,3 +1341,5 @@ static BOOL WINAPI CreateProcessA(const char *app, char *cmd, void *pa, void *ta
     SHIM_LEAVE(); return FALSE;
 }
 
+static void WINAPI ExitProcess(DWORD code)
+{
