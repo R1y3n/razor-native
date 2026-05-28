@@ -1361,3 +1361,4 @@ typedef struct _CONTEXT {
     DWORD SegGs, SegFs, SegEs, SegDs;
     DWORD Edi, Esi, Ebx, Edx, Ecx, Eax;
     DWORD Ebp, Eip, SegCs, EFlags, Esp, SegSs;
+} CONTEXT;
