@@ -1320,3 +1320,5 @@ static DWORD WINAPI WaitForMultipleObjects(DWORD count, HANDLE *handles, BOOL al
         r = WaitForSingleObject(handles[i], ms);
         if (r != WAIT_OBJECT_0 && !all) continue;
         if (r != WAIT_OBJECT_0) break;
+        if (!all) { r = WAIT_OBJECT_0 + i; break; }
+    }
