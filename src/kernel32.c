@@ -1371,3 +1371,4 @@ static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintp
 {
     SHIM_ENTER();
     FIXME("RaiseException(%08x) no SEH dispatch yet", code);
+    if (g_unhandled) {
