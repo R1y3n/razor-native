@@ -1314,3 +1314,4 @@ static DWORD WINAPI WaitForSingleObject(HANDLE h, DWORD ms)
 
 static DWORD WINAPI WaitForMultipleObjects(DWORD count, HANDLE *handles, BOOL all, DWORD ms)
 {
+    SHIM_ENTER();
