@@ -1382,3 +1382,4 @@ static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintp
         GAME_FS_ON();
         ((DWORD(WINAPI *)(EXCEPTION_POINTERS *))g_unhandled)(&ep);
         GAME_FS_OFF();
+    }
