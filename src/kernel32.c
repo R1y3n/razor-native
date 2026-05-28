@@ -1334,3 +1334,4 @@ static BOOL WINAPI GetExitCodeProcess(HANDLE h, DWORD *code) { SHIM_ENTER(); if 
 static BOOL WINAPI CreateProcessA(const char *app, char *cmd, void *pa, void *ta,
                                   BOOL inherit, DWORD flags, void *env, const char *dir,
                                   void *si, void *pi)
+{
