@@ -1345,3 +1345,4 @@ static void WINAPI ExitProcess(DWORD code)
 {
     fflush(NULL);
     exit(code);
+}
