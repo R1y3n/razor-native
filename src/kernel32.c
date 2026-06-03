@@ -1424,3 +1424,4 @@ void kernel32_init(void)
     K(IsValidLocale); K(EnumSystemLocalesA); K(GetStringTypeA); K(GetStringTypeW);
     K(LCMapStringA); K(LCMapStringW); K(GetLocaleInfoA); K(GetLocaleInfoW);
     K(FormatMessageA); K(OutputDebugStringA); K(LocalFree);
+    K(lstrcpyA); K(GlobalMemoryStatus);
