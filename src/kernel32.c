@@ -1417,3 +1417,4 @@ void kernel32_init(void)
     K(GetCurrentProcessId); K(GetCurrentThreadId); K(GetCurrentProcess); K(GetCurrentThread);
     K(GetVersion); K(GetVersionExA); K(GetACP); K(GetOEMCP); K(GetUserDefaultLCID);
     K(GetSystemTime); K(GetLocalTime); K(GetSystemTimeAsFileTime);
+    K(FileTimeToLocalFileTime); K(FileTimeToSystemTime); K(GetTimeZoneInformation);
