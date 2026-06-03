@@ -1408,3 +1408,4 @@ static BOOL WINAPI IsBadWritePtr(void *p, uintptr_t n) { SHIM_ENTER(); SHIM_LEAV
 static BOOL WINAPI IsBadCodePtr(void *p) { SHIM_ENTER(); SHIM_LEAVE(); return p == NULL; }
 
 /* ---------------- registration ---------------- */
+#define K(f) registry_add("KERNEL32.dll", #f, (shim_fn_t)f)
