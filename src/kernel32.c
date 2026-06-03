@@ -1449,3 +1449,4 @@ void kernel32_init(void)
     K(GetExitCodeProcess); K(CreateProcessA); K(ExitProcess); K(TerminateProcess);
     K(RaiseException); K(RtlUnwind); K(UnhandledExceptionFilter); K(SetUnhandledExceptionFilter);
     K(IsBadReadPtr); K(IsBadWritePtr); K(IsBadCodePtr);
+}
