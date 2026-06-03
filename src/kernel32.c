@@ -1438,3 +1438,4 @@ void kernel32_init(void)
     K(GetEnvironmentVariableA); K(SetEnvironmentVariableA);
     K(FindFirstFileA); K(FindNextFileA); K(FindClose);
     K(HeapCreate); K(HeapDestroy); K(HeapAlloc); K(HeapReAlloc); K(HeapFree); K(HeapSize);
+    K(VirtualAlloc); K(VirtualFree);
