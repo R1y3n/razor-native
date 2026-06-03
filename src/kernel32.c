@@ -1414,3 +1414,5 @@ void kernel32_init(void)
 {
     K(GetLastError); K(SetLastError); K(GetTickCount); K(Sleep);
     K(QueryPerformanceCounter); K(QueryPerformanceFrequency);
+    K(GetCurrentProcessId); K(GetCurrentThreadId); K(GetCurrentProcess); K(GetCurrentThread);
+    K(GetVersion); K(GetVersionExA); K(GetACP); K(GetOEMCP); K(GetUserDefaultLCID);
