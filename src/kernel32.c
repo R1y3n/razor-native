@@ -1387,3 +1387,4 @@ static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintp
     return 0;
 }
 
+static void WINAPI RtlUnwind(void *frame, void *target, void *record, void *retval)
