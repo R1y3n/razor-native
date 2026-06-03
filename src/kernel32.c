@@ -1399,3 +1399,5 @@ static DWORD WINAPI UnhandledExceptionFilter(EXCEPTION_POINTERS *ep)
     SHIM_ENTER(); SHIM_LEAVE(); return 0; /* EXCEPTION_EXECUTE_HANDLER */
 }
 static void *WINAPI SetUnhandledExceptionFilter(void *fn)
+{
+    SHIM_ENTER(); void *old = g_unhandled; g_unhandled = fn; SHIM_LEAVE(); return old;
