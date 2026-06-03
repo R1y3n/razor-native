@@ -1412,3 +1412,4 @@ static BOOL WINAPI IsBadCodePtr(void *p) { SHIM_ENTER(); SHIM_LEAVE(); return p 
 
 void kernel32_init(void)
 {
+    K(GetLastError); K(SetLastError); K(GetTickCount); K(Sleep);
