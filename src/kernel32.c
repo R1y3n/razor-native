@@ -1434,3 +1434,4 @@ void kernel32_init(void)
     K(GetStdHandle); K(SetStdHandle); K(SetHandleCount); K(SetConsoleScreenBufferSize);
     K(AllocConsole); K(FreeConsole); K(GetConsoleTitleA);
     K(GetEnvironmentStrings); K(GetEnvironmentStringsW);
+    K(FreeEnvironmentStringsA); K(FreeEnvironmentStringsW);
