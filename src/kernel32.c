@@ -1420,3 +1420,5 @@ void kernel32_init(void)
     K(FileTimeToLocalFileTime); K(FileTimeToSystemTime); K(GetTimeZoneInformation);
     K(GetTimeFormatA); K(GetDateFormatA);
     K(MultiByteToWideChar); K(WideCharToMultiByte); K(lstrcmpA); K(lstrlenA);
+    K(CompareStringA); K(CompareStringW); K(GetCPInfo); K(IsValidCodePage);
+    K(IsValidLocale); K(EnumSystemLocalesA); K(GetStringTypeA); K(GetStringTypeW);
