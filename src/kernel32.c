@@ -1428,3 +1428,4 @@ void kernel32_init(void)
     K(GetFileAttributesA); K(CreateFileA); K(ReadFile); K(WriteFile);
     K(SetFilePointer); K(SetEndOfFile); K(FlushFileBuffers); K(CloseHandle);
     K(GetFileType); K(DeleteFileA); K(MoveFileA); K(CreateDirectoryA); K(GetDriveTypeA);
+    K(GetCurrentDirectoryA); K(SetCurrentDirectoryA); K(GetFullPathNameA);
