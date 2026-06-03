@@ -1393,3 +1393,5 @@ static void WINAPI RtlUnwind(void *frame, void *target, void *record, void *retv
     FIXME("RtlUnwind called");
     SHIM_LEAVE();
 }
+
+static DWORD WINAPI UnhandledExceptionFilter(EXCEPTION_POINTERS *ep)
