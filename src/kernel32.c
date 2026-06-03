@@ -1425,3 +1425,5 @@ void kernel32_init(void)
     K(LCMapStringA); K(LCMapStringW); K(GetLocaleInfoA); K(GetLocaleInfoW);
     K(FormatMessageA); K(OutputDebugStringA); K(LocalFree);
     K(lstrcpyA); K(GlobalMemoryStatus);
+    K(GetFileAttributesA); K(CreateFileA); K(ReadFile); K(WriteFile);
+    K(SetFilePointer); K(SetEndOfFile); K(FlushFileBuffers); K(CloseHandle);
