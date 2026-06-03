@@ -1448,3 +1448,4 @@ void kernel32_init(void)
     K(SetThreadPriority); K(GetThreadPriority); K(GetPriorityClass); K(SetPriorityClass);
     K(GetExitCodeProcess); K(CreateProcessA); K(ExitProcess); K(TerminateProcess);
     K(RaiseException); K(RtlUnwind); K(UnhandledExceptionFilter); K(SetUnhandledExceptionFilter);
+    K(IsBadReadPtr); K(IsBadWritePtr); K(IsBadCodePtr);
