@@ -1435,3 +1435,5 @@ void kernel32_init(void)
     K(AllocConsole); K(FreeConsole); K(GetConsoleTitleA);
     K(GetEnvironmentStrings); K(GetEnvironmentStringsW);
     K(FreeEnvironmentStringsA); K(FreeEnvironmentStringsW);
+    K(GetEnvironmentVariableA); K(SetEnvironmentVariableA);
+    K(FindFirstFileA); K(FindNextFileA); K(FindClose);
