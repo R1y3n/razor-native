@@ -1390,3 +1390,4 @@ static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintp
 static void WINAPI RtlUnwind(void *frame, void *target, void *record, void *retval)
 {
     SHIM_ENTER();
+    FIXME("RtlUnwind called");
