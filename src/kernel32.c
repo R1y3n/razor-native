@@ -1403,3 +1403,4 @@ static void *WINAPI SetUnhandledExceptionFilter(void *fn)
     SHIM_ENTER(); void *old = g_unhandled; g_unhandled = fn; SHIM_LEAVE(); return old;
 }
 
+static BOOL WINAPI IsBadReadPtr(const void *p, uintptr_t n) { SHIM_ENTER(); SHIM_LEAVE(); return p == NULL; }
