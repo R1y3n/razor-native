@@ -1419,3 +1419,4 @@ void kernel32_init(void)
     K(GetSystemTime); K(GetLocalTime); K(GetSystemTimeAsFileTime);
     K(FileTimeToLocalFileTime); K(FileTimeToSystemTime); K(GetTimeZoneInformation);
     K(GetTimeFormatA); K(GetDateFormatA);
+    K(MultiByteToWideChar); K(WideCharToMultiByte); K(lstrcmpA); K(lstrlenA);
