@@ -1411,3 +1411,4 @@ static BOOL WINAPI IsBadCodePtr(void *p) { SHIM_ENTER(); SHIM_LEAVE(); return p 
 #define K(f) registry_add("KERNEL32.dll", #f, (shim_fn_t)f)
 
 void kernel32_init(void)
+{
