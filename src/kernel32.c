@@ -1401,3 +1401,4 @@ static DWORD WINAPI UnhandledExceptionFilter(EXCEPTION_POINTERS *ep)
 static void *WINAPI SetUnhandledExceptionFilter(void *fn)
 {
     SHIM_ENTER(); void *old = g_unhandled; g_unhandled = fn; SHIM_LEAVE(); return old;
+}
