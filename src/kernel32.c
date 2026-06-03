@@ -1441,3 +1441,5 @@ void kernel32_init(void)
     K(VirtualAlloc); K(VirtualFree);
     K(InitializeCriticalSection); K(DeleteCriticalSection);
     K(EnterCriticalSection); K(LeaveCriticalSection);
+    K(TlsAlloc); K(TlsSetValue); K(TlsGetValue);
+    K(InterlockedIncrement); K(InterlockedDecrement); K(InterlockedExchange);
