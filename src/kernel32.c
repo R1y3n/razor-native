@@ -1445,3 +1445,4 @@ void kernel32_init(void)
     K(InterlockedIncrement); K(InterlockedDecrement); K(InterlockedExchange);
     K(CreateEventA); K(CreateMutexA); K(SetEvent); K(ResetEvent); K(ReleaseMutex);
     K(CreateThread); K(WaitForSingleObject); K(WaitForMultipleObjects);
+    K(SetThreadPriority); K(GetThreadPriority); K(GetPriorityClass); K(SetPriorityClass);
