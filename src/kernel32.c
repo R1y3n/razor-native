@@ -1446,3 +1446,5 @@ void kernel32_init(void)
     K(CreateEventA); K(CreateMutexA); K(SetEvent); K(ResetEvent); K(ReleaseMutex);
     K(CreateThread); K(WaitForSingleObject); K(WaitForMultipleObjects);
     K(SetThreadPriority); K(GetThreadPriority); K(GetPriorityClass); K(SetPriorityClass);
+    K(GetExitCodeProcess); K(CreateProcessA); K(ExitProcess); K(TerminateProcess);
+    K(RaiseException); K(RtlUnwind); K(UnhandledExceptionFilter); K(SetUnhandledExceptionFilter);
