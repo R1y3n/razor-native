@@ -1429,3 +1429,4 @@ void kernel32_init(void)
     K(SetFilePointer); K(SetEndOfFile); K(FlushFileBuffers); K(CloseHandle);
     K(GetFileType); K(DeleteFileA); K(MoveFileA); K(CreateDirectoryA); K(GetDriveTypeA);
     K(GetCurrentDirectoryA); K(SetCurrentDirectoryA); K(GetFullPathNameA);
+    K(GetModuleFileNameA); K(GetModuleHandleA); K(GetProcAddress); K(LoadLibraryA);
