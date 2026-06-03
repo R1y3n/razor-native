@@ -1395,3 +1395,4 @@ static void WINAPI RtlUnwind(void *frame, void *target, void *record, void *retv
 }
 
 static DWORD WINAPI UnhandledExceptionFilter(EXCEPTION_POINTERS *ep)
+{
