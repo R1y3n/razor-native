@@ -1391,3 +1391,4 @@ static void WINAPI RtlUnwind(void *frame, void *target, void *record, void *retv
 {
     SHIM_ENTER();
     FIXME("RtlUnwind called");
+    SHIM_LEAVE();
