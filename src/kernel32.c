@@ -1432,3 +1432,4 @@ void kernel32_init(void)
     K(GetModuleFileNameA); K(GetModuleHandleA); K(GetProcAddress); K(LoadLibraryA);
     K(GetCommandLineA); K(GetCommandLineW); K(GetStartupInfoA);
     K(GetStdHandle); K(SetStdHandle); K(SetHandleCount); K(SetConsoleScreenBufferSize);
+    K(AllocConsole); K(FreeConsole); K(GetConsoleTitleA);
