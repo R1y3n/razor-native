@@ -1430,3 +1430,5 @@ void kernel32_init(void)
     K(GetFileType); K(DeleteFileA); K(MoveFileA); K(CreateDirectoryA); K(GetDriveTypeA);
     K(GetCurrentDirectoryA); K(SetCurrentDirectoryA); K(GetFullPathNameA);
     K(GetModuleFileNameA); K(GetModuleHandleA); K(GetProcAddress); K(LoadLibraryA);
+    K(GetCommandLineA); K(GetCommandLineW); K(GetStartupInfoA);
+    K(GetStdHandle); K(SetStdHandle); K(SetHandleCount); K(SetConsoleScreenBufferSize);
