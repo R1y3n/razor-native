@@ -1385,3 +1385,4 @@ static DWORD WINAPI RaiseException(DWORD code, DWORD flags, DWORD n, const uintp
     }
     SHIM_LEAVE();
     return 0;
+}
