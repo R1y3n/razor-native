@@ -1404,3 +1404,5 @@ static void *WINAPI SetUnhandledExceptionFilter(void *fn)
 }
 
 static BOOL WINAPI IsBadReadPtr(const void *p, uintptr_t n) { SHIM_ENTER(); SHIM_LEAVE(); return p == NULL; }
+static BOOL WINAPI IsBadWritePtr(void *p, uintptr_t n) { SHIM_ENTER(); SHIM_LEAVE(); return p == NULL; }
+static BOOL WINAPI IsBadCodePtr(void *p) { SHIM_ENTER(); SHIM_LEAVE(); return p == NULL; }
