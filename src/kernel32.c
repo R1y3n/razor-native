@@ -1444,3 +1444,4 @@ void kernel32_init(void)
     K(TlsAlloc); K(TlsSetValue); K(TlsGetValue);
     K(InterlockedIncrement); K(InterlockedDecrement); K(InterlockedExchange);
     K(CreateEventA); K(CreateMutexA); K(SetEvent); K(ResetEvent); K(ReleaseMutex);
+    K(CreateThread); K(WaitForSingleObject); K(WaitForMultipleObjects);
