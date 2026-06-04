@@ -72,3 +72,4 @@ static win_obj *windows_list = NULL;
 typedef struct msg_node {
     HWND hwnd;
     DWORD message;
+    WPARAM wParam;
