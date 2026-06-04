@@ -25,3 +25,5 @@ typedef intptr_t LONG_PTR;
 #define WM_ERASEBKGND    0x0014
 #define WM_ACTIVATEAPP   0x001c
 #define WM_NCACTIVATE    0x0086
+#define WM_NCCREATE      0x0081
+#define WM_KEYDOWN       0x0100
