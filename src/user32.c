@@ -46,3 +46,5 @@ typedef intptr_t LONG_PTR;
  * which used to be fed into DirectInput and made the menu cursor jump
  * around.  Remember warp targets and swallow their delta while still
  * delivering the absolute WM_MOUSEMOVE. */
+static int g_warp_pending = 0, g_warp_x = 0, g_warp_y = 0, g_warp_events = 0;
+
