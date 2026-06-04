@@ -40,3 +40,4 @@ typedef intptr_t LONG_PTR;
 #define WM_MBUTTONUP     0x0208
 #define WM_MOUSEWHEEL    0x020a
 #define WAIT_TIMEOUT     0x0102
+
