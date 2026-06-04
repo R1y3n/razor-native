@@ -9,3 +9,4 @@ typedef unsigned short ATOM;
 typedef unsigned int UINT;
 typedef intptr_t LONG_PTR;
 
+#define WM_CREATE        0x0001
