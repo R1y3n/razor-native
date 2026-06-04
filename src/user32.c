@@ -41,3 +41,5 @@ typedef intptr_t LONG_PTR;
 #define WM_MOUSEWHEEL    0x020a
 #define WAIT_TIMEOUT     0x0102
 
+/* The game re-centres the pointer with SetCursorPos() every frame.  SDL
+ * reports that warp as a synthetic SDL_MOUSEMOTION with a huge xrel/yrel,
