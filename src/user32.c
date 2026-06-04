@@ -65,3 +65,4 @@ typedef struct win_obj {
     DWORD style;
     int x, y, w, h;
     int visible;
+    struct win_obj *next;
