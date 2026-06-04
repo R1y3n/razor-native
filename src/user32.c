@@ -78,3 +78,5 @@ typedef struct msg_node {
     POINT pt;
     struct msg_node *next;
 } msg_node;
+static msg_node *msg_head = NULL, *msg_tail = NULL;
+static int g_quit = 0;
