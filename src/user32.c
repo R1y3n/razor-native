@@ -52,3 +52,5 @@ typedef struct wnd_class {
     const char *name;
     WNDPROC proc;
     struct wnd_class *next;
+} wnd_class;
+static wnd_class *classes = NULL;
