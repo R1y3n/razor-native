@@ -48,3 +48,4 @@ typedef intptr_t LONG_PTR;
  * delivering the absolute WM_MOUSEMOVE. */
 static int g_warp_pending = 0, g_warp_x = 0, g_warp_y = 0, g_warp_events = 0;
 
+typedef struct wnd_class {
