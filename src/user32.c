@@ -43,3 +43,4 @@ typedef intptr_t LONG_PTR;
 
 /* The game re-centres the pointer with SetCursorPos() every frame.  SDL
  * reports that warp as a synthetic SDL_MOUSEMOTION with a huge xrel/yrel,
+ * which used to be fed into DirectInput and made the menu cursor jump
