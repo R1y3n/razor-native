@@ -20,3 +20,5 @@ typedef intptr_t LONG_PTR;
 #define WM_GETTEXT       0x000d
 #define WM_GETTEXTLENGTH 0x000e
 #define WM_PAINT         0x000f
+#define WM_CLOSE         0x0010
+#define WM_QUIT          0x0012
