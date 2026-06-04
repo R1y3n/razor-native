@@ -38,3 +38,4 @@ typedef intptr_t LONG_PTR;
 #define WM_RBUTTONUP     0x0205
 #define WM_MBUTTONDOWN   0x0207
 #define WM_MBUTTONUP     0x0208
+#define WM_MOUSEWHEEL    0x020a
