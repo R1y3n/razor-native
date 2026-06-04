@@ -83,3 +83,5 @@ static int g_quit = 0;
 
 static void post_message(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp);
 
+static void post_quit_message(int code)
+{
