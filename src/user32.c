@@ -54,3 +54,4 @@ typedef struct wnd_class {
     struct wnd_class *next;
 } wnd_class;
 static wnd_class *classes = NULL;
+
