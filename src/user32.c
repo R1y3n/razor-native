@@ -77,3 +77,4 @@ typedef struct msg_node {
     DWORD time;
     POINT pt;
     struct msg_node *next;
+} msg_node;
