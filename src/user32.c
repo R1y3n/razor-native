@@ -18,3 +18,4 @@ typedef intptr_t LONG_PTR;
 #define WM_KILLFOCUS     0x0008
 #define WM_SETTEXT       0x000c
 #define WM_GETTEXT       0x000d
+#define WM_GETTEXTLENGTH 0x000e
