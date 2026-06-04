@@ -45,3 +45,4 @@ typedef intptr_t LONG_PTR;
  * reports that warp as a synthetic SDL_MOUSEMOTION with a huge xrel/yrel,
  * which used to be fed into DirectInput and made the menu cursor jump
  * around.  Remember warp targets and swallow their delta while still
+ * delivering the absolute WM_MOUSEMOVE. */
