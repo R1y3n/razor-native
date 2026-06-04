@@ -67,3 +67,5 @@ typedef struct win_obj {
     int visible;
     struct win_obj *next;
 } win_obj;
+static win_obj *windows_list = NULL;
+
