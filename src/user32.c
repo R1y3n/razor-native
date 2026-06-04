@@ -51,3 +51,4 @@ static int g_warp_pending = 0, g_warp_x = 0, g_warp_y = 0, g_warp_events = 0;
 typedef struct wnd_class {
     const char *name;
     WNDPROC proc;
+    struct wnd_class *next;
