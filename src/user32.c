@@ -55,3 +55,4 @@ typedef struct wnd_class {
 } wnd_class;
 static wnd_class *classes = NULL;
 
+typedef struct win_obj {
