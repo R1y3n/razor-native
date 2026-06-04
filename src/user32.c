@@ -66,3 +66,4 @@ typedef struct win_obj {
     int x, y, w, h;
     int visible;
     struct win_obj *next;
+} win_obj;
