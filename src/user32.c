@@ -89,3 +89,5 @@ static void post_quit_message(int code)
     post_message(NULL, WM_QUIT, (WPARAM)code, 0);
 }
 
+/* ---------------- helpers ---------------- */
+static win_obj *win_from_handle(HWND h)
