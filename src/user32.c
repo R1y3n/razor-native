@@ -73,3 +73,5 @@ typedef struct msg_node {
     HWND hwnd;
     DWORD message;
     WPARAM wParam;
+    LPARAM lParam;
+    DWORD time;
