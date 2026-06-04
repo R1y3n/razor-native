@@ -4,3 +4,5 @@
 #include <SDL2/SDL.h>
 #include <ctype.h>
 
+typedef DWORD (CALLBACK *WNDPROC)(HWND, DWORD, WPARAM, LPARAM);
+typedef unsigned short ATOM;
