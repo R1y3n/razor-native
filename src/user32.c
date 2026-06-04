@@ -13,3 +13,4 @@ typedef intptr_t LONG_PTR;
 #define WM_DESTROY       0x0002
 #define WM_MOVE          0x0003
 #define WM_SIZE          0x0005
+#define WM_ACTIVATE      0x0006
