@@ -36,3 +36,5 @@ typedef intptr_t LONG_PTR;
 #define WM_LBUTTONUP     0x0202
 #define WM_RBUTTONDOWN   0x0204
 #define WM_RBUTTONUP     0x0205
+#define WM_MBUTTONDOWN   0x0207
+#define WM_MBUTTONUP     0x0208
