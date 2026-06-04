@@ -28,3 +28,4 @@ typedef intptr_t LONG_PTR;
 #define WM_NCCREATE      0x0081
 #define WM_KEYDOWN       0x0100
 #define WM_KEYUP         0x0101
+#define WM_CHAR          0x0102
