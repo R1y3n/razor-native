@@ -33,3 +33,4 @@ typedef intptr_t LONG_PTR;
 #define WM_TIMER         0x0113
 #define WM_MOUSEMOVE     0x0200
 #define WM_LBUTTONDOWN   0x0201
+#define WM_LBUTTONUP     0x0202
