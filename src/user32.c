@@ -60,3 +60,4 @@ typedef struct win_obj {
     SDL_Window *sdl;
     char title[256];
     char classname[128];
+    WNDPROC proc;
