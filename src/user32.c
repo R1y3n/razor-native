@@ -82,3 +82,4 @@ static msg_node *msg_head = NULL, *msg_tail = NULL;
 static int g_quit = 0;
 
 static void post_message(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp);
+
