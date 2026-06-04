@@ -15,3 +15,5 @@ typedef intptr_t LONG_PTR;
 #define WM_SIZE          0x0005
 #define WM_ACTIVATE      0x0006
 #define WM_SETFOCUS      0x0007
+#define WM_KILLFOCUS     0x0008
+#define WM_SETTEXT       0x000c
