@@ -64,3 +64,4 @@ typedef struct win_obj {
     LONG_PTR user;
     DWORD style;
     int x, y, w, h;
+    int visible;
