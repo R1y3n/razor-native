@@ -8,3 +8,4 @@ typedef DWORD (CALLBACK *WNDPROC)(HWND, DWORD, WPARAM, LPARAM);
 typedef unsigned short ATOM;
 typedef unsigned int UINT;
 typedef intptr_t LONG_PTR;
+
