@@ -10,3 +10,5 @@ typedef unsigned int UINT;
 typedef intptr_t LONG_PTR;
 
 #define WM_CREATE        0x0001
+#define WM_DESTROY       0x0002
+#define WM_MOVE          0x0003
