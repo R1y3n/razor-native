@@ -75,3 +75,4 @@ typedef struct msg_node {
     WPARAM wParam;
     LPARAM lParam;
     DWORD time;
+    POINT pt;
