@@ -56,3 +56,4 @@ typedef struct wnd_class {
 static wnd_class *classes = NULL;
 
 typedef struct win_obj {
+    HWND self;
