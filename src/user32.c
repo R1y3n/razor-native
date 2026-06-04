@@ -87,3 +87,4 @@ static void post_quit_message(int code)
 {
     g_quit = 1;
     post_message(NULL, WM_QUIT, (WPARAM)code, 0);
+}
