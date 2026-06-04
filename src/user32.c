@@ -19,3 +19,4 @@ typedef intptr_t LONG_PTR;
 #define WM_SETTEXT       0x000c
 #define WM_GETTEXT       0x000d
 #define WM_GETTEXTLENGTH 0x000e
+#define WM_PAINT         0x000f
