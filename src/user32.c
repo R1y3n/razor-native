@@ -69,3 +69,4 @@ typedef struct win_obj {
 } win_obj;
 static win_obj *windows_list = NULL;
 
+typedef struct msg_node {
