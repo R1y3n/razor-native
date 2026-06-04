@@ -61,3 +61,4 @@ typedef struct win_obj {
     char title[256];
     char classname[128];
     WNDPROC proc;
+    LONG_PTR user;
