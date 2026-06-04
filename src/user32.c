@@ -23,3 +23,4 @@ typedef intptr_t LONG_PTR;
 #define WM_CLOSE         0x0010
 #define WM_QUIT          0x0012
 #define WM_ERASEBKGND    0x0014
+#define WM_ACTIVATEAPP   0x001c
