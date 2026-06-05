@@ -117,3 +117,4 @@ static void post_message(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
 static void post_activation_messages(win_obj *w)
 {
     /* Windows normally sends WM_ACTIVATEAPP before WM_ACTIVATE and then
+     * WM_SETFOCUS.  The game's window procedure uses these to leave its
