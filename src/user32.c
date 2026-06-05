@@ -97,3 +97,4 @@ static win_obj *win_from_handle(HWND h)
 }
 
 static win_obj *win_from_sdl(SDL_Window *sdl)
+{
