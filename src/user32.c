@@ -130,3 +130,4 @@ static void post_activation_messages(win_obj *w)
 
 static DWORD dispatch(win_obj *w, DWORD msg, WPARAM wp, LPARAM lp)
 {
+    if (!w || !w->proc) return 0;
