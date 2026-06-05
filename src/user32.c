@@ -128,3 +128,4 @@ static void post_activation_messages(win_obj *w)
     post_message(w->self, WM_ACTIVATE, 1, 0);
 }
 
+static DWORD dispatch(win_obj *w, DWORD msg, WPARAM wp, LPARAM lp)
