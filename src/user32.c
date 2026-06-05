@@ -91,3 +91,4 @@ static void post_quit_message(int code)
 
 /* ---------------- helpers ---------------- */
 static win_obj *win_from_handle(HWND h)
+{
