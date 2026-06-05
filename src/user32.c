@@ -112,3 +112,4 @@ static void post_message(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
     msg_tail = n;
 }
 
+/* Under SDL the game can miss the activation message Windows normally sends
