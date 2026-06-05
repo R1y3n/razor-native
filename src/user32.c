@@ -114,3 +114,4 @@ static void post_message(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
 
 /* Under SDL the game can miss the activation message Windows normally sends
  * when a window is shown; that message starts the frame loop. */
+static void post_activation_messages(win_obj *w)
