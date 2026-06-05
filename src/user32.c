@@ -99,3 +99,5 @@ static win_obj *win_from_handle(HWND h)
 static win_obj *win_from_sdl(SDL_Window *sdl)
 {
     for (win_obj *w = windows_list; w; w = w->next) if (w->sdl == sdl) return w;
+    return NULL;
+}
