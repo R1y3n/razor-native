@@ -104,3 +104,5 @@ static win_obj *win_from_sdl(SDL_Window *sdl)
 
 static void post_message(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
 {
+    msg_node *n = calloc(1, sizeof(*n));
+    n->hwnd = hwnd; n->message = msg; n->wParam = wp; n->lParam = lp;
