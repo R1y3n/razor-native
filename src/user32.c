@@ -136,3 +136,5 @@ static DWORD dispatch(win_obj *w, DWORD msg, WPARAM wp, LPARAM lp)
         LOG("user32", "dispatch to proc=%p msg=%#x wp=%#x lp=%#x", p, msg, wp, lp);
     if (getenv("RAZOR_SHIM_WND_LOG") && (msg == 1 || msg == 0x81 || msg == 2))
         LOG("user32", "dispatch hwnd=%p proc=%p msg=%#x user=%p", w, p, msg, (void *)(uintptr_t)w->user);
+    GAME_FS_ON();
+    DWORD r = p((HWND)w, msg, wp, lp);
