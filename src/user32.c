@@ -102,3 +102,4 @@ static win_obj *win_from_sdl(SDL_Window *sdl)
     return NULL;
 }
 
+static void post_message(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
