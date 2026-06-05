@@ -93,3 +93,4 @@ static void post_quit_message(int code)
 static win_obj *win_from_handle(HWND h)
 {
     for (win_obj *w = windows_list; w; w = w->next) if ((HWND)w == h) return w;
+    return NULL;
