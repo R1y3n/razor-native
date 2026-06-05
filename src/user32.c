@@ -110,3 +110,5 @@ static void post_message(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
     int mx, my; SDL_GetMouseState(&mx, &my); n->pt.x = mx; n->pt.y = my;
     if (msg_tail) msg_tail->next = n; else msg_head = n;
     msg_tail = n;
+}
+
