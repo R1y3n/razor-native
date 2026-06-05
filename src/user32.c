@@ -96,3 +96,4 @@ static win_obj *win_from_handle(HWND h)
     return NULL;
 }
 
+static win_obj *win_from_sdl(SDL_Window *sdl)
