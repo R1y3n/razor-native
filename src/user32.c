@@ -143,3 +143,4 @@ static DWORD dispatch(win_obj *w, DWORD msg, WPARAM wp, LPARAM lp)
         LOG("user32", "  proc returned %#x", r);
     return r;
 }
+
