@@ -123,3 +123,4 @@ static void post_activation_messages(win_obj *w)
     if (getenv("RAZOR_SHIM_FOCUS_MSGS")) {
         post_message(w->self, WM_ACTIVATEAPP, 1, 0);
         post_message(w->self, WM_ACTIVATE, 1, 0);
+        return;
