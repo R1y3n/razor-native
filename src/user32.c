@@ -138,3 +138,4 @@ static DWORD dispatch(win_obj *w, DWORD msg, WPARAM wp, LPARAM lp)
         LOG("user32", "dispatch hwnd=%p proc=%p msg=%#x user=%p", w, p, msg, (void *)(uintptr_t)w->user);
     GAME_FS_ON();
     DWORD r = p((HWND)w, msg, wp, lp);
+    GAME_FS_OFF();
