@@ -134,3 +134,4 @@ static DWORD dispatch(win_obj *w, DWORD msg, WPARAM wp, LPARAM lp)
     WNDPROC p = w->proc;
     if (getenv("RAZOR_SHIM_INPUT_LOG") && msg < 0x200)
         LOG("user32", "dispatch to proc=%p msg=%#x wp=%#x lp=%#x", p, msg, wp, lp);
+    if (getenv("RAZOR_SHIM_WND_LOG") && (msg == 1 || msg == 0x81 || msg == 2))
