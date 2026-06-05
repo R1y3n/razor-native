@@ -120,3 +120,5 @@ static void post_activation_messages(win_obj *w)
      * WM_SETFOCUS.  The game's window procedure uses these to leave its
      * startup/splash state; keep them behind a flag until the crash from the
      * early null input-manager global is fully understood. */
+    if (getenv("RAZOR_SHIM_FOCUS_MSGS")) {
+        post_message(w->self, WM_ACTIVATEAPP, 1, 0);
