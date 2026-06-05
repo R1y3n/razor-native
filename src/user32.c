@@ -140,3 +140,4 @@ static DWORD dispatch(win_obj *w, DWORD msg, WPARAM wp, LPARAM lp)
     DWORD r = p((HWND)w, msg, wp, lp);
     GAME_FS_OFF();
     if (getenv("RAZOR_SHIM_INPUT_LOG") && msg < 0x200)
+        LOG("user32", "  proc returned %#x", r);
