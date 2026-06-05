@@ -106,3 +106,4 @@ static void post_message(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
 {
     msg_node *n = calloc(1, sizeof(*n));
     n->hwnd = hwnd; n->message = msg; n->wParam = wp; n->lParam = lp;
+    n->time = shim_tick_count();
