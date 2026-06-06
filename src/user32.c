@@ -156,3 +156,4 @@ static WORD vk_for_scancode(SDL_Scancode sc)
         case SDL_SCANCODE_SPACE: return 0x20;
         case SDL_SCANCODE_RETURN: return 0x0d;
         case SDL_SCANCODE_TAB: return 0x09;
+        case SDL_SCANCODE_BACKSPACE: return 0x08;
