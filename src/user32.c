@@ -176,3 +176,4 @@ static WORD vk_for_scancode(SDL_Scancode sc)
         case SDL_SCANCODE_LGUI: case SDL_SCANCODE_RGUI: return 0x5b;
         default: break;
     }
+    if (sc >= SDL_SCANCODE_F1 && sc <= SDL_SCANCODE_F12)
