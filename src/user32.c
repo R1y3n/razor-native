@@ -201,3 +201,4 @@ void user32_pump_events(void)
             focus = SDL_GetWindowFromID(ev.window.windowID);
         else if (ev.type >= SDL_KEYDOWN && ev.type <= SDL_KEYUP)
             focus = SDL_GetKeyboardFocus();
+        else if (ev.type >= SDL_MOUSEMOTION && ev.type <= SDL_MOUSEWHEEL)
