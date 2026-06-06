@@ -165,3 +165,4 @@ static WORD vk_for_scancode(SDL_Scancode sc)
         case SDL_SCANCODE_RALT: return 0xa5;
         case SDL_SCANCODE_UP: return 0x26;
         case SDL_SCANCODE_DOWN: return 0x28;
+        case SDL_SCANCODE_LEFT: return 0x25;
