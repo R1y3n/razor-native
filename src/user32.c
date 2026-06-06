@@ -196,3 +196,4 @@ void user32_pump_events(void)
 {
     SDL_Event ev;
     while (SDL_PollEvent(&ev)) {
+        SDL_Window *focus = NULL;
