@@ -198,3 +198,4 @@ void user32_pump_events(void)
     while (SDL_PollEvent(&ev)) {
         SDL_Window *focus = NULL;
         if (ev.type == SDL_WINDOWEVENT)
+            focus = SDL_GetWindowFromID(ev.window.windowID);
