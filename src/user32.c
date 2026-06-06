@@ -188,3 +188,5 @@ extern unsigned int dinput8_mouse_buttons;
 extern int dinput8_mouse_dx, dinput8_mouse_dy;
 void dinput8_push_key(unsigned scancode, int down);
 void dinput8_push_mouse_axis(int dx, int dy);
+void dinput8_push_mouse_abs(int x, int y);
+extern int dinput8_mouse_absolute;
