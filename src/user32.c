@@ -185,3 +185,4 @@ static WORD vk_for_scancode(SDL_Scancode sc)
 }
 
 extern unsigned int dinput8_mouse_buttons;
+extern int dinput8_mouse_dx, dinput8_mouse_dy;
