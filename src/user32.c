@@ -175,3 +175,4 @@ static WORD vk_for_scancode(SDL_Scancode sc)
         case SDL_SCANCODE_DELETE: return 0x2e;
         case SDL_SCANCODE_LGUI: case SDL_SCANCODE_RGUI: return 0x5b;
         default: break;
+    }
