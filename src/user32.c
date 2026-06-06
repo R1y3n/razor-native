@@ -146,3 +146,5 @@ static DWORD dispatch(win_obj *w, DWORD msg, WPARAM wp, LPARAM lp)
 
 static WORD vk_for_scancode(SDL_Scancode sc)
 {
+    if (sc >= SDL_SCANCODE_A && sc <= SDL_SCANCODE_Z)
+        return 'A' + (sc - SDL_SCANCODE_A);
