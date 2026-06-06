@@ -152,3 +152,5 @@ static WORD vk_for_scancode(SDL_Scancode sc)
         return '1' + (sc - SDL_SCANCODE_1);
     if (sc == SDL_SCANCODE_0) return '0';
     switch (sc) {
+        case SDL_SCANCODE_ESCAPE: return 0x1b;
+        case SDL_SCANCODE_SPACE: return 0x20;
