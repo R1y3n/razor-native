@@ -193,3 +193,4 @@ extern int dinput8_mouse_absolute;
 void dinput8_push_mouse_button(int button, int down);
 
 void user32_pump_events(void)
+{
