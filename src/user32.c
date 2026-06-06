@@ -149,3 +149,4 @@ static WORD vk_for_scancode(SDL_Scancode sc)
     if (sc >= SDL_SCANCODE_A && sc <= SDL_SCANCODE_Z)
         return 'A' + (sc - SDL_SCANCODE_A);
     if (sc >= SDL_SCANCODE_1 && sc <= SDL_SCANCODE_9)
+        return '1' + (sc - SDL_SCANCODE_1);
