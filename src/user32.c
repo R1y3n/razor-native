@@ -190,3 +190,4 @@ void dinput8_push_key(unsigned scancode, int down);
 void dinput8_push_mouse_axis(int dx, int dy);
 void dinput8_push_mouse_abs(int x, int y);
 extern int dinput8_mouse_absolute;
+void dinput8_push_mouse_button(int button, int down);
