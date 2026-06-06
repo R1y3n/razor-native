@@ -145,3 +145,4 @@ static DWORD dispatch(win_obj *w, DWORD msg, WPARAM wp, LPARAM lp)
 }
 
 static WORD vk_for_scancode(SDL_Scancode sc)
+{
