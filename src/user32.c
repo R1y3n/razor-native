@@ -177,3 +177,4 @@ static WORD vk_for_scancode(SDL_Scancode sc)
         default: break;
     }
     if (sc >= SDL_SCANCODE_F1 && sc <= SDL_SCANCODE_F12)
+        return 0x70 + (sc - SDL_SCANCODE_F1);
