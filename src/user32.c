@@ -170,3 +170,4 @@ static WORD vk_for_scancode(SDL_Scancode sc)
         case SDL_SCANCODE_HOME: return 0x24;
         case SDL_SCANCODE_END: return 0x23;
         case SDL_SCANCODE_PAGEUP: return 0x21;
+        case SDL_SCANCODE_PAGEDOWN: return 0x22;
