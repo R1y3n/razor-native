@@ -160,3 +160,4 @@ static WORD vk_for_scancode(SDL_Scancode sc)
         case SDL_SCANCODE_LSHIFT: return 0xa0;
         case SDL_SCANCODE_RSHIFT: return 0xa1;
         case SDL_SCANCODE_LCTRL: return 0xa2;
+        case SDL_SCANCODE_RCTRL: return 0xa3;
