@@ -183,3 +183,5 @@ static WORD vk_for_scancode(SDL_Scancode sc)
     if (sc == SDL_SCANCODE_KP_0) return 0x60;
     return 0;
 }
+
+extern unsigned int dinput8_mouse_buttons;
