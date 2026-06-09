@@ -274,3 +274,4 @@ void user32_pump_events(void)
                     if (ev.motion.xrel || ev.motion.yrel) {
                         if (dinput8_mouse_absolute)
                             dinput8_push_mouse_abs(ev.motion.x, ev.motion.y);
+                        else
