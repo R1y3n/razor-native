@@ -251,3 +251,5 @@ void user32_pump_events(void)
                     if (sym >= 0x20 && sym <= 0x7e)
                         post_message(hwnd, WM_CHAR, (WPARAM)(unsigned)sym, 1);
                 }
+                break;
+            }
