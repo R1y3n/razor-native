@@ -244,3 +244,4 @@ void user32_pump_events(void)
                 if (!ev.key.repeat) dinput8_push_key(ev.key.keysym.scancode, down);
                 post_message(hwnd, down ? WM_KEYDOWN : WM_KEYUP, vk, lp);
                 /* Text-entry dialogs in Razor read WM_CHAR, not DirectInput.
+                 * SDL_TEXTINPUT is not started by the game, so synthesize the
