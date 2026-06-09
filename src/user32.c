@@ -238,3 +238,4 @@ void user32_pump_events(void)
             case SDL_KEYDOWN: case SDL_KEYUP: {
                 WORD vk = vk_for_scancode(ev.key.keysym.scancode);
                 int down = ev.type == SDL_KEYDOWN;
+                DWORD lp = 1 | ((DWORD)ev.key.keysym.scancode << 16);
