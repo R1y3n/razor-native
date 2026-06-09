@@ -208,3 +208,4 @@ void user32_pump_events(void)
             focus = SDL_GetKeyboardFocus();
         win_obj *w = focus ? win_from_sdl(focus) : NULL;
         HWND hwnd = w ? (HWND)w : NULL;
+        switch (ev.type) {
