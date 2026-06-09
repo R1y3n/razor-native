@@ -264,3 +264,4 @@ void user32_pump_events(void)
                     int ddy = ev.motion.y - g_warp_y;
                     if ((ddx < 0 ? -ddx : ddx) <= 2 && (ddy < 0 ? -ddy : ddy) <= 2)
                         warp = 1;
+                    else if (--g_warp_events <= 0)
