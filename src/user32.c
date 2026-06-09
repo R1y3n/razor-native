@@ -232,3 +232,4 @@ void user32_pump_events(void)
                          * (game global 0xc61298 is null at that point).
                          * WM_ACTIVATE is synthesized separately. */
                         break;
+                    default: break;
