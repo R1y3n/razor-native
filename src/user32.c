@@ -229,3 +229,4 @@ void user32_pump_events(void)
                         /* fall through */
                     case SDL_WINDOWEVENT_FOCUS_LOST:
                         /* The game crashes on WM_SETFOCUS/WM_ACTIVATEAPP
+                         * (game global 0xc61298 is null at that point).
