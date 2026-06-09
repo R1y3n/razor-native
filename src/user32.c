@@ -267,3 +267,5 @@ void user32_pump_events(void)
                     else if (--g_warp_events <= 0)
                         warp = 1; /* stale warp, do not swallow real input */
                 }
+                if (warp) g_warp_pending = 0;
+                else {
