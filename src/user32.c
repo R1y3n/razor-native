@@ -257,3 +257,5 @@ void user32_pump_events(void)
                 if (ev.text.text[0])
                     post_message(hwnd, WM_CHAR, (WPARAM)(unsigned char)ev.text.text[0], 1);
                 break;
+            case SDL_MOUSEMOTION: {
+                int warp = 0;
