@@ -227,3 +227,4 @@ void user32_pump_events(void)
                             SDL_ShowCursor(SDL_ENABLE);
                         }
                         /* fall through */
+                    case SDL_WINDOWEVENT_FOCUS_LOST:
