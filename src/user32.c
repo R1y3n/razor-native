@@ -217,3 +217,4 @@ void user32_pump_events(void)
                         if (w) { w->w = ev.window.data1; w->h = ev.window.data2; }
                         post_message(hwnd, WM_SIZE, 0,
                                      (LPARAM)((ev.window.data2 << 16) | ev.window.data1));
+                        break;
