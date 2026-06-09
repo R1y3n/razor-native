@@ -250,3 +250,4 @@ void user32_pump_events(void)
                     SDL_Keycode sym = ev.key.keysym.sym;
                     if (sym >= 0x20 && sym <= 0x7e)
                         post_message(hwnd, WM_CHAR, (WPARAM)(unsigned)sym, 1);
+                }
