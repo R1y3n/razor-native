@@ -269,3 +269,4 @@ void user32_pump_events(void)
                 }
                 if (warp) g_warp_pending = 0;
                 else {
+                    dinput8_mouse_dx += ev.motion.xrel;
