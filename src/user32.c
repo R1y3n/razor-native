@@ -271,3 +271,4 @@ void user32_pump_events(void)
                 else {
                     dinput8_mouse_dx += ev.motion.xrel;
                     dinput8_mouse_dy += ev.motion.yrel;
+                    if (ev.motion.xrel || ev.motion.yrel) {
