@@ -206,3 +206,4 @@ void user32_pump_events(void)
         /* SDL_TEXTINPUT has no focus query; use the keyboard focus window. */
         if (!focus && ev.type == SDL_TEXTINPUT)
             focus = SDL_GetKeyboardFocus();
+        win_obj *w = focus ? win_from_sdl(focus) : NULL;
