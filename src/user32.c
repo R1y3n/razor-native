@@ -255,3 +255,4 @@ void user32_pump_events(void)
             }
             case SDL_TEXTINPUT:
                 if (ev.text.text[0])
+                    post_message(hwnd, WM_CHAR, (WPARAM)(unsigned char)ev.text.text[0], 1);
