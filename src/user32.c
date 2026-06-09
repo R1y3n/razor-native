@@ -233,3 +233,4 @@ void user32_pump_events(void)
                          * WM_ACTIVATE is synthesized separately. */
                         break;
                     default: break;
+                }
