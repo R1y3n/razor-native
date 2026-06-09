@@ -209,3 +209,5 @@ void user32_pump_events(void)
         win_obj *w = focus ? win_from_sdl(focus) : NULL;
         HWND hwnd = w ? (HWND)w : NULL;
         switch (ev.type) {
+            case SDL_WINDOWEVENT:
+                switch (ev.window.event) {
