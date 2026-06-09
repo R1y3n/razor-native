@@ -265,3 +265,4 @@ void user32_pump_events(void)
                     if ((ddx < 0 ? -ddx : ddx) <= 2 && (ddy < 0 ? -ddy : ddy) <= 2)
                         warp = 1;
                     else if (--g_warp_events <= 0)
+                        warp = 1; /* stale warp, do not swallow real input */
