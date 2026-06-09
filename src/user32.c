@@ -223,3 +223,4 @@ void user32_pump_events(void)
                          * focus; re-acquire it so the cursor stays visible,
                          * confined, and Wine-compatible after alt-tab. */
                         if (w && !getenv("RAZOR_SHIM_MOUSE_GRAB_OFF")) {
+                            SDL_SetWindowMouseGrab(focus, SDL_TRUE);
