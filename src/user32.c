@@ -219,3 +219,4 @@ void user32_pump_events(void)
                                      (LPARAM)((ev.window.data2 << 16) | ev.window.data1));
                         break;
                     case SDL_WINDOWEVENT_FOCUS_GAINED:
+                        /* SDL drops the pointer grab when the window loses
