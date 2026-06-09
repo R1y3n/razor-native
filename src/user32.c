@@ -211,3 +211,4 @@ void user32_pump_events(void)
         switch (ev.type) {
             case SDL_WINDOWEVENT:
                 switch (ev.window.event) {
+                    case SDL_WINDOWEVENT_CLOSE:
