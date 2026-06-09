@@ -260,3 +260,4 @@ void user32_pump_events(void)
             case SDL_MOUSEMOTION: {
                 int warp = 0;
                 if (g_warp_pending) {
+                    int ddx = ev.motion.x - g_warp_x;
