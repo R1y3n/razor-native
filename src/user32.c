@@ -246,3 +246,5 @@ void user32_pump_events(void)
                 /* Text-entry dialogs in Razor read WM_CHAR, not DirectInput.
                  * SDL_TEXTINPUT is not started by the game, so synthesize the
                  * translated ASCII character from the key-down event. */
+                if (down && !ev.key.repeat) {
+                    SDL_Keycode sym = ev.key.keysym.sym;
