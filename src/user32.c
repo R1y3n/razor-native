@@ -254,3 +254,4 @@ void user32_pump_events(void)
                 break;
             }
             case SDL_TEXTINPUT:
+                if (ev.text.text[0])
