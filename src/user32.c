@@ -220,3 +220,5 @@ void user32_pump_events(void)
                         break;
                     case SDL_WINDOWEVENT_FOCUS_GAINED:
                         /* SDL drops the pointer grab when the window loses
+                         * focus; re-acquire it so the cursor stays visible,
+                         * confined, and Wine-compatible after alt-tab. */
