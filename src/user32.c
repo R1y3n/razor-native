@@ -235,3 +235,4 @@ void user32_pump_events(void)
                     default: break;
                 }
                 break;
+            case SDL_KEYDOWN: case SDL_KEYUP: {
