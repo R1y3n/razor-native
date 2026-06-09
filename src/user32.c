@@ -222,3 +222,4 @@ void user32_pump_events(void)
                         /* SDL drops the pointer grab when the window loses
                          * focus; re-acquire it so the cursor stays visible,
                          * confined, and Wine-compatible after alt-tab. */
+                        if (w && !getenv("RAZOR_SHIM_MOUSE_GRAB_OFF")) {
