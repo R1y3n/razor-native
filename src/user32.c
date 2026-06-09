@@ -240,3 +240,4 @@ void user32_pump_events(void)
                 int down = ev.type == SDL_KEYDOWN;
                 DWORD lp = 1 | ((DWORD)ev.key.keysym.scancode << 16);
                 if (getenv("RAZOR_SHIM_INPUT_LOG"))
+                    LOG("user32", "SDL key sc=%d vk=%#x down=%d", ev.key.keysym.scancode, vk, down);
