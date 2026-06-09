@@ -234,3 +234,4 @@ void user32_pump_events(void)
                         break;
                     default: break;
                 }
+                break;
