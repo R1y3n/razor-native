@@ -248,3 +248,4 @@ void user32_pump_events(void)
                  * translated ASCII character from the key-down event. */
                 if (down && !ev.key.repeat) {
                     SDL_Keycode sym = ev.key.keysym.sym;
+                    if (sym >= 0x20 && sym <= 0x7e)
