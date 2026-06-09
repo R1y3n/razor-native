@@ -259,3 +259,4 @@ void user32_pump_events(void)
                 break;
             case SDL_MOUSEMOTION: {
                 int warp = 0;
+                if (g_warp_pending) {
