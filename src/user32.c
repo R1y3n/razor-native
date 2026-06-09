@@ -239,3 +239,4 @@ void user32_pump_events(void)
                 WORD vk = vk_for_scancode(ev.key.keysym.scancode);
                 int down = ev.type == SDL_KEYDOWN;
                 DWORD lp = 1 | ((DWORD)ev.key.keysym.scancode << 16);
+                if (getenv("RAZOR_SHIM_INPUT_LOG"))
