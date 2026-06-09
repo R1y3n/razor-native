@@ -215,3 +215,5 @@ void user32_pump_events(void)
                         post_message(hwnd, WM_CLOSE, 0, 0); break;
                     case SDL_WINDOWEVENT_RESIZED:
                         if (w) { w->w = ev.window.data1; w->h = ev.window.data2; }
+                        post_message(hwnd, WM_SIZE, 0,
+                                     (LPARAM)((ev.window.data2 << 16) | ev.window.data1));
