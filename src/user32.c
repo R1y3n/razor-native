@@ -334,3 +334,4 @@ static ATOM WINAPI RegisterClassA(const void *wc)
     return (ATOM)(uintptr_t)c;
 }
 
+/* The game keeps its own cursor at the client centre and moves it with
