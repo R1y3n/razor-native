@@ -287,3 +287,4 @@ void user32_pump_events(void)
                              (ev.motion.state & 2 ? 16 : 0),
                              (LPARAM)((ev.motion.y << 16) | (ev.motion.x & 0xffff)));
                 break;
+            }
