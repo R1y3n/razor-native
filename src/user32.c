@@ -341,3 +341,5 @@ static void center_mouse_once(win_obj *w)
 {
     static int centered = 0;
     if (centered || !w || !w->sdl) return;
+    centered = 1;
+    int cx = w->w / 2, cy = w->h / 2;
