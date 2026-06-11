@@ -290,3 +290,4 @@ void user32_pump_events(void)
             }
             case SDL_MOUSEBUTTONDOWN: case SDL_MOUSEBUTTONUP: {
                 if (getenv("RAZOR_SHIM_INPUT_LOG"))
+                    LOG("user32", "SDL mouse button=%d down=%d x=%d y=%d", ev.button.button, ev.type == SDL_MOUSEBUTTONDOWN, ev.button.x, ev.button.y);
