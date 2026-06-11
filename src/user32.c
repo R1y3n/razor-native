@@ -301,3 +301,4 @@ void user32_pump_events(void)
                 DWORD msg = 0, key = 0;
                 if (ev.button.button == SDL_BUTTON_LEFT) { msg = down ? WM_LBUTTONDOWN : WM_LBUTTONUP; key = 1; }
                 else if (ev.button.button == SDL_BUTTON_RIGHT) { msg = down ? WM_RBUTTONDOWN : WM_RBUTTONUP; key = 2; }
+                else if (ev.button.button == SDL_BUTTON_MIDDLE) { msg = down ? WM_MBUTTONDOWN : WM_MBUTTONUP; key = 16; }
