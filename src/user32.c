@@ -338,3 +338,4 @@ static ATOM WINAPI RegisterClassA(const void *wc)
  * relative DirectInput deltas.  Centre the real SDL pointer once at startup so
  * absolute pointer positions and the game's virtual cursor start aligned. */
 static void center_mouse_once(win_obj *w)
+{
