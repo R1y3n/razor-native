@@ -306,3 +306,4 @@ void user32_pump_events(void)
                         (LPARAM)((ev.button.y << 16) | (ev.button.x & 0xffff)));
                 break;
             }
+            case SDL_MOUSEWHEEL:
