@@ -282,3 +282,4 @@ void user32_pump_events(void)
                     LOG("user32", "motion %d,%d rel=%d,%d warp=%d", ev.motion.x,
                         ev.motion.y, ev.motion.xrel, ev.motion.yrel, warp);
                 post_message(hwnd, WM_MOUSEMOVE,
+                             (ev.motion.state & 1 ? 1 : 0) |
