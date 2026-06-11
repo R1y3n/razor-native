@@ -288,3 +288,5 @@ void user32_pump_events(void)
                              (LPARAM)((ev.motion.y << 16) | (ev.motion.x & 0xffff)));
                 break;
             }
+            case SDL_MOUSEBUTTONDOWN: case SDL_MOUSEBUTTONUP: {
+                if (getenv("RAZOR_SHIM_INPUT_LOG"))
