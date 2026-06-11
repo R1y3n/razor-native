@@ -346,3 +346,5 @@ static void center_mouse_once(win_obj *w)
     SDL_WarpMouseInWindow(w->sdl, cx, cy);
     int mx, my;
     SDL_GetMouseState(&mx, &my);
+    if (mx == cx && my == cy) return;
+    g_warp_pending = 1;
