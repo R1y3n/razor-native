@@ -309,3 +309,5 @@ void user32_pump_events(void)
             case SDL_MOUSEWHEEL:
                 post_message(hwnd, WM_MOUSEWHEEL,
                              (WPARAM)(DWORD)(short)ev.wheel.y << 16, 0);
+                break;
+            default: break;
