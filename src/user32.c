@@ -304,3 +304,5 @@ void user32_pump_events(void)
                 else if (ev.button.button == SDL_BUTTON_MIDDLE) { msg = down ? WM_MBUTTONDOWN : WM_MBUTTONUP; key = 16; }
                 if (msg) post_message(hwnd, msg, key,
                         (LPARAM)((ev.button.y << 16) | (ev.button.x & 0xffff)));
+                break;
+            }
