@@ -281,3 +281,4 @@ void user32_pump_events(void)
                 if (getenv("RAZOR_SHIM_MOUSE_LOG"))
                     LOG("user32", "motion %d,%d rel=%d,%d warp=%d", ev.motion.x,
                         ev.motion.y, ev.motion.xrel, ev.motion.yrel, warp);
+                post_message(hwnd, WM_MOUSEMOVE,
