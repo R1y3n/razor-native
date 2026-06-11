@@ -325,3 +325,5 @@ static ATOM WINAPI RegisterClassA(const void *wc)
     wnd_class *c = classes;
     while (c && strcmp(c->name, name ? name : "")) c = c->next;
     if (!c) {
+        c = calloc(1, sizeof(*c));
+        c->name = strdup(name ? name : "");
