@@ -277,3 +277,4 @@ void user32_pump_events(void)
                         else
                             dinput8_push_mouse_axis(ev.motion.xrel, ev.motion.yrel);
                     }
+                }
