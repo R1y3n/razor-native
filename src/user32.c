@@ -323,3 +323,4 @@ static ATOM WINAPI RegisterClassA(const void *wc)
     const char *name = *(const char *const *)((const char *)wc + 36);
     WNDPROC proc = *(WNDPROC *)((const char *)wc + 4);
     wnd_class *c = classes;
+    while (c && strcmp(c->name, name ? name : "")) c = c->next;
