@@ -295,3 +295,4 @@ void user32_pump_events(void)
                 if (ev.button.button >= 1 && ev.button.button <= 3) {
                     Uint32 bit = SDL_BUTTON(ev.button.button);
                     if (down) dinput8_mouse_buttons |= bit;
+                    else dinput8_mouse_buttons &= ~bit;
