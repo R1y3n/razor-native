@@ -339,3 +339,4 @@ static ATOM WINAPI RegisterClassA(const void *wc)
  * absolute pointer positions and the game's virtual cursor start aligned. */
 static void center_mouse_once(win_obj *w)
 {
+    static int centered = 0;
