@@ -319,3 +319,4 @@ void user32_pump_events(void)
 static ATOM WINAPI RegisterClassA(const void *wc)
 {
     SHIM_ENTER();
+    /* WNDCLASSA.lpszClassName is at offset 36, not 40. */
