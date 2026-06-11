@@ -327,3 +327,4 @@ static ATOM WINAPI RegisterClassA(const void *wc)
     if (!c) {
         c = calloc(1, sizeof(*c));
         c->name = strdup(name ? name : "");
+        c->proc = proc;
