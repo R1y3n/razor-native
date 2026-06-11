@@ -343,3 +343,4 @@ static void center_mouse_once(win_obj *w)
     if (centered || !w || !w->sdl) return;
     centered = 1;
     int cx = w->w / 2, cy = w->h / 2;
+    SDL_WarpMouseInWindow(w->sdl, cx, cy);
