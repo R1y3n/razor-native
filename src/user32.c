@@ -307,3 +307,4 @@ void user32_pump_events(void)
                 break;
             }
             case SDL_MOUSEWHEEL:
+                post_message(hwnd, WM_MOUSEWHEEL,
