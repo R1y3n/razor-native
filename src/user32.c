@@ -293,3 +293,5 @@ void user32_pump_events(void)
                     LOG("user32", "SDL mouse button=%d down=%d x=%d y=%d", ev.button.button, ev.type == SDL_MOUSEBUTTONDOWN, ev.button.x, ev.button.y);
                 int down = ev.type == SDL_MOUSEBUTTONDOWN;
                 if (ev.button.button >= 1 && ev.button.button <= 3) {
+                    Uint32 bit = SDL_BUTTON(ev.button.button);
+                    if (down) dinput8_mouse_buttons |= bit;
