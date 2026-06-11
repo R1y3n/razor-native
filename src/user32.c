@@ -278,3 +278,5 @@ void user32_pump_events(void)
                             dinput8_push_mouse_axis(ev.motion.xrel, ev.motion.yrel);
                     }
                 }
+                if (getenv("RAZOR_SHIM_MOUSE_LOG"))
+                    LOG("user32", "motion %d,%d rel=%d,%d warp=%d", ev.motion.x,
