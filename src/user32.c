@@ -299,3 +299,5 @@ void user32_pump_events(void)
                     dinput8_push_mouse_button(ev.button.button, down);
                 }
                 DWORD msg = 0, key = 0;
+                if (ev.button.button == SDL_BUTTON_LEFT) { msg = down ? WM_LBUTTONDOWN : WM_LBUTTONUP; key = 1; }
+                else if (ev.button.button == SDL_BUTTON_RIGHT) { msg = down ? WM_RBUTTONDOWN : WM_RBUTTONUP; key = 2; }
