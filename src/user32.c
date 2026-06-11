@@ -340,3 +340,4 @@ static ATOM WINAPI RegisterClassA(const void *wc)
 static void center_mouse_once(win_obj *w)
 {
     static int centered = 0;
+    if (centered || !w || !w->sdl) return;
