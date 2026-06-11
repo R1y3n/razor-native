@@ -329,3 +329,4 @@ static ATOM WINAPI RegisterClassA(const void *wc)
         c->name = strdup(name ? name : "");
         c->proc = proc;
         c->next = classes; classes = c;
+    } else c->proc = proc;
