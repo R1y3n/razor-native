@@ -318,3 +318,4 @@ void user32_pump_events(void)
 /* ---------------- shims ---------------- */
 static ATOM WINAPI RegisterClassA(const void *wc)
 {
+    SHIM_ENTER();
