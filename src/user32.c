@@ -298,3 +298,4 @@ void user32_pump_events(void)
                     else dinput8_mouse_buttons &= ~bit;
                     dinput8_push_mouse_button(ev.button.button, down);
                 }
+                DWORD msg = 0, key = 0;
