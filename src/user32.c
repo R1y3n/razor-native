@@ -332,3 +332,4 @@ static ATOM WINAPI RegisterClassA(const void *wc)
     } else c->proc = proc;
     SHIM_LEAVE();
     return (ATOM)(uintptr_t)c;
+}
