@@ -320,3 +320,5 @@ static ATOM WINAPI RegisterClassA(const void *wc)
 {
     SHIM_ENTER();
     /* WNDCLASSA.lpszClassName is at offset 36, not 40. */
+    const char *name = *(const char *const *)((const char *)wc + 36);
+    WNDPROC proc = *(WNDPROC *)((const char *)wc + 4);
