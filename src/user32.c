@@ -283,3 +283,5 @@ void user32_pump_events(void)
                         ev.motion.y, ev.motion.xrel, ev.motion.yrel, warp);
                 post_message(hwnd, WM_MOUSEMOVE,
                              (ev.motion.state & 1 ? 1 : 0) |
+                             (ev.motion.state & 4 ? 2 : 0) |
+                             (ev.motion.state & 2 ? 16 : 0),
