@@ -387,3 +387,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
     g_main_hwnd = win->self;
 
     if (style & 0x10000000 /* WS_VISIBLE */) {
+        SDL_ShowWindow(win->sdl);
