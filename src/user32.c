@@ -355,3 +355,4 @@ static void center_mouse_once(win_obj *w)
 static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         const char *title, DWORD style, int x, int y, int w, int h,
         HWND parent, HMENU menu, HINSTANCE inst, void *param)
+{
