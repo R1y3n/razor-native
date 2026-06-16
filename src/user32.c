@@ -391,3 +391,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         win->visible = 1;
         center_mouse_once(win);
     }
+    if (win->proc) {
