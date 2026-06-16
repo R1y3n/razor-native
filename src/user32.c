@@ -350,3 +350,4 @@ static void center_mouse_once(win_obj *w)
     g_warp_pending = 1;
     g_warp_x = cx; g_warp_y = cy;
     g_warp_events = 2;
+}
