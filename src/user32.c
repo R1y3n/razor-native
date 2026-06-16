@@ -375,3 +375,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         free(win); SHIM_LEAVE(); return NULL;
     }
     win->self = (HWND)win;
+    win->x = x; win->y = y; win->w = w; win->h = h;
