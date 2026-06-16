@@ -390,3 +390,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         SDL_ShowWindow(win->sdl);
         win->visible = 1;
         center_mouse_once(win);
+    }
