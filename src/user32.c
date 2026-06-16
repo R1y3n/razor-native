@@ -374,3 +374,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         FIXME("SDL_CreateWindow failed: %s", SDL_GetError());
         free(win); SHIM_LEAVE(); return NULL;
     }
+    win->self = (HWND)win;
