@@ -386,3 +386,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
     win->next = windows_list; windows_list = win;
     g_main_hwnd = win->self;
 
+    if (style & 0x10000000 /* WS_VISIBLE */) {
