@@ -362,3 +362,5 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
     wnd_class *c = classes;
     while (c && strcmp(c->name, classname ? classname : "")) c = c->next;
 
+    if (x == 0x80000000 /* CW_USEDEFAULT */) x = 100;
+    if (y == 0x80000000) y = 100;
