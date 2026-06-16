@@ -369,3 +369,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
 
     win_obj *win = calloc(1, sizeof(*win));
     win->sdl = SDL_CreateWindow(title ? title : "Razor", x, y, w, h,
+                               SDL_WINDOW_OPENGL | SDL_WINDOW_HIDDEN);
