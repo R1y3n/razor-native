@@ -371,3 +371,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
     win->sdl = SDL_CreateWindow(title ? title : "Razor", x, y, w, h,
                                SDL_WINDOW_OPENGL | SDL_WINDOW_HIDDEN);
     if (!win->sdl) {
+        FIXME("SDL_CreateWindow failed: %s", SDL_GetError());
