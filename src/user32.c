@@ -382,3 +382,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
     win->proc = c ? c->proc : NULL;
     if (getenv("RAZOR_SHIM_WND_LOG"))
         LOG("user32", "CreateWindowExA hwnd=%p proc=%p param=%p style=%#x",
+            win->self, (void *)(uintptr_t)win->proc, param, style);
