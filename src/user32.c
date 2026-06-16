@@ -379,3 +379,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
     win->style = style;
     snprintf(win->title, sizeof(win->title), "%s", title ? title : "");
     snprintf(win->classname, sizeof(win->classname), "%s", classname ? classname : "");
+    win->proc = c ? c->proc : NULL;
