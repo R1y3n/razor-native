@@ -356,3 +356,5 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         const char *title, DWORD style, int x, int y, int w, int h,
         HWND parent, HMENU menu, HINSTANCE inst, void *param)
 {
+    SHIM_ENTER();
+    TRACE("CreateWindowExA(%s, %s, %dx%d @ %d,%d) fs=%04x", classname ? classname : "?",
