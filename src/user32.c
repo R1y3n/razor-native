@@ -392,3 +392,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         center_mouse_once(win);
     }
     if (win->proc) {
+        /* WM_NCCREATE/WM_CREATE receive a CREATESTRUCT*, not the raw
