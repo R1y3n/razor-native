@@ -385,3 +385,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
             win->self, (void *)(uintptr_t)win->proc, param, style);
     win->next = windows_list; windows_list = win;
     g_main_hwnd = win->self;
+
