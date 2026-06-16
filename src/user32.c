@@ -364,3 +364,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
 
     if (x == 0x80000000 /* CW_USEDEFAULT */) x = 100;
     if (y == 0x80000000) y = 100;
+    if (w <= 0) w = 640;
