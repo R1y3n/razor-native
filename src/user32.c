@@ -460,3 +460,4 @@ static BOOL WINAPI DestroyWindow(HWND hwnd)
     while (*pp && (HWND)*pp != hwnd) pp = &(*pp)->next;
     BOOL r = FALSE;
     if (*pp) {
+        win_obj *w = *pp;
