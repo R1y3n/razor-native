@@ -424,3 +424,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
     return win->self;
 }
 
+static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
