@@ -398,3 +398,5 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         struct create_struct {
             void *lpCreateParams;
             void *hInstance;
+            void *hMenu;
+            HWND hwndParent;
