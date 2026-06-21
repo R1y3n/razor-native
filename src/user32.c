@@ -475,3 +475,4 @@ static BOOL WINAPI DestroyWindow(HWND hwnd)
     SHIM_LEAVE(); return r;
 }
 
+static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
