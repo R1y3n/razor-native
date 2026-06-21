@@ -406,3 +406,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
             const char *lpszClass;
             DWORD dwExStyle;
         } cs;
+        memset(&cs, 0, sizeof(cs));
