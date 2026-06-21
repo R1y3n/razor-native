@@ -439,3 +439,4 @@ static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
         if (w->visible) {
             center_mouse_once(w);
             post_activation_messages(w);
+        }
