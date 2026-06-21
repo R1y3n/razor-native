@@ -416,3 +416,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         cs.lpszName = title;
         cs.lpszClass = classname;
         cs.dwExStyle = exstyle;
+        dispatch(win, WM_NCCREATE, 0, (LPARAM)&cs);
