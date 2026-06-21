@@ -471,3 +471,4 @@ static BOOL WINAPI DestroyWindow(HWND hwnd)
         SDL_DestroyWindow(w->sdl);
         free(w);
         SHIM_LEAVE(); return TRUE;
+    }
