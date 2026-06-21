@@ -469,3 +469,4 @@ static BOOL WINAPI DestroyWindow(HWND hwnd)
         while (*pp && *pp != w) pp = &(*pp)->next;
         if (*pp == w) *pp = w->next;
         SDL_DestroyWindow(w->sdl);
+        free(w);
