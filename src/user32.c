@@ -448,3 +448,4 @@ static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
 static BOOL WINAPI UpdateWindow(HWND hwnd)
 {
     SHIM_ENTER();
+    win_obj *w = win_from_handle(hwnd);
