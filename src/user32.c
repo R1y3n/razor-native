@@ -434,3 +434,4 @@ static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
             case 5: case 3: case 9: SDL_ShowWindow(w->sdl); w->visible = 1; break;
             case 2: case 6: SDL_MinimizeWindow(w->sdl); break;
             case 11: SDL_RestoreWindow(w->sdl); break;
+            default: SDL_ShowWindow(w->sdl); w->visible = 1; break;
