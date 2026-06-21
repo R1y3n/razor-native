@@ -453,3 +453,4 @@ static BOOL WINAPI UpdateWindow(HWND hwnd)
     SHIM_LEAVE(); return FALSE;
 }
 
+static BOOL WINAPI DestroyWindow(HWND hwnd)
