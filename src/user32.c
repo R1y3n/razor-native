@@ -396,3 +396,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
          * lpCreateParams value.  The game reads lpCreateParams out of it to
          * set GWLP_USERDATA. */
         struct create_struct {
+            void *lpCreateParams;
