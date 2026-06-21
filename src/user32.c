@@ -446,3 +446,5 @@ static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
 }
 
 static BOOL WINAPI UpdateWindow(HWND hwnd)
+{
+    SHIM_ENTER();
