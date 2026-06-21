@@ -440,3 +440,5 @@ static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
             center_mouse_once(w);
             post_activation_messages(w);
         }
+        r = TRUE;
+    }
