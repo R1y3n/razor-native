@@ -427,3 +427,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
 static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
 {
     SHIM_ENTER();
+    win_obj *w = win_from_handle(hwnd); BOOL r = FALSE;
