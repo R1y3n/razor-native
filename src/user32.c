@@ -467,3 +467,5 @@ static BOOL WINAPI DestroyWindow(HWND hwnd)
         dispatch(w, WM_DESTROY, 0, 0);
         pp = &windows_list;
         while (*pp && *pp != w) pp = &(*pp)->next;
+        if (*pp == w) *pp = w->next;
+        SDL_DestroyWindow(w->sdl);
