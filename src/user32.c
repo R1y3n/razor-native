@@ -445,3 +445,4 @@ static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
     SHIM_LEAVE(); return r;
 }
 
+static BOOL WINAPI UpdateWindow(HWND hwnd)
