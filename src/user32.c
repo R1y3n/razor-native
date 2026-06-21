@@ -422,3 +422,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
     }
     SHIM_LEAVE();
     return win->self;
+}
