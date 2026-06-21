@@ -443,3 +443,4 @@ static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
         r = TRUE;
     }
     SHIM_LEAVE(); return r;
+}
