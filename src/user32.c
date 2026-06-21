@@ -408,3 +408,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         } cs;
         memset(&cs, 0, sizeof(cs));
         cs.lpCreateParams = param;
+        cs.hInstance = inst;
