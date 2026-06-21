@@ -474,3 +474,4 @@ static BOOL WINAPI DestroyWindow(HWND hwnd)
     }
     SHIM_LEAVE(); return r;
 }
+
