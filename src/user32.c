@@ -466,3 +466,4 @@ static BOOL WINAPI DestroyWindow(HWND hwnd)
          * first made that lookup return 0 and crashed on the object vtable. */
         dispatch(w, WM_DESTROY, 0, 0);
         pp = &windows_list;
+        while (*pp && *pp != w) pp = &(*pp)->next;
