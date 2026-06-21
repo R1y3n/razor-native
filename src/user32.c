@@ -414,3 +414,5 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         cs.cx = w; cs.cy = h; cs.x = x; cs.y = y;
         cs.style = style;
         cs.lpszName = title;
+        cs.lpszClass = classname;
+        cs.dwExStyle = exstyle;
