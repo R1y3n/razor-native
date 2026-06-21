@@ -437,3 +437,4 @@ static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
             default: SDL_ShowWindow(w->sdl); w->visible = 1; break;
         }
         if (w->visible) {
+            center_mouse_once(w);
