@@ -465,3 +465,4 @@ static BOOL WINAPI DestroyWindow(HWND hwnd)
          * subclass WndProc reads GWLP_USERDATA from this window.  Unlinking
          * first made that lookup return 0 and crashed on the object vtable. */
         dispatch(w, WM_DESTROY, 0, 0);
+        pp = &windows_list;
