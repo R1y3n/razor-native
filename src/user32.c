@@ -454,3 +454,4 @@ static BOOL WINAPI UpdateWindow(HWND hwnd)
 }
 
 static BOOL WINAPI DestroyWindow(HWND hwnd)
+{
