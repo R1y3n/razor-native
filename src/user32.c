@@ -449,3 +449,4 @@ static BOOL WINAPI UpdateWindow(HWND hwnd)
 {
     SHIM_ENTER();
     win_obj *w = win_from_handle(hwnd);
+    if (w && w->proc) { dispatch(w, WM_PAINT, 0, 0); SHIM_LEAVE(); return TRUE; }
