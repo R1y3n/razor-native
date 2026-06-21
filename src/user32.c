@@ -430,3 +430,5 @@ static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
     win_obj *w = win_from_handle(hwnd); BOOL r = FALSE;
     if (w) {
         switch (cmd) {
+            case 0 /* SW_HIDE */: SDL_HideWindow(w->sdl); w->visible = 0; break;
+            case 5: case 3: case 9: SDL_ShowWindow(w->sdl); w->visible = 1; break;
