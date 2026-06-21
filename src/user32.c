@@ -463,3 +463,4 @@ static BOOL WINAPI DestroyWindow(HWND hwnd)
         win_obj *w = *pp;
         /* Keep the window reachable while the game handles WM_DESTROY: its
          * subclass WndProc reads GWLP_USERDATA from this window.  Unlinking
+         * first made that lookup return 0 and crashed on the object vtable. */
