@@ -411,3 +411,4 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
         cs.hInstance = inst;
         cs.hMenu = menu;
         cs.hwndParent = parent;
+        cs.cx = w; cs.cy = h; cs.x = x; cs.y = y;
