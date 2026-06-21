@@ -425,3 +425,5 @@ static HWND WINAPI CreateWindowExA(DWORD exstyle, const char *classname,
 }
 
 static BOOL WINAPI ShowWindow(HWND hwnd, int cmd)
+{
+    SHIM_ENTER();
