@@ -506,3 +506,4 @@ static void WINAPI PostQuitMessage(int code)
 
 static BOOL WINAPI PeekMessageA(void *msg, HWND hwnd, UINT min, UINT max, UINT remove)
 {
+    SHIM_ENTER();
