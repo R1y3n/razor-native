@@ -497,3 +497,4 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
         default: r = 0; break;
     }
     SHIM_LEAVE(); return r;
+}
