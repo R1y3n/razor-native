@@ -488,3 +488,5 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
             if (w && wp && w->title[0]) {
                 size_t n = strlen(w->title);
                 if (n > wp - 1) n = wp - 1;
+                memcpy((char *)lp, w->title, n); ((char *)lp)[n] = 0; r = n;
+            }
