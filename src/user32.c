@@ -524,3 +524,5 @@ static BOOL WINAPI PeekMessageA(void *msg, HWND hwnd, UINT min, UINT max, UINT r
                 *(WPARAM *)((char *)m + 8) = n->wParam;
                 *(LPARAM *)((char *)m + 12) = n->lParam;
                 *(DWORD *)((char *)m + 16) = n->time;
+                *(POINT *)((char *)m + 20) = n->pt;
+            }
