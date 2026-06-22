@@ -496,3 +496,4 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
         case WM_SETFOCUS: case WM_KILLFOCUS: r = 0; break;
         default: r = 0; break;
     }
+    SHIM_LEAVE(); return r;
