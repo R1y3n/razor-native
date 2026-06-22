@@ -518,3 +518,4 @@ static BOOL WINAPI PeekMessageA(void *msg, HWND hwnd, UINT min, UINT max, UINT r
         if ((!hwnd || n->hwnd == hwnd || (hwnd == (HWND)-1 && n->hwnd == NULL)) &&
             (any_message || (n->message >= min && n->message <= max))) {
             if (msg) {
+                void *m = msg;
