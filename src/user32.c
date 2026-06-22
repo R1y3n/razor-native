@@ -493,3 +493,5 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
             break;
         case WM_GETTEXTLENGTH: r = w ? strlen(w->title) : 0; break;
         case WM_SIZE: case WM_MOVE: case WM_SETTEXT: case WM_PAINT:
+        case WM_SETFOCUS: case WM_KILLFOCUS: r = 0; break;
+        default: r = 0; break;
