@@ -481,3 +481,4 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
     LRESULT r = 0;
     win_obj *w = win_from_handle(hwnd);
     switch (msg) {
+        case WM_NCCREATE: case WM_NCACTIVATE: r = TRUE; break;
