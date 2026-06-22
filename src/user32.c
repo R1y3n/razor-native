@@ -498,3 +498,5 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
     }
     SHIM_LEAVE(); return r;
 }
+
+static void WINAPI PostQuitMessage(int code)
