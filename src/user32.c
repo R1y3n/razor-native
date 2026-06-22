@@ -503,3 +503,5 @@ static void WINAPI PostQuitMessage(int code)
 {
     SHIM_ENTER(); post_quit_message(code); SHIM_LEAVE();
 }
+
+static BOOL WINAPI PeekMessageA(void *msg, HWND hwnd, UINT min, UINT max, UINT remove)
