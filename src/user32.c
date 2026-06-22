@@ -512,3 +512,4 @@ static BOOL WINAPI PeekMessageA(void *msg, HWND hwnd, UINT min, UINT max, UINT r
     /* Win32 treats (0, 0) as "no message range filter", not as range [0,0]. */
     BOOL any_message = (min == 0 && max == 0);
     msg_node *prev = NULL;
+    msg_node **pp = &msg_head;
