@@ -508,3 +508,4 @@ static BOOL WINAPI PeekMessageA(void *msg, HWND hwnd, UINT min, UINT max, UINT r
 {
     SHIM_ENTER();
     user32_pump_events();
+    BOOL r = FALSE;
