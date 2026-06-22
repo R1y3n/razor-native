@@ -479,3 +479,4 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
 {
     SHIM_ENTER();
     LRESULT r = 0;
+    win_obj *w = win_from_handle(hwnd);
