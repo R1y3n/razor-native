@@ -482,3 +482,5 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
     win_obj *w = win_from_handle(hwnd);
     switch (msg) {
         case WM_NCCREATE: case WM_NCACTIVATE: r = TRUE; break;
+        case WM_ERASEBKGND: r = TRUE; break;
+        case WM_DESTROY: case WM_CLOSE: post_quit_message(0); r = 0; break;
