@@ -486,3 +486,4 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
         case WM_DESTROY: case WM_CLOSE: post_quit_message(0); r = 0; break;
         case WM_GETTEXT:
             if (w && wp && w->title[0]) {
+                size_t n = strlen(w->title);
