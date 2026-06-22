@@ -487,3 +487,4 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
         case WM_GETTEXT:
             if (w && wp && w->title[0]) {
                 size_t n = strlen(w->title);
+                if (n > wp - 1) n = wp - 1;
