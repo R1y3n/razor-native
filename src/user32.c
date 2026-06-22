@@ -491,3 +491,4 @@ static LRESULT WINAPI DefWindowProcA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
                 memcpy((char *)lp, w->title, n); ((char *)lp)[n] = 0; r = n;
             }
             break;
+        case WM_GETTEXTLENGTH: r = w ? strlen(w->title) : 0; break;
