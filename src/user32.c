@@ -509,3 +509,5 @@ static BOOL WINAPI PeekMessageA(void *msg, HWND hwnd, UINT min, UINT max, UINT r
     SHIM_ENTER();
     user32_pump_events();
     BOOL r = FALSE;
+    /* Win32 treats (0, 0) as "no message range filter", not as range [0,0]. */
+    BOOL any_message = (min == 0 && max == 0);
