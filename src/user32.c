@@ -544,3 +544,4 @@ static BOOL WINAPI GetMessageA(void *msg, HWND hwnd, UINT min, UINT max)
 {
     SHIM_ENTER();
     for (;;) {
+        if (PeekMessageA(msg, hwnd, min, max, 1)) {
