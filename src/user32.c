@@ -576,3 +576,4 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
     LPARAM lp = *(LPARAM *)((const char *)msg + 12);
     win_obj *w = win_from_handle(hwnd);
     LRESULT r = 0;
+    if (getenv("RAZOR_SHIM_INPUT_LOG") && (m == WM_KEYDOWN || m == WM_KEYUP ||
