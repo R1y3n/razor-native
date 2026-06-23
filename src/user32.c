@@ -590,3 +590,4 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
     SHIM_LEAVE(); return r;
 }
 
+static LRESULT WINAPI SendMessageA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
