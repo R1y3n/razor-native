@@ -572,3 +572,5 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
     SHIM_ENTER();
     HWND hwnd = *(HWND *)((const char *)msg + 0);
     DWORD m = *(DWORD *)((const char *)msg + 4);
+    WPARAM wp = *(WPARAM *)((const char *)msg + 8);
+    LPARAM lp = *(LPARAM *)((const char *)msg + 12);
