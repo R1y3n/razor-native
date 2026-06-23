@@ -592,3 +592,4 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
 
 static LRESULT WINAPI SendMessageA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
 {
+    SHIM_ENTER();
