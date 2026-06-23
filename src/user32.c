@@ -560,3 +560,4 @@ static BOOL WINAPI TranslateMessage(const void *msg)
     BOOL r = FALSE;
     if (m == WM_KEYDOWN) {
         int ch = 0;
+        if (wp >= 'A' && wp <= 'Z') ch = (int)wp + 32;
