@@ -601,3 +601,4 @@ static LRESULT WINAPI SendMessageA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
         GAME_FS_OFF();
     }
     SHIM_LEAVE(); return r;
+}
