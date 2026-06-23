@@ -532,3 +532,4 @@ static BOOL WINAPI PeekMessageA(void *msg, HWND hwnd, UINT min, UINT max, UINT r
                 free(n);
             }
             r = TRUE; break;
+        }
