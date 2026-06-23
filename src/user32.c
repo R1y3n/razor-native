@@ -530,3 +530,5 @@ static BOOL WINAPI PeekMessageA(void *msg, HWND hwnd, UINT min, UINT max, UINT r
                 if (prev) prev->next = n->next; else msg_head = n->next;
                 if (msg_tail == n) msg_tail = prev;
                 free(n);
+            }
+            r = TRUE; break;
