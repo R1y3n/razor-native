@@ -581,3 +581,4 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
         LOG("user32", "Dispatch msg=%#x hwnd=%p wp=%#x", m, hwnd, wp);
     if (w && w->proc) {
         GAME_FS_ON();
+        r = w->proc(hwnd, m, wp, lp);
