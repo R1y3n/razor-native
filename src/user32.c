@@ -559,3 +559,4 @@ static BOOL WINAPI TranslateMessage(const void *msg)
     WPARAM wp = *(WPARAM *)((const char *)msg + 8);
     BOOL r = FALSE;
     if (m == WM_KEYDOWN) {
+        int ch = 0;
