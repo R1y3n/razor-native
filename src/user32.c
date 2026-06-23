@@ -565,3 +565,4 @@ static BOOL WINAPI TranslateMessage(const void *msg)
         if (ch) { post_message(*(HWND *)((const char *)msg + 0), WM_CHAR, ch, 1); r = TRUE; }
     }
     SHIM_LEAVE(); return r;
+}
