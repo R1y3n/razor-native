@@ -566,3 +566,5 @@ static BOOL WINAPI TranslateMessage(const void *msg)
     }
     SHIM_LEAVE(); return r;
 }
+
+static LRESULT WINAPI DispatchMessageA(const void *msg)
