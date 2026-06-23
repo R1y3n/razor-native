@@ -564,3 +564,4 @@ static BOOL WINAPI TranslateMessage(const void *msg)
         else if (wp >= '0' && wp <= '9' || wp == ' ' || wp == 0x0d) ch = (int)wp;
         if (ch) { post_message(*(HWND *)((const char *)msg + 0), WM_CHAR, ch, 1); r = TRUE; }
     }
+    SHIM_LEAVE(); return r;
