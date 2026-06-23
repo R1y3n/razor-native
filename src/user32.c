@@ -577,3 +577,5 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
     win_obj *w = win_from_handle(hwnd);
     LRESULT r = 0;
     if (getenv("RAZOR_SHIM_INPUT_LOG") && (m == WM_KEYDOWN || m == WM_KEYUP ||
+        m == WM_CHAR || m == WM_LBUTTONDOWN || m == WM_LBUTTONUP))
+        LOG("user32", "Dispatch msg=%#x hwnd=%p wp=%#x", m, hwnd, wp);
