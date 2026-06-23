@@ -553,3 +553,4 @@ static BOOL WINAPI GetMessageA(void *msg, HWND hwnd, UINT min, UINT max)
 }
 
 static BOOL WINAPI TranslateMessage(const void *msg)
+{
