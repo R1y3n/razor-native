@@ -595,3 +595,4 @@ static LRESULT WINAPI SendMessageA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
     SHIM_ENTER();
     win_obj *w = win_from_handle(hwnd);
     LRESULT r = 0;
+    if (w && w->proc) {
