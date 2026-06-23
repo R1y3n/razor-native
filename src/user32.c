@@ -556,3 +556,5 @@ static BOOL WINAPI TranslateMessage(const void *msg)
 {
     SHIM_ENTER();
     DWORD m = *(DWORD *)((const char *)msg + 4);
+    WPARAM wp = *(WPARAM *)((const char *)msg + 8);
+    BOOL r = FALSE;
