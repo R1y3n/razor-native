@@ -582,3 +582,5 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
     if (w && w->proc) {
         GAME_FS_ON();
         r = w->proc(hwnd, m, wp, lp);
+        GAME_FS_OFF();
+        if (getenv("RAZOR_SHIM_INPUT_LOG") && (m == WM_KEYDOWN || m == WM_KEYUP ||
