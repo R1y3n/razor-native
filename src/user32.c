@@ -580,3 +580,4 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
         m == WM_CHAR || m == WM_LBUTTONDOWN || m == WM_LBUTTONUP))
         LOG("user32", "Dispatch msg=%#x hwnd=%p wp=%#x", m, hwnd, wp);
     if (w && w->proc) {
+        GAME_FS_ON();
