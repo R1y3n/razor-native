@@ -569,3 +569,4 @@ static BOOL WINAPI TranslateMessage(const void *msg)
 
 static LRESULT WINAPI DispatchMessageA(const void *msg)
 {
+    SHIM_ENTER();
