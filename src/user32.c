@@ -537,3 +537,4 @@ static BOOL WINAPI PeekMessageA(void *msg, HWND hwnd, UINT min, UINT max, UINT r
         pp = &n->next;
     }
     SHIM_LEAVE();
+    return r;
