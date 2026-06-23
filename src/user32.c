@@ -589,3 +589,4 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
     } else if (m == WM_QUIT) g_quit = 1;
     SHIM_LEAVE(); return r;
 }
+
