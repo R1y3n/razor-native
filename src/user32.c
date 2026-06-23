@@ -575,3 +575,4 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
     WPARAM wp = *(WPARAM *)((const char *)msg + 8);
     LPARAM lp = *(LPARAM *)((const char *)msg + 12);
     win_obj *w = win_from_handle(hwnd);
+    LRESULT r = 0;
