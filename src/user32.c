@@ -570,3 +570,4 @@ static BOOL WINAPI TranslateMessage(const void *msg)
 static LRESULT WINAPI DispatchMessageA(const void *msg)
 {
     SHIM_ENTER();
+    HWND hwnd = *(HWND *)((const char *)msg + 0);
