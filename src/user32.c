@@ -587,3 +587,5 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
             m == WM_CHAR || m == WM_LBUTTONDOWN || m == WM_LBUTTONUP))
             LOG("user32", "  Dispatch ret=%#x", r);
     } else if (m == WM_QUIT) g_quit = 1;
+    SHIM_LEAVE(); return r;
+}
