@@ -586,3 +586,4 @@ static LRESULT WINAPI DispatchMessageA(const void *msg)
         if (getenv("RAZOR_SHIM_INPUT_LOG") && (m == WM_KEYDOWN || m == WM_KEYUP ||
             m == WM_CHAR || m == WM_LBUTTONDOWN || m == WM_LBUTTONUP))
             LOG("user32", "  Dispatch ret=%#x", r);
+    } else if (m == WM_QUIT) g_quit = 1;
