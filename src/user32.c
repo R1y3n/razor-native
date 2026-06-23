@@ -597,3 +597,4 @@ static LRESULT WINAPI SendMessageA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
     LRESULT r = 0;
     if (w && w->proc) {
         GAME_FS_ON();
+        r = w->proc(hwnd, msg, wp, lp);
