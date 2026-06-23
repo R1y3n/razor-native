@@ -549,3 +549,4 @@ static BOOL WINAPI GetMessageA(void *msg, HWND hwnd, UINT min, UINT max)
             SHIM_LEAVE(); return r;
         }
         SDL_WaitEventTimeout(NULL, 10);
+    }
