@@ -622,3 +622,4 @@ static DWORD WINAPI MsgWaitForMultipleObjects(DWORD count, HANDLE *handles,
 
 static LONG WINAPI GetWindowLongA(HWND hwnd, int idx)
 {
+    SHIM_ENTER();
