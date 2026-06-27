@@ -647,3 +647,4 @@ static LONG WINAPI SetWindowLongA(HWND hwnd, int idx, LONG val)
             case -21: old = (LONG)w->user; w->user = (LONG_PTR)val; break;
             case -16: old = (LONG)w->style; w->style = (DWORD)val; break;
         }
+    }
