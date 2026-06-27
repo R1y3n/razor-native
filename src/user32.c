@@ -606,3 +606,4 @@ static LRESULT WINAPI SendMessageA(HWND hwnd, DWORD msg, WPARAM wp, LPARAM lp)
 static DWORD WINAPI MsgWaitForMultipleObjects(DWORD count, HANDLE *handles,
                                               BOOL all, DWORD ms)
 {
+    SHIM_ENTER();
