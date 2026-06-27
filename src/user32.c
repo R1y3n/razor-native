@@ -654,3 +654,4 @@ static LONG WINAPI SetWindowLongA(HWND hwnd, int idx, LONG val)
     SHIM_LEAVE(); return old;
 }
 
+static BOOL WINAPI SetWindowPos(HWND hwnd, HWND after, int x, int y, int cx, int cy, UINT flags)
