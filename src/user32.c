@@ -650,3 +650,5 @@ static LONG WINAPI SetWindowLongA(HWND hwnd, int idx, LONG val)
     }
     if (getenv("RAZOR_SHIM_WND_LOG") && idx == -21)
         LOG("user32", "SetWindowLongA(%p,-21,%p) old=%p", hwnd, (void *)(uintptr_t)val,
+            (void *)(uintptr_t)old);
+    SHIM_LEAVE(); return old;
