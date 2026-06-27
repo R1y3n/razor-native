@@ -624,3 +624,5 @@ static LONG WINAPI GetWindowLongA(HWND hwnd, int idx)
 {
     SHIM_ENTER();
     win_obj *w = win_from_handle(hwnd); LONG r = 0;
+    if (w) {
+        switch (idx) {
