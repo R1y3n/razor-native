@@ -633,3 +633,4 @@ static LONG WINAPI GetWindowLongA(HWND hwnd, int idx)
         }
     }
     if (getenv("RAZOR_SHIM_WND_LOG") && idx == -21)
+        LOG("user32", "GetWindowLongA(%p,-21) = %p", hwnd, (void *)(uintptr_t)r);
