@@ -637,3 +637,4 @@ static LONG WINAPI GetWindowLongA(HWND hwnd, int idx)
     SHIM_LEAVE(); return r;
 }
 
+static LONG WINAPI SetWindowLongA(HWND hwnd, int idx, LONG val)
