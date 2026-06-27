@@ -648,3 +648,4 @@ static LONG WINAPI SetWindowLongA(HWND hwnd, int idx, LONG val)
             case -16: old = (LONG)w->style; w->style = (DWORD)val; break;
         }
     }
+    if (getenv("RAZOR_SHIM_WND_LOG") && idx == -21)
