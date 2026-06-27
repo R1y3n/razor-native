@@ -658,3 +658,4 @@ static BOOL WINAPI SetWindowPos(HWND hwnd, HWND after, int x, int y, int cx, int
 {
     SHIM_ENTER();
     win_obj *w = win_from_handle(hwnd); BOOL r = FALSE;
+    if (w) {
