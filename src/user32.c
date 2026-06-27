@@ -673,3 +673,4 @@ static BOOL WINAPI AdjustWindowRect(RECT *rect, DWORD style, BOOL menu)
 {
     SHIM_ENTER();
     int dx = 4, dy = 4, top = 22;
+    if (style & 0x00400000 /* WS_THICKFRAME */) { dx = 8; dy = 8; top = 26; }
