@@ -676,3 +676,4 @@ static BOOL WINAPI AdjustWindowRect(RECT *rect, DWORD style, BOOL menu)
     if (style & 0x00400000 /* WS_THICKFRAME */) { dx = 8; dy = 8; top = 26; }
     rect->left -= dx; rect->top -= top; rect->right += dx; rect->bottom += dy;
     SHIM_LEAVE(); return TRUE;
+}
