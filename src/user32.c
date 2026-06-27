@@ -619,3 +619,5 @@ static DWORD WINAPI MsgWaitForMultipleObjects(DWORD count, HANDLE *handles,
     }
     SHIM_LEAVE(); return r;
 }
+
+static LONG WINAPI GetWindowLongA(HWND hwnd, int idx)
