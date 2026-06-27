@@ -643,3 +643,4 @@ static LONG WINAPI SetWindowLongA(HWND hwnd, int idx, LONG val)
     win_obj *w = win_from_handle(hwnd); LONG old = 0;
     if (w) {
         switch (idx) {
+            case -4: old = (LONG)(uintptr_t)w->proc; w->proc = (WNDPROC)(uintptr_t)val; break;
