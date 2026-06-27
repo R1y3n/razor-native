@@ -610,3 +610,4 @@ static DWORD WINAPI MsgWaitForMultipleObjects(DWORD count, HANDLE *handles,
     (void)count; (void)handles; (void)all; /* handle waits are still ignored */
     DWORD r = WAIT_TIMEOUT;
     DWORD start = shim_tick_count();
+    for (;;) {
