@@ -638,3 +638,4 @@ static LONG WINAPI GetWindowLongA(HWND hwnd, int idx)
 }
 
 static LONG WINAPI SetWindowLongA(HWND hwnd, int idx, LONG val)
+{
