@@ -618,3 +618,4 @@ static DWORD WINAPI MsgWaitForMultipleObjects(DWORD count, HANDLE *handles,
         SDL_Delay(10);
     }
     SHIM_LEAVE(); return r;
+}
