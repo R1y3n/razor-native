@@ -607,3 +607,4 @@ static DWORD WINAPI MsgWaitForMultipleObjects(DWORD count, HANDLE *handles,
                                               BOOL all, DWORD ms)
 {
     SHIM_ENTER();
+    (void)count; (void)handles; (void)all; /* handle waits are still ignored */
