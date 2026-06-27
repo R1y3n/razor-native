@@ -616,3 +616,4 @@ static DWORD WINAPI MsgWaitForMultipleObjects(DWORD count, HANDLE *handles,
         if (ms != 0xffffffff &&
             (DWORD)(shim_tick_count() - start) >= ms) break;
         SDL_Delay(10);
+    }
