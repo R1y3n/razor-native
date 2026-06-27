@@ -652,3 +652,4 @@ static LONG WINAPI SetWindowLongA(HWND hwnd, int idx, LONG val)
         LOG("user32", "SetWindowLongA(%p,-21,%p) old=%p", hwnd, (void *)(uintptr_t)val,
             (void *)(uintptr_t)old);
     SHIM_LEAVE(); return old;
+}
