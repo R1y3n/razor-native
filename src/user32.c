@@ -631,3 +631,4 @@ static LONG WINAPI GetWindowLongA(HWND hwnd, int idx)
             case -16: r = (LONG)w->style; break;
             case -12: r = 0; break;
         }
+    }
