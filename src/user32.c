@@ -666,3 +666,5 @@ static BOOL WINAPI SetWindowPos(HWND hwnd, HWND after, int x, int y, int cx, int
         if (flags & 0x0010) SDL_RaiseWindow(w->sdl);
         r = TRUE;
     }
+    SHIM_LEAVE(); return r;
+}
