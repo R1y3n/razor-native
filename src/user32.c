@@ -665,3 +665,4 @@ static BOOL WINAPI SetWindowPos(HWND hwnd, HWND after, int x, int y, int cx, int
         if (flags & 0x0080) { SDL_HideWindow(w->sdl); w->visible = 0; }
         if (flags & 0x0010) SDL_RaiseWindow(w->sdl);
         r = TRUE;
+    }
