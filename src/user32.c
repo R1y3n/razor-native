@@ -628,3 +628,4 @@ static LONG WINAPI GetWindowLongA(HWND hwnd, int idx)
         switch (idx) {
             case -4: r = (LONG)(uintptr_t)w->proc; break;
             case -21: r = (LONG)w->user; break;
+            case -16: r = (LONG)w->style; break;
