@@ -671,3 +671,5 @@ static BOOL WINAPI SetWindowPos(HWND hwnd, HWND after, int x, int y, int cx, int
 
 static BOOL WINAPI AdjustWindowRect(RECT *rect, DWORD style, BOOL menu)
 {
+    SHIM_ENTER();
+    int dx = 4, dy = 4, top = 22;
