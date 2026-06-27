@@ -613,3 +613,4 @@ static DWORD WINAPI MsgWaitForMultipleObjects(DWORD count, HANDLE *handles,
     for (;;) {
         user32_pump_events();
         if (msg_head) { r = 0x7ff; break; } /* WAIT_OBJECT_0 + 1 */
+        if (ms != 0xffffffff &&
