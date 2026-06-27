@@ -660,3 +660,4 @@ static BOOL WINAPI SetWindowPos(HWND hwnd, HWND after, int x, int y, int cx, int
     win_obj *w = win_from_handle(hwnd); BOOL r = FALSE;
     if (w) {
         if (!(flags & 0x0001)) SDL_SetWindowSize(w->sdl, cx, cy), w->w = cx, w->h = cy;
+        if (!(flags & 0x0002)) SDL_SetWindowPosition(w->sdl, x, y), w->x = x, w->y = y;
