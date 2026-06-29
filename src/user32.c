@@ -747,3 +747,4 @@ static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, 
     /* Do not open a modal SDL dialog: automated runs must not block.  The
      * game's assertion handler uses MB_YESNO and treats IDNO as "abort", so
      * return a safe negative answer instead of IDOK (which would continue
+     * with a null resource and crash). */
