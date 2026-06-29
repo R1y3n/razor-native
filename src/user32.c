@@ -753,3 +753,4 @@ static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, 
     unsigned buttons = type & 0xf;
     int r = 1; /* IDOK */
     if (buttons == 3 || buttons == 4 || buttons == 5 || buttons == 6)
+        r = 7; /* IDNO / IDCANCEL: abort rather than continue with bad data */
