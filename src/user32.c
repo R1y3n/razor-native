@@ -687,3 +687,5 @@ static BOOL WINAPI GetClientRect(HWND hwnd, RECT *rect)
     SHIM_LEAVE(); return TRUE;
 }
 
+static BOOL WINAPI SetForegroundWindow(HWND hwnd)
+{
