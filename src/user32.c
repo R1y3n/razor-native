@@ -702,3 +702,4 @@ static HWND WINAPI SetFocus(HWND hwnd)
 
 static BOOL WINAPI IsWindow(HWND hwnd)
 {
+    SHIM_ENTER(); BOOL r = win_from_handle(hwnd) != NULL; SHIM_LEAVE(); return r;
