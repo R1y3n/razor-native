@@ -729,3 +729,5 @@ static HWND WINAPI FindWindowA(const char *classname, const char *title)
     SHIM_LEAVE(); return r;
 }
 
+static int WINAPI GetWindowTextA(HWND hwnd, char *buf, int max)
+{
