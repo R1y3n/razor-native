@@ -696,3 +696,4 @@ static BOOL WINAPI SetForegroundWindow(HWND hwnd)
 static HWND WINAPI SetFocus(HWND hwnd)
 {
     SHIM_ENTER(); win_obj *w = win_from_handle(hwnd);
+    if (w) SDL_RaiseWindow(w->sdl);
