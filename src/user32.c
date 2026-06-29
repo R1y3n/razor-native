@@ -701,3 +701,4 @@ static HWND WINAPI SetFocus(HWND hwnd)
 }
 
 static BOOL WINAPI IsWindow(HWND hwnd)
+{
