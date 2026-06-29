@@ -773,3 +773,4 @@ static int WINAPI GetSystemMetrics(int index)
         case 2: r = 4; break;   /* CXBORDER */
         case 3: r = 4; break;   /* CYBORDER */
         case 5: r = 8; break;   /* CXSIZEFRAME */
+        case 6: r = 8; break;   /* CYSIZEFRAME */
