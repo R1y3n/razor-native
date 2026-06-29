@@ -680,3 +680,4 @@ static BOOL WINAPI AdjustWindowRect(RECT *rect, DWORD style, BOOL menu)
 
 static BOOL WINAPI GetClientRect(HWND hwnd, RECT *rect)
 {
+    SHIM_ENTER();
