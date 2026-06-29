@@ -761,3 +761,5 @@ static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, 
 static int WINAPI GetSystemMetrics(int index)
 {
     SHIM_ENTER();
+    SDL_DisplayMode dm;
+    int r = 0;
