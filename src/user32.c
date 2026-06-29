@@ -726,3 +726,4 @@ static HWND WINAPI FindWindowA(const char *classname, const char *title)
         if (title && strcmp(title, w->title)) continue;
         r = (HWND)w; break;
     }
+    SHIM_LEAVE(); return r;
