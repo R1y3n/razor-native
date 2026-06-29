@@ -748,3 +748,4 @@ static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, 
      * game's assertion handler uses MB_YESNO and treats IDNO as "abort", so
      * return a safe negative answer instead of IDOK (which would continue
      * with a null resource and crash). */
+    LOG("user32", "MessageBoxA type=0x%x caption=%s text=%s",
