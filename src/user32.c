@@ -694,3 +694,4 @@ static BOOL WINAPI SetForegroundWindow(HWND hwnd)
     SHIM_LEAVE(); return TRUE;
 }
 static HWND WINAPI SetFocus(HWND hwnd)
+{
