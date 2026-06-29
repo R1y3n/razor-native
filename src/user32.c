@@ -740,3 +740,5 @@ static int WINAPI GetWindowTextA(HWND hwnd, char *buf, int max)
     SHIM_LEAVE(); return n;
 }
 
+static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, UINT type)
+{
