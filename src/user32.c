@@ -719,3 +719,5 @@ static BOOL WINAPI EnumWindows(BOOL (CALLBACK *cb)(HWND, LPARAM), LPARAM param)
 
 static HWND WINAPI FindWindowA(const char *classname, const char *title)
 {
+    SHIM_ENTER();
+    HWND r = NULL;
