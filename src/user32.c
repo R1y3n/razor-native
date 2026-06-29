@@ -737,3 +737,4 @@ static int WINAPI GetWindowTextA(HWND hwnd, char *buf, int max)
         n = strlen(w->title); if (n > max - 1) n = max - 1;
         memcpy(buf, w->title, n); buf[n] = 0;
     }
+    SHIM_LEAVE(); return n;
