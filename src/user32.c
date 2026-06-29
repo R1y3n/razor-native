@@ -739,3 +739,4 @@ static int WINAPI GetWindowTextA(HWND hwnd, char *buf, int max)
     }
     SHIM_LEAVE(); return n;
 }
+
