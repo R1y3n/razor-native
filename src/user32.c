@@ -749,3 +749,4 @@ static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, 
      * return a safe negative answer instead of IDOK (which would continue
      * with a null resource and crash). */
     LOG("user32", "MessageBoxA type=0x%x caption=%s text=%s",
+        type, caption ? caption : "", text ? text : "");
