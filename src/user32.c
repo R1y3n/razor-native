@@ -744,3 +744,4 @@ static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, 
 {
     SHIM_ENTER();
     (void)hwnd;
+    /* Do not open a modal SDL dialog: automated runs must not block.  The
