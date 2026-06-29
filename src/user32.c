@@ -750,3 +750,5 @@ static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, 
      * with a null resource and crash). */
     LOG("user32", "MessageBoxA type=0x%x caption=%s text=%s",
         type, caption ? caption : "", text ? text : "");
+    unsigned buttons = type & 0xf;
+    int r = 1; /* IDOK */
