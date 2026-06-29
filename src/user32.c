@@ -733,3 +733,4 @@ static int WINAPI GetWindowTextA(HWND hwnd, char *buf, int max)
 {
     SHIM_ENTER();
     win_obj *w = win_from_handle(hwnd); int n = 0;
+    if (w && buf && max > 0) {
