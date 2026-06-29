@@ -685,3 +685,4 @@ static BOOL WINAPI GetClientRect(HWND hwnd, RECT *rect)
     if (w) { int x, y; SDL_GetWindowSize(w->sdl, &x, &y); rect->left = rect->top = 0; rect->right = x; rect->bottom = y; }
     else memset(rect, 0, sizeof(*rect));
     SHIM_LEAVE(); return TRUE;
+}
