@@ -705,3 +705,4 @@ static BOOL WINAPI IsWindow(HWND hwnd)
     SHIM_ENTER(); BOOL r = win_from_handle(hwnd) != NULL; SHIM_LEAVE(); return r;
 }
 static HWND WINAPI GetDesktopWindow(void) { SHIM_ENTER(); SHIM_LEAVE(); return (HWND)(uintptr_t)0xdead; }
+
