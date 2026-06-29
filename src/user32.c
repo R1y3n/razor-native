@@ -715,3 +715,4 @@ static BOOL WINAPI EnumWindows(BOOL (CALLBACK *cb)(HWND, LPARAM), LPARAM param)
         if (!cb((HWND)w, param)) { r = FALSE; break; }
     GAME_FS_OFF();
     SHIM_LEAVE(); return r;
+}
