@@ -724,3 +724,5 @@ static HWND WINAPI FindWindowA(const char *classname, const char *title)
     for (win_obj *w = windows_list; w; w = w->next) {
         if (classname && strcmp(classname, w->classname)) continue;
         if (title && strcmp(title, w->title)) continue;
+        r = (HWND)w; break;
+    }
