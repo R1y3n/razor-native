@@ -707,3 +707,4 @@ static BOOL WINAPI IsWindow(HWND hwnd)
 static HWND WINAPI GetDesktopWindow(void) { SHIM_ENTER(); SHIM_LEAVE(); return (HWND)(uintptr_t)0xdead; }
 
 static BOOL WINAPI EnumWindows(BOOL (CALLBACK *cb)(HWND, LPARAM), LPARAM param)
+{
