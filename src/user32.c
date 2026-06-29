@@ -686,3 +686,4 @@ static BOOL WINAPI GetClientRect(HWND hwnd, RECT *rect)
     else memset(rect, 0, sizeof(*rect));
     SHIM_LEAVE(); return TRUE;
 }
+
