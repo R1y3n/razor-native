@@ -752,3 +752,4 @@ static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, 
         type, caption ? caption : "", text ? text : "");
     unsigned buttons = type & 0xf;
     int r = 1; /* IDOK */
+    if (buttons == 3 || buttons == 4 || buttons == 5 || buttons == 6)
