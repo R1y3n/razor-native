@@ -763,3 +763,4 @@ static int WINAPI GetSystemMetrics(int index)
     SHIM_ENTER();
     SDL_DisplayMode dm;
     int r = 0;
+    if (SDL_GetDesktopDisplayMode(0, &dm) == 0) {
