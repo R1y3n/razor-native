@@ -770,3 +770,4 @@ static int WINAPI GetSystemMetrics(int index)
         }
     }
     switch (index) {
+        case 2: r = 4; break;   /* CXBORDER */
