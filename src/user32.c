@@ -759,3 +759,4 @@ static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, 
 }
 
 static int WINAPI GetSystemMetrics(int index)
+{
