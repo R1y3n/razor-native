@@ -743,3 +743,4 @@ static int WINAPI GetWindowTextA(HWND hwnd, char *buf, int max)
 static int WINAPI MessageBoxA(HWND hwnd, const char *text, const char *caption, UINT type)
 {
     SHIM_ENTER();
+    (void)hwnd;
