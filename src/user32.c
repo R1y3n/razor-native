@@ -769,3 +769,4 @@ static int WINAPI GetSystemMetrics(int index)
             case 1: case 17: r = dm.h; break;      /* CYSCREEN, CYFULLSCREEN */
         }
     }
+    switch (index) {
