@@ -765,3 +765,4 @@ static int WINAPI GetSystemMetrics(int index)
     int r = 0;
     if (SDL_GetDesktopDisplayMode(0, &dm) == 0) {
         switch (index) {
+            case 0: case 16: r = dm.w; break;      /* CXSCREEN, CXFULLSCREEN */
