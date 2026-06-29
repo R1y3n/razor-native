@@ -700,3 +700,4 @@ static HWND WINAPI SetFocus(HWND hwnd)
     SHIM_LEAVE(); return hwnd;
 }
 
+static BOOL WINAPI IsWindow(HWND hwnd)
