@@ -677,3 +677,5 @@ static BOOL WINAPI AdjustWindowRect(RECT *rect, DWORD style, BOOL menu)
     rect->left -= dx; rect->top -= top; rect->right += dx; rect->bottom += dy;
     SHIM_LEAVE(); return TRUE;
 }
+
+static BOOL WINAPI GetClientRect(HWND hwnd, RECT *rect)
