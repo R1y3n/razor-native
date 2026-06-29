@@ -768,3 +768,4 @@ static int WINAPI GetSystemMetrics(int index)
             case 0: case 16: r = dm.w; break;      /* CXSCREEN, CXFULLSCREEN */
             case 1: case 17: r = dm.h; break;      /* CYSCREEN, CYFULLSCREEN */
         }
+    }
