@@ -822,3 +822,4 @@ static BOOL WINAPI SetCursorPos(int x, int y)
 {
     SHIM_ENTER();
     if (getenv("RAZOR_SHIM_INPUT_LOG"))
+        LOG("user32", "SetCursorPos %d,%d (ignored: game tracks a virtual cursor)", x, y);
