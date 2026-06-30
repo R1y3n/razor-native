@@ -779,3 +779,4 @@ static int WINAPI GetSystemMetrics(int index)
         case 33: r = 8; break;  /* CYFRAME */
         case 23: r = 1; break;  /* CMOUSEBUTTONS */
         case 43: r = 1; break;  /* CMOUSEWHEELPRESENT */
+    }
