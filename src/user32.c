@@ -794,3 +794,4 @@ static HICON WINAPI LoadIconA(HINSTANCE inst, const char *name)
     SHIM_ENTER(); SHIM_LEAVE(); return (HICON)(uintptr_t)1;
 }
 static HCURSOR WINAPI SetCursor(HCURSOR cursor)
+{
