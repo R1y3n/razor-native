@@ -784,3 +784,4 @@ static int WINAPI GetSystemMetrics(int index)
 }
 
 static HCURSOR WINAPI LoadCursorA(HINSTANCE inst, const char *name)
+{
