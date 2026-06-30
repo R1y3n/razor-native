@@ -824,3 +824,5 @@ static BOOL WINAPI SetCursorPos(int x, int y)
     if (getenv("RAZOR_SHIM_INPUT_LOG"))
         LOG("user32", "SetCursorPos %d,%d (ignored: game tracks a virtual cursor)", x, y);
     /* The game re-centres the pointer every frame but reads only DirectInput
+     * relative deltas.  Warping the SDL pointer created a synthetic motion
+     * event that was fed back as a huge delta, throwing off the virtual
