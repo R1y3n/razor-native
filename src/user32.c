@@ -801,3 +801,4 @@ static void WINAPI SetRect(RECT *r, int x1, int y1, int x2, int y2)
 {
     SHIM_ENTER(); r->left = x1; r->top = y1; r->right = x2; r->bottom = y2; SHIM_LEAVE();
 }
+static BOOL WINAPI ClipCursor(const RECT *rect)
