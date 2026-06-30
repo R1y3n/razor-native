@@ -829,3 +829,5 @@ static BOOL WINAPI SetCursorPos(int x, int y)
      * cursor.  Keeping the real pointer where the user put it matches Wine. */
     g_warp_pending = 0;
     SHIM_LEAVE(); return TRUE;
+}
+
