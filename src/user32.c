@@ -820,3 +820,4 @@ static BOOL WINAPI GetClipCursor(RECT *rect)
 }
 static BOOL WINAPI SetCursorPos(int x, int y)
 {
+    SHIM_ENTER();
