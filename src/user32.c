@@ -817,3 +817,4 @@ static BOOL WINAPI GetClipCursor(RECT *rect)
     if (w) { rect->left = 0; rect->top = 0; rect->right = w->w; rect->bottom = w->h; }
     else memset(rect, 0, sizeof(*rect));
     SHIM_LEAVE(); return TRUE;
+}
