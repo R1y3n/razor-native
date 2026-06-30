@@ -782,3 +782,5 @@ static int WINAPI GetSystemMetrics(int index)
     }
     SHIM_LEAVE(); return r;
 }
+
+static HCURSOR WINAPI LoadCursorA(HINSTANCE inst, const char *name)
