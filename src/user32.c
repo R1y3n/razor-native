@@ -781,3 +781,4 @@ static int WINAPI GetSystemMetrics(int index)
         case 43: r = 1; break;  /* CMOUSEWHEELPRESENT */
     }
     SHIM_LEAVE(); return r;
+}
