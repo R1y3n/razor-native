@@ -797,3 +797,5 @@ static HCURSOR WINAPI SetCursor(HCURSOR cursor)
 {
     SHIM_ENTER(); SDL_ShowCursor(cursor ? 1 : 0); SHIM_LEAVE(); return cursor;
 }
+static void WINAPI SetRect(RECT *r, int x1, int y1, int x2, int y2)
+{
