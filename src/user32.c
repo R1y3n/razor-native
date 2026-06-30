@@ -806,3 +806,4 @@ static BOOL WINAPI ClipCursor(const RECT *rect)
     SHIM_ENTER();
     if (getenv("RAZOR_SHIM_INPUT_LOG"))
         LOG("user32", "ClipCursor %s", rect ? "set" : "clear");
+    /* Clipping is not the same as relative mouse mode: the menu needs the
