@@ -838,3 +838,4 @@ void *user32_get_sdl_window(HWND hwnd)
     return w ? w->sdl : NULL;
 }
 
+/* ---------------- registration ---------------- */
