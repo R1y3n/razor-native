@@ -786,3 +786,4 @@ static int WINAPI GetSystemMetrics(int index)
 static HCURSOR WINAPI LoadCursorA(HINSTANCE inst, const char *name)
 {
     SHIM_ENTER();
+    HCURSOR h = (HCURSOR)(uintptr_t)(name && ((uintptr_t)name) <= 65535 ? (uintptr_t)name : 1);
