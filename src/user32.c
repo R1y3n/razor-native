@@ -811,3 +811,4 @@ static BOOL WINAPI ClipCursor(const RECT *rect)
     SHIM_LEAVE(); return TRUE;
 }
 static BOOL WINAPI GetClipCursor(RECT *rect)
+{
