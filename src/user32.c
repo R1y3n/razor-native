@@ -791,3 +791,4 @@ static HCURSOR WINAPI LoadCursorA(HINSTANCE inst, const char *name)
 }
 static HICON WINAPI LoadIconA(HINSTANCE inst, const char *name)
 {
+    SHIM_ENTER(); SHIM_LEAVE(); return (HICON)(uintptr_t)1;
