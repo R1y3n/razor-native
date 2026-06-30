@@ -813,3 +813,5 @@ static BOOL WINAPI ClipCursor(const RECT *rect)
 static BOOL WINAPI GetClipCursor(RECT *rect)
 {
     SHIM_ENTER();
+    win_obj *w = win_from_handle(g_main_hwnd);
+    if (w) { rect->left = 0; rect->top = 0; rect->right = w->w; rect->bottom = w->h; }
