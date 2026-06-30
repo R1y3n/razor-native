@@ -831,3 +831,4 @@ static BOOL WINAPI SetCursorPos(int x, int y)
     SHIM_LEAVE(); return TRUE;
 }
 
+/* Used by the Direct3D shim to obtain the SDL window behind an HWND. */
