@@ -836,3 +836,4 @@ void *user32_get_sdl_window(HWND hwnd)
 {
     win_obj *w = win_from_handle(hwnd);
     return w ? w->sdl : NULL;
+}
