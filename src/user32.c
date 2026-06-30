@@ -803,3 +803,5 @@ static void WINAPI SetRect(RECT *r, int x1, int y1, int x2, int y2)
 }
 static BOOL WINAPI ClipCursor(const RECT *rect)
 {
+    SHIM_ENTER();
+    if (getenv("RAZOR_SHIM_INPUT_LOG"))
