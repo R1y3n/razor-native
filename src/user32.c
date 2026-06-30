@@ -826,3 +826,4 @@ static BOOL WINAPI SetCursorPos(int x, int y)
     /* The game re-centres the pointer every frame but reads only DirectInput
      * relative deltas.  Warping the SDL pointer created a synthetic motion
      * event that was fed back as a huge delta, throwing off the virtual
+     * cursor.  Keeping the real pointer where the user put it matches Wine. */
