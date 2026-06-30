@@ -828,3 +828,4 @@ static BOOL WINAPI SetCursorPos(int x, int y)
      * event that was fed back as a huge delta, throwing off the virtual
      * cursor.  Keeping the real pointer where the user put it matches Wine. */
     g_warp_pending = 0;
+    SHIM_LEAVE(); return TRUE;
