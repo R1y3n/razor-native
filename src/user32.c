@@ -843,3 +843,4 @@ void *user32_get_sdl_window(HWND hwnd)
 void user32_init(void)
 {
     U(RegisterClassA); U(CreateWindowExA); U(ShowWindow); U(UpdateWindow);
+    U(DestroyWindow); U(DefWindowProcA); U(PostQuitMessage);
