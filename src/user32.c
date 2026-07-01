@@ -845,3 +845,5 @@ void user32_init(void)
     U(RegisterClassA); U(CreateWindowExA); U(ShowWindow); U(UpdateWindow);
     U(DestroyWindow); U(DefWindowProcA); U(PostQuitMessage);
     U(PeekMessageA); U(GetMessageA); U(TranslateMessage); U(DispatchMessageA);
+    U(SendMessageA); U(MsgWaitForMultipleObjects);
+    U(GetWindowLongA); U(SetWindowLongA); U(SetWindowPos); U(AdjustWindowRect);
