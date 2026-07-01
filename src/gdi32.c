@@ -3,3 +3,4 @@
 
 static HGDIOBJ WINAPI GetStockObject(int index)
 {
+    SHIM_ENTER();
