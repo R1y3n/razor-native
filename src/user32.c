@@ -850,3 +850,5 @@ void user32_init(void)
     U(GetClientRect); U(SetForegroundWindow); U(SetFocus); U(IsWindow);
     U(GetDesktopWindow); U(EnumWindows); U(FindWindowA); U(GetWindowTextA);
     U(MessageBoxA); U(GetSystemMetrics); U(LoadCursorA); U(LoadIconA);
+    U(SetCursor); U(SetRect); U(ClipCursor); U(GetClipCursor); U(SetCursorPos);
+}
