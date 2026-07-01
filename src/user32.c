@@ -848,3 +848,4 @@ void user32_init(void)
     U(SendMessageA); U(MsgWaitForMultipleObjects);
     U(GetWindowLongA); U(SetWindowLongA); U(SetWindowPos); U(AdjustWindowRect);
     U(GetClientRect); U(SetForegroundWindow); U(SetFocus); U(IsWindow);
+    U(GetDesktopWindow); U(EnumWindows); U(FindWindowA); U(GetWindowTextA);
