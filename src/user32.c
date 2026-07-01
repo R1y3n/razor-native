@@ -849,3 +849,4 @@ void user32_init(void)
     U(GetWindowLongA); U(SetWindowLongA); U(SetWindowPos); U(AdjustWindowRect);
     U(GetClientRect); U(SetForegroundWindow); U(SetFocus); U(IsWindow);
     U(GetDesktopWindow); U(EnumWindows); U(FindWindowA); U(GetWindowTextA);
+    U(MessageBoxA); U(GetSystemMetrics); U(LoadCursorA); U(LoadIconA);
