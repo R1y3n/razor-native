@@ -1,3 +1,5 @@
 /* GDI32 shims -- the game only asks for stock objects. */
 #include "shim.h"
 
+static HGDIOBJ WINAPI GetStockObject(int index)
+{
