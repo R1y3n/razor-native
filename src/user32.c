@@ -841,3 +841,4 @@ void *user32_get_sdl_window(HWND hwnd)
 /* ---------------- registration ---------------- */
 #define U(f) registry_add("USER32.dll", #f, (shim_fn_t)f)
 void user32_init(void)
+{
