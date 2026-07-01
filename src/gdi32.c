@@ -4,3 +4,4 @@
 static HGDIOBJ WINAPI GetStockObject(int index)
 {
     SHIM_ENTER();
+    /* Windows stock object indices map neatly to small fake handles. */
