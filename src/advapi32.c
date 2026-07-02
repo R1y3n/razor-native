@@ -20,3 +20,4 @@ static reg_key *keys = NULL;
 
 typedef struct reg_value {
     char path[512];
+    char name[256];
