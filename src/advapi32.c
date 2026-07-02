@@ -17,3 +17,5 @@ typedef struct reg_key {
     struct reg_key *next;
 } reg_key;
 static reg_key *keys = NULL;
+
+typedef struct reg_value {
