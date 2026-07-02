@@ -8,3 +8,4 @@ static HGDIOBJ WINAPI GetStockObject(int index)
     HGDIOBJ r = (HGDIOBJ)(uintptr_t)(index + 1);
     SHIM_LEAVE();
     return r;
+}
