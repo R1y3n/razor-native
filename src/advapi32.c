@@ -19,3 +19,4 @@ typedef struct reg_key {
 static reg_key *keys = NULL;
 
 typedef struct reg_value {
+    char path[512];
