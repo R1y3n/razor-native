@@ -13,3 +13,4 @@
 #define ERROR_FILE_NOT_FOUND 2
 
 typedef struct reg_key {
+    char path[512];
