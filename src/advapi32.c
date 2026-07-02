@@ -3,3 +3,4 @@
 #include "shim.h"
 #include <ctype.h>
 
+#define HKEY_CLASSES_ROOT        ((HKEY)(uintptr_t)0x80000000)
