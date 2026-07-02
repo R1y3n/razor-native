@@ -22,3 +22,5 @@ typedef struct reg_value {
     char path[512];
     char name[256];
     DWORD type;
+    DWORD size;
+    unsigned char data[1024];
