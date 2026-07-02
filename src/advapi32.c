@@ -10,3 +10,4 @@
 #define REG_SZ 1
 #define REG_DWORD 4
 #define ERROR_SUCCESS 0
+#define ERROR_FILE_NOT_FOUND 2
