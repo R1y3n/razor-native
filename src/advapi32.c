@@ -5,3 +5,4 @@
 
 #define HKEY_CLASSES_ROOT        ((HKEY)(uintptr_t)0x80000000)
 #define HKEY_CURRENT_USER        ((HKEY)(uintptr_t)0x80000001)
+#define HKEY_LOCAL_MACHINE       ((HKEY)(uintptr_t)0x80000002)
