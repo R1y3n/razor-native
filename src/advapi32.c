@@ -27,3 +27,5 @@ typedef struct reg_value {
     struct reg_value *next;
 } reg_value;
 static reg_value *values = NULL;
+static char g_regfile[4096] = "registry.ini";
+
