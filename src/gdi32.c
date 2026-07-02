@@ -12,3 +12,5 @@ static HGDIOBJ WINAPI GetStockObject(int index)
 
 void gdi32_init(void)
 {
+    registry_add("GDI32.dll", "GetStockObject", (shim_fn_t)GetStockObject);
+}
