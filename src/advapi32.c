@@ -14,3 +14,4 @@
 
 typedef struct reg_key {
     char path[512];
+    struct reg_key *next;
