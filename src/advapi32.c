@@ -24,3 +24,4 @@ typedef struct reg_value {
     DWORD type;
     DWORD size;
     unsigned char data[1024];
+    struct reg_value *next;
