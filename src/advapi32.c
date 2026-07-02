@@ -26,3 +26,4 @@ typedef struct reg_value {
     unsigned char data[1024];
     struct reg_value *next;
 } reg_value;
+static reg_value *values = NULL;
