@@ -9,3 +9,4 @@
 #define HKEY_USERS               ((HKEY)(uintptr_t)0x80000003)
 #define REG_SZ 1
 #define REG_DWORD 4
+#define ERROR_SUCCESS 0
