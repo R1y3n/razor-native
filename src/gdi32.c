@@ -11,3 +11,4 @@ static HGDIOBJ WINAPI GetStockObject(int index)
 }
 
 void gdi32_init(void)
+{
