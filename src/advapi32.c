@@ -119,3 +119,4 @@ static LONG WINAPI RegCreateKeyExA(HKEY root, const char *sub, DWORD reserved,
     if (disposition) *disposition = 1;
     SHIM_LEAVE(); return ERROR_SUCCESS;
 }
+
