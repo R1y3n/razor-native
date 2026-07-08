@@ -79,3 +79,4 @@ static void reg_save(void)
     fclose(f);
 }
 
+static reg_value *find_value(const char *path, const char *name)
