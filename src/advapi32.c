@@ -115,3 +115,4 @@ static LONG WINAPI RegCreateKeyExA(HKEY root, const char *sub, DWORD reserved,
         snprintf(k->path, sizeof(k->path), "%s", path);
         k->next = keys; keys = k;
     }
+    if (out) *out = (HKEY)k;
