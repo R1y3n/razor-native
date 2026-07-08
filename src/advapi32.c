@@ -87,3 +87,4 @@ static reg_value *find_value(const char *path, const char *name)
 }
 
 static LONG WINAPI RegOpenKeyExA(HKEY root, const char *sub, DWORD options, DWORD access, HKEY *out)
+{
