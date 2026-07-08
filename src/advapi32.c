@@ -69,3 +69,5 @@ static void reg_load(void)
 
 static void reg_save(void)
 {
+    FILE *f = fopen(g_regfile, "w");
+    if (!f) return;
