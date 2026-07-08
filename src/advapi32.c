@@ -120,3 +120,4 @@ static LONG WINAPI RegCreateKeyExA(HKEY root, const char *sub, DWORD reserved,
     SHIM_LEAVE(); return ERROR_SUCCESS;
 }
 
+static LONG WINAPI RegCloseKey(HKEY key)
