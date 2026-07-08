@@ -57,3 +57,4 @@ static void reg_load(void)
         snprintf(v->name, sizeof(v->name), "%s", b);
         v->type = strtoul(c, NULL, 16);
         v->size = strtoul(d, NULL, 16);
+        if (v->size > sizeof(v->data)) v->size = sizeof(v->data);
