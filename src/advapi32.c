@@ -61,3 +61,4 @@ static void reg_load(void)
         for (DWORD i = 0; i < v->size; i++) {
             unsigned int x;
             if (sscanf(e + i * 2, "%2x", &x) == 1) v->data[i] = (unsigned char)x;
+        }
