@@ -58,3 +58,4 @@ static void reg_load(void)
         v->type = strtoul(c, NULL, 16);
         v->size = strtoul(d, NULL, 16);
         if (v->size > sizeof(v->data)) v->size = sizeof(v->data);
+        for (DWORD i = 0; i < v->size; i++) {
