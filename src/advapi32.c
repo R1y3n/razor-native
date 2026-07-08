@@ -53,3 +53,5 @@ static void reg_load(void)
         char *e = strtok(NULL, "\n");
         if (!a || !b || !c || !d || !e) continue;
         reg_value *v = calloc(1, sizeof(*v));
+        snprintf(v->path, sizeof(v->path), "%s", a);
+        snprintf(v->name, sizeof(v->name), "%s", b);
