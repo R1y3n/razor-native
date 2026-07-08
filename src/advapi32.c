@@ -110,3 +110,4 @@ static LONG WINAPI RegCreateKeyExA(HKEY root, const char *sub, DWORD reserved,
     reg_key *k = NULL;
     for (reg_key *it = keys; it; it = it->next)
         if (!strcasecmp(it->path, path)) { k = it; break; }
+    if (!k) {
