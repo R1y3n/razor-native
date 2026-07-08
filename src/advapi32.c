@@ -66,3 +66,4 @@ static void reg_load(void)
     }
     fclose(f);
 }
+
