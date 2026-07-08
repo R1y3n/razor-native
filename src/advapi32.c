@@ -129,3 +129,4 @@ static LONG WINAPI RegQueryValueExA(HKEY key, const char *name, DWORD *reserved,
                                     DWORD *type, unsigned char *data, DWORD *size)
 {
     SHIM_ENTER();
+    reg_key *k = (reg_key *)key;
