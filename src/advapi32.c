@@ -77,3 +77,4 @@ static void reg_save(void)
         fputc('\n', f);
     }
     fclose(f);
+}
