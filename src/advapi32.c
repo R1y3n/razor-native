@@ -76,3 +76,4 @@ static void reg_save(void)
         for (DWORD i = 0; i < v->size; i++) fprintf(f, "%02x", v->data[i]);
         fputc('\n', f);
     }
+    fclose(f);
