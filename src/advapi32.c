@@ -99,3 +99,4 @@ static LONG WINAPI RegOpenKeyExA(HKEY root, const char *sub, DWORD options, DWOR
     SHIM_LEAVE(); return ERROR_SUCCESS;
 }
 
+static LONG WINAPI RegCreateKeyExA(HKEY root, const char *sub, DWORD reserved,
