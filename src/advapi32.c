@@ -74,3 +74,5 @@ static void reg_save(void)
     for (reg_value *v = values; v; v = v->next) {
         fprintf(f, "%s\t%s\t%x\t%x\t", v->path, v->name, v->type, v->size);
         for (DWORD i = 0; i < v->size; i++) fprintf(f, "%02x", v->data[i]);
+        fputc('\n', f);
+    }
