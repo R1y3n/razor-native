@@ -55,3 +55,4 @@ static void reg_load(void)
         reg_value *v = calloc(1, sizeof(*v));
         snprintf(v->path, sizeof(v->path), "%s", a);
         snprintf(v->name, sizeof(v->name), "%s", b);
+        v->type = strtoul(c, NULL, 16);
