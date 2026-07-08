@@ -46,3 +46,4 @@ static void reg_load(void)
     loaded = 1;
     FILE *f = fopen(g_regfile, "r");
     if (!f) return;
+    char line[4096];
