@@ -56,3 +56,4 @@ static void reg_load(void)
         snprintf(v->path, sizeof(v->path), "%s", a);
         snprintf(v->name, sizeof(v->name), "%s", b);
         v->type = strtoul(c, NULL, 16);
+        v->size = strtoul(d, NULL, 16);
