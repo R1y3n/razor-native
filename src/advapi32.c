@@ -92,3 +92,4 @@ static LONG WINAPI RegOpenKeyExA(HKEY root, const char *sub, DWORD options, DWOR
     reg_load();
     char path[600];
     snprintf(path, sizeof(path), "%s\\%s", root_name(root), sub ? sub : "");
+    reg_key *k = calloc(1, sizeof(*k));
