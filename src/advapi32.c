@@ -31,3 +31,4 @@ static char g_regfile[4096] = "registry.ini";
 
 static const char *root_name(HKEY root)
 {
+    uintptr_t h = (uintptr_t)root;
