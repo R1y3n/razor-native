@@ -47,3 +47,4 @@ static void reg_load(void)
     FILE *f = fopen(g_regfile, "r");
     if (!f) return;
     char line[4096];
+    while (fgets(line, sizeof(line), f)) {
