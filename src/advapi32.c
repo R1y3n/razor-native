@@ -32,3 +32,5 @@ static char g_regfile[4096] = "registry.ini";
 static const char *root_name(HKEY root)
 {
     uintptr_t h = (uintptr_t)root;
+    if (h == (uintptr_t)HKEY_CLASSES_ROOT) return "ClassesRoot";
+    if (h == (uintptr_t)HKEY_CURRENT_USER) return "CurrentUser";
