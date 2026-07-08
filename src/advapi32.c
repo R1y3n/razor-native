@@ -78,3 +78,4 @@ static void reg_save(void)
     }
     fclose(f);
 }
+
