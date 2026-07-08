@@ -41,3 +41,4 @@ static const char *root_name(HKEY root)
 
 static void reg_load(void)
 {
+    static int loaded = 0;
