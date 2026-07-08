@@ -126,3 +126,4 @@ static LONG WINAPI RegCloseKey(HKEY key)
 }
 
 static LONG WINAPI RegQueryValueExA(HKEY key, const char *name, DWORD *reserved,
+                                    DWORD *type, unsigned char *data, DWORD *size)
