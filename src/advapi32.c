@@ -124,3 +124,4 @@ static LONG WINAPI RegCloseKey(HKEY key)
 {
     SHIM_ENTER(); SHIM_LEAVE(); return ERROR_SUCCESS;
 }
+
