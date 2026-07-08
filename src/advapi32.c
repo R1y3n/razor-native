@@ -35,3 +35,4 @@ static const char *root_name(HKEY root)
     if (h == (uintptr_t)HKEY_CLASSES_ROOT) return "ClassesRoot";
     if (h == (uintptr_t)HKEY_CURRENT_USER) return "CurrentUser";
     if (h == (uintptr_t)HKEY_LOCAL_MACHINE) return "LocalMachine";
+    if (h == (uintptr_t)HKEY_USERS) return "Users";
