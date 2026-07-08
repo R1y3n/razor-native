@@ -51,3 +51,4 @@ static void reg_load(void)
         char *a = strtok(line, "\t"), *b = strtok(NULL, "\t");
         char *c = strtok(NULL, "\t"), *d = strtok(NULL, "\t");
         char *e = strtok(NULL, "\n");
+        if (!a || !b || !c || !d || !e) continue;
