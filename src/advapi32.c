@@ -80,3 +80,5 @@ static void reg_save(void)
 }
 
 static reg_value *find_value(const char *path, const char *name)
+{
+    for (reg_value *v = values; v; v = v->next)
