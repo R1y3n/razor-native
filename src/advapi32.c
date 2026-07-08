@@ -131,3 +131,4 @@ static LONG WINAPI RegQueryValueExA(HKEY key, const char *name, DWORD *reserved,
     SHIM_ENTER();
     reg_key *k = (reg_key *)key;
     LONG r = ERROR_FILE_NOT_FOUND;
+    if (k) {
