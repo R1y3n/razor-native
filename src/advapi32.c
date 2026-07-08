@@ -105,3 +105,4 @@ static LONG WINAPI RegCreateKeyExA(HKEY root, const char *sub, DWORD reserved,
 {
     SHIM_ENTER();
     reg_load();
+    char path[600];
