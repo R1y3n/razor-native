@@ -62,3 +62,4 @@ static void reg_load(void)
             unsigned int x;
             if (sscanf(e + i * 2, "%2x", &x) == 1) v->data[i] = (unsigned char)x;
         }
+        v->next = values; values = v;
