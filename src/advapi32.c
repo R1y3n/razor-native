@@ -64,3 +64,5 @@ static void reg_load(void)
         }
         v->next = values; values = v;
     }
+    fclose(f);
+}
