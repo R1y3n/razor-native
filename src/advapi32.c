@@ -52,3 +52,4 @@ static void reg_load(void)
         char *c = strtok(NULL, "\t"), *d = strtok(NULL, "\t");
         char *e = strtok(NULL, "\n");
         if (!a || !b || !c || !d || !e) continue;
+        reg_value *v = calloc(1, sizeof(*v));
