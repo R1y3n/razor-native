@@ -45,3 +45,4 @@ static void reg_load(void)
     if (loaded) return;
     loaded = 1;
     FILE *f = fopen(g_regfile, "r");
+    if (!f) return;
