@@ -106,3 +106,5 @@ static LONG WINAPI RegCreateKeyExA(HKEY root, const char *sub, DWORD reserved,
     SHIM_ENTER();
     reg_load();
     char path[600];
+    snprintf(path, sizeof(path), "%s\\%s", root_name(root), sub ? sub : "");
+    reg_key *k = NULL;
