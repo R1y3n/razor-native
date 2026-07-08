@@ -50,3 +50,4 @@ static void reg_load(void)
     while (fgets(line, sizeof(line), f)) {
         char *a = strtok(line, "\t"), *b = strtok(NULL, "\t");
         char *c = strtok(NULL, "\t"), *d = strtok(NULL, "\t");
+        char *e = strtok(NULL, "\n");
