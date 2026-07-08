@@ -71,3 +71,4 @@ static void reg_save(void)
 {
     FILE *f = fopen(g_regfile, "w");
     if (!f) return;
+    for (reg_value *v = values; v; v = v->next) {
