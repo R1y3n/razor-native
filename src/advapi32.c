@@ -38,3 +38,5 @@ static const char *root_name(HKEY root)
     if (h == (uintptr_t)HKEY_USERS) return "Users";
     return "Unknown";
 }
+
+static void reg_load(void)
