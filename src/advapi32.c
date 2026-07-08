@@ -97,3 +97,4 @@ static LONG WINAPI RegOpenKeyExA(HKEY root, const char *sub, DWORD options, DWOR
     k->next = keys; keys = k;
     if (out) *out = (HKEY)k;
     SHIM_LEAVE(); return ERROR_SUCCESS;
+}
