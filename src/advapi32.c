@@ -125,3 +125,4 @@ static LONG WINAPI RegCloseKey(HKEY key)
     SHIM_ENTER(); SHIM_LEAVE(); return ERROR_SUCCESS;
 }
 
+static LONG WINAPI RegQueryValueExA(HKEY key, const char *name, DWORD *reserved,
