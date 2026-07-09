@@ -8,3 +8,5 @@ static LONG WINAPI CoInitialize(void *reserved)
 static void WINAPI CoUninitialize(void) { }
 static LONG WINAPI CoCreateInstance(const void *clsid, void *outer, DWORD ctx,
                                     const void *iid, void **out)
+{
+    SHIM_ENTER();
