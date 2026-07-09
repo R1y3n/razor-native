@@ -169,3 +169,5 @@ static LONG WINAPI RegSetValueExA(HKEY key, const char *name, DWORD reserved,
 
 void advapi32_init(void)
 {
+    registry_add("ADVAPI32.dll", "RegOpenKeyExA", (shim_fn_t)RegOpenKeyExA);
+    registry_add("ADVAPI32.dll", "RegCreateKeyExA", (shim_fn_t)RegCreateKeyExA);
