@@ -168,3 +168,4 @@ static LONG WINAPI RegSetValueExA(HKEY key, const char *name, DWORD reserved,
 }
 
 void advapi32_init(void)
+{
