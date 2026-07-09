@@ -167,3 +167,4 @@ static LONG WINAPI RegSetValueExA(HKEY key, const char *name, DWORD reserved,
     SHIM_LEAVE(); return r;
 }
 
+void advapi32_init(void)
