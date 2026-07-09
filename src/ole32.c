@@ -21,3 +21,4 @@ void ole32_init(void)
 {
     registry_add("OLE32.dll", "CoInitialize", (shim_fn_t)CoInitialize);
     registry_add("OLE32.dll", "CoUninitialize", (shim_fn_t)CoUninitialize);
+    registry_add("OLE32.dll", "CoCreateInstance", (shim_fn_t)CoCreateInstance);
