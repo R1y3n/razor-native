@@ -171,3 +171,4 @@ void advapi32_init(void)
 {
     registry_add("ADVAPI32.dll", "RegOpenKeyExA", (shim_fn_t)RegOpenKeyExA);
     registry_add("ADVAPI32.dll", "RegCreateKeyExA", (shim_fn_t)RegCreateKeyExA);
+    registry_add("ADVAPI32.dll", "RegCloseKey", (shim_fn_t)RegCloseKey);
