@@ -18,3 +18,5 @@ static LONG WINAPI CoCreateInstance(const void *clsid, void *outer, DWORD ctx,
 }
 
 void ole32_init(void)
+{
+    registry_add("OLE32.dll", "CoInitialize", (shim_fn_t)CoInitialize);
