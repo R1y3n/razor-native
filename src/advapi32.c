@@ -162,3 +162,4 @@ static LONG WINAPI RegSetValueExA(HKEY key, const char *name, DWORD reserved,
         v->type = type; v->size = size;
         memcpy(v->data, data, size);
         reg_save();
+        r = ERROR_SUCCESS;
