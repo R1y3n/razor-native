@@ -4,3 +4,5 @@
 
 #define MMSYSERR_NOERROR 0
 
+static UINT WINAPI mixerGetNumDevs(void) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
+static UINT WINAPI mixerOpen(void *phmx, UINT idx, HWND hwnd, DWORD flags, DWORD cb, void *param)
