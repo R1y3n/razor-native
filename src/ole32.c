@@ -16,3 +16,4 @@ static LONG WINAPI CoCreateInstance(const void *clsid, void *outer, DWORD ctx,
     r = dsound_co_create_instance(clsid, iid, out);
     SHIM_LEAVE(); return r;
 }
+
