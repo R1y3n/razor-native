@@ -158,3 +158,5 @@ static LONG WINAPI RegSetValueExA(HKEY key, const char *name, DWORD reserved,
             snprintf(v->name, sizeof(v->name), "%s", name ? name : "");
             v->next = values; values = v;
         }
+        if (size > sizeof(v->data)) size = sizeof(v->data);
+        v->type = type; v->size = size;
