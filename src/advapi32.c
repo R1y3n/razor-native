@@ -152,3 +152,4 @@ static LONG WINAPI RegSetValueExA(HKEY key, const char *name, DWORD reserved,
     reg_key *k = (reg_key *)key;
     if (k) {
         reg_value *v = find_value(k->path, name ? name : "");
+        if (!v) {
