@@ -17,3 +17,4 @@ static LONG WINAPI CoCreateInstance(const void *clsid, void *outer, DWORD ctx,
     SHIM_LEAVE(); return r;
 }
 
+void ole32_init(void)
