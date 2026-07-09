@@ -10,3 +10,4 @@ static LONG WINAPI CoCreateInstance(const void *clsid, void *outer, DWORD ctx,
                                     const void *iid, void **out)
 {
     SHIM_ENTER();
+    (void)outer; (void)ctx;
