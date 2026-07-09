@@ -145,3 +145,4 @@ static LONG WINAPI RegQueryValueExA(HKEY key, const char *name, DWORD *reserved,
 }
 
 static LONG WINAPI RegSetValueExA(HKEY key, const char *name, DWORD reserved,
+                                  DWORD type, const unsigned char *data, DWORD size)
