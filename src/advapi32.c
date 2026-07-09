@@ -140,3 +140,4 @@ static LONG WINAPI RegQueryValueExA(HKEY key, const char *name, DWORD *reserved,
                 else *size = v->size;
             } else r = ERROR_SUCCESS;
         }
+    }
