@@ -43,3 +43,4 @@ static DWORD WINAPI mciSendCommandA(UINT device, UINT msg, DWORD flags, uintptr_
                     LOG("mci", "  str[%d]=%p '%s'", i, (void *)p, (const char *)p);
             }
         }
+    }
