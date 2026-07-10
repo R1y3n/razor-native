@@ -14,3 +14,4 @@ typedef unsigned int SOCKET;
 #define SOCKET_ERROR (-1)
 
 static int WINAPI WSAStartup(WORD version, void *data)
+{
