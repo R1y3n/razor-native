@@ -27,3 +27,4 @@ static UINT WINAPI mixerGetControlDetailsA(void *h, void *detail, DWORD flags)
     SHIM_ENTER(); if (detail) memset(detail, 0, 64); SHIM_LEAVE(); return 2;
 }
 static DWORD WINAPI mciSendCommandA(UINT device, UINT msg, DWORD flags, uintptr_t param)
+{
