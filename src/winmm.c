@@ -48,3 +48,4 @@ static DWORD WINAPI mciSendCommandA(UINT device, UINT msg, DWORD flags, uintptr_
 }
 
 void winmm_init(void)
+{
