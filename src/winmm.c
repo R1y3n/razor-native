@@ -44,3 +44,4 @@ static DWORD WINAPI mciSendCommandA(UINT device, UINT msg, DWORD flags, uintptr_
             }
         }
     }
+    SHIM_LEAVE(); return MMSYSERR_NOERROR;
