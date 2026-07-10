@@ -9,3 +9,4 @@
 #include <errno.h>
 #include <unistd.h>
 
+typedef unsigned int SOCKET;
