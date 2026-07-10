@@ -19,3 +19,4 @@ static int WINAPI WSAStartup(WORD version, void *data)
     if (data) { *(WORD *)data = version; *(WORD *)((char *)data + 2) = version; }
     SHIM_LEAVE(); return 0;
 }
+static int WINAPI WSACleanup(void) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
