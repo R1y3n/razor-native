@@ -29,3 +29,4 @@ static UINT WINAPI mixerGetControlDetailsA(void *h, void *detail, DWORD flags)
 static DWORD WINAPI mciSendCommandA(UINT device, UINT msg, DWORD flags, uintptr_t param)
 {
     SHIM_ENTER();
+    TRACE("mciSendCommandA(dev=%u,msg=%#x,flags=%#x,param=%p)", device, msg, flags,
