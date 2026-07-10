@@ -20,3 +20,4 @@ static int WINAPI WSAStartup(WORD version, void *data)
     SHIM_LEAVE(); return 0;
 }
 static int WINAPI WSACleanup(void) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
+static int WINAPI WSAGetLastError(void) { SHIM_ENTER(); int e = errno; SHIM_LEAVE(); return e; }
