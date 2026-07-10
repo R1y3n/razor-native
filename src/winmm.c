@@ -19,3 +19,5 @@ static UINT WINAPI mixerGetLineInfoA(void *h, void *line, DWORD flags)
     SHIM_ENTER(); if (line) memset(line, 0, 100); SHIM_LEAVE(); return 2; /* MMSYSERR_NOTSUPPORTED */
 }
 static UINT WINAPI mixerGetLineControlsA(void *h, void *ctrl, DWORD flags)
+{
+    SHIM_ENTER(); if (ctrl) memset(ctrl, 0, 100); SHIM_LEAVE(); return 2;
