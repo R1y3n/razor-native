@@ -39,3 +39,4 @@ static DWORD WINAPI mciSendCommandA(UINT device, UINT msg, DWORD flags, uintptr_
         if (msg == 0x803) {
             for (int i = 2; i <= 4; i++) {
                 uint32_t p = w[i];
+                if (p > 0x10000 && p < 0xffff0000)
