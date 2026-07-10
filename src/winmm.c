@@ -17,3 +17,4 @@ static UINT WINAPI mixerGetDevCapsA(uintptr_t h, void *caps, UINT size)
 static UINT WINAPI mixerGetLineInfoA(void *h, void *line, DWORD flags)
 {
     SHIM_ENTER(); if (line) memset(line, 0, 100); SHIM_LEAVE(); return 2; /* MMSYSERR_NOTSUPPORTED */
+}
