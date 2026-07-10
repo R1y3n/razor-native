@@ -49,3 +49,4 @@ static DWORD WINAPI mciSendCommandA(UINT device, UINT msg, DWORD flags, uintptr_
 
 void winmm_init(void)
 {
+    registry_add("WINMM.dll", "mixerGetNumDevs", (shim_fn_t)mixerGetNumDevs);
