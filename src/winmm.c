@@ -12,3 +12,4 @@ static UINT WINAPI mixerOpen(void *phmx, UINT idx, HWND hwnd, DWORD flags, DWORD
 static UINT WINAPI mixerClose(void *h) { SHIM_ENTER(); SHIM_LEAVE(); return MMSYSERR_NOERROR; }
 static UINT WINAPI mixerGetDevCapsA(uintptr_t h, void *caps, UINT size)
 {
+    SHIM_ENTER(); if (caps) memset(caps, 0, size); SHIM_LEAVE(); return MMSYSERR_NOERROR;
