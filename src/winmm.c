@@ -7,3 +7,4 @@
 static UINT WINAPI mixerGetNumDevs(void) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
 static UINT WINAPI mixerOpen(void *phmx, UINT idx, HWND hwnd, DWORD flags, DWORD cb, void *param)
 {
+    SHIM_ENTER(); if (phmx) *(void **)phmx = NULL; SHIM_LEAVE(); return MMSYSERR_NOERROR;
