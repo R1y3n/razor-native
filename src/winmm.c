@@ -56,3 +56,5 @@ void winmm_init(void)
     registry_add("WINMM.dll", "mixerGetLineInfoA", (shim_fn_t)mixerGetLineInfoA);
     registry_add("WINMM.dll", "mixerGetLineControlsA", (shim_fn_t)mixerGetLineControlsA);
     registry_add("WINMM.dll", "mixerGetControlDetailsA", (shim_fn_t)mixerGetControlDetailsA);
+    registry_add("WINMM.dll", "mciSendCommandA", (shim_fn_t)mciSendCommandA);
+}
