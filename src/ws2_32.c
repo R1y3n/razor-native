@@ -15,3 +15,4 @@ typedef unsigned int SOCKET;
 
 static int WINAPI WSAStartup(WORD version, void *data)
 {
+    SHIM_ENTER();
