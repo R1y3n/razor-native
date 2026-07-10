@@ -35,3 +35,5 @@ static DWORD WINAPI mciSendCommandA(UINT device, UINT msg, DWORD flags, uintptr_
         const uint32_t *w = (const uint32_t *)param;
         LOG("mci", "  param[0..5]=%08x %08x %08x %08x %08x %08x",
             w[0], w[1], w[2], w[3], w[4], w[5]);
+        /* MCI_OPEN_PARMS carries element-name and alias string pointers. */
+        if (msg == 0x803) {
