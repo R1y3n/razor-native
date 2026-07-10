@@ -21,3 +21,4 @@ static UINT WINAPI mixerGetLineInfoA(void *h, void *line, DWORD flags)
 static UINT WINAPI mixerGetLineControlsA(void *h, void *ctrl, DWORD flags)
 {
     SHIM_ENTER(); if (ctrl) memset(ctrl, 0, 100); SHIM_LEAVE(); return 2;
+}
