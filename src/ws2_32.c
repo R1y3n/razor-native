@@ -10,3 +10,4 @@
 #include <unistd.h>
 
 typedef unsigned int SOCKET;
+#define INVALID_SOCKET ((SOCKET)~0)
