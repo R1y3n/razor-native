@@ -32,3 +32,4 @@ static DWORD WINAPI mciSendCommandA(UINT device, UINT msg, DWORD flags, uintptr_
     TRACE("mciSendCommandA(dev=%u,msg=%#x,flags=%#x,param=%p)", device, msg, flags,
           (void *)param);
     if (getenv("RAZOR_SHIM_MCI_LOG") && param) {
+        const uint32_t *w = (const uint32_t *)param;
