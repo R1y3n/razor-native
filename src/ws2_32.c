@@ -27,3 +27,4 @@ static SOCKET WINAPI WSASocketA(int af, int type, int proto, void *protoinfo, DW
     if (s == INVALID_SOCKET) s = ~0u;
     SHIM_LEAVE(); return s;
 }
+static SOCKET WINAPI socket_shim(int af, int type, int proto)
