@@ -42,3 +42,4 @@ static struct hostent *WINAPI gethostbyaddr_shim(const char *addr, int len, int 
     SHIM_ENTER(); struct hostent *h = gethostbyaddr(addr, len, type); SHIM_LEAVE(); return h;
 }
 static uint32_t WINAPI inet_addr_shim(const char *s)
+{
