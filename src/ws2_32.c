@@ -37,3 +37,4 @@ static struct hostent *WINAPI gethostbyname_shim(const char *name)
 {
     SHIM_ENTER(); struct hostent *h = gethostbyname(name); SHIM_LEAVE(); return h;
 }
+static struct hostent *WINAPI gethostbyaddr_shim(const char *addr, int len, int type)
