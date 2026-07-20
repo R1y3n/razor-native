@@ -51,3 +51,4 @@ static char *WINAPI inet_ntoa_shim(struct in_addr a)
 }
 static uint32_t WINAPI htonl_shim(uint32_t x) { SHIM_ENTER(); uint32_t r = htonl(x); SHIM_LEAVE(); return r; }
 static uint16_t WINAPI htons_shim(uint16_t x) { SHIM_ENTER(); uint16_t r = htons(x); SHIM_LEAVE(); return r; }
+static int WINAPI bind_shim(SOCKET s, const struct sockaddr *a, int len)
