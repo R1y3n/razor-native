@@ -26,3 +26,4 @@ static SOCKET WINAPI WSASocketA(int af, int type, int proto, void *protoinfo, DW
     SHIM_ENTER(); SOCKET s = socket(af, type, proto);
     if (s == INVALID_SOCKET) s = ~0u;
     SHIM_LEAVE(); return s;
+}
