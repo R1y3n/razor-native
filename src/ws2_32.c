@@ -24,3 +24,4 @@ static int WINAPI WSAGetLastError(void) { SHIM_ENTER(); int e = errno; SHIM_LEAV
 static SOCKET WINAPI WSASocketA(int af, int type, int proto, void *protoinfo, DWORD g, DWORD flags)
 {
     SHIM_ENTER(); SOCKET s = socket(af, type, proto);
+    if (s == INVALID_SOCKET) s = ~0u;
