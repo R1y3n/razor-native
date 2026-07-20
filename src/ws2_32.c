@@ -45,3 +45,4 @@ static uint32_t WINAPI inet_addr_shim(const char *s)
 {
     SHIM_ENTER(); uint32_t a = inet_addr(s); SHIM_LEAVE(); return a;
 }
+static char *WINAPI inet_ntoa_shim(struct in_addr a)
