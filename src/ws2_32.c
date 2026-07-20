@@ -32,3 +32,4 @@ static SOCKET WINAPI socket_shim(int af, int type, int proto)
     SHIM_ENTER(); int s = socket(af, type, proto); SHIM_LEAVE();
     return s < 0 ? INVALID_SOCKET : (SOCKET)s;
 }
+static int WINAPI closesocket(SOCKET s) { SHIM_ENTER(); int r = close(s); SHIM_LEAVE(); return r; }
