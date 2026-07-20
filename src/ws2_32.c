@@ -36,3 +36,4 @@ static int WINAPI closesocket(SOCKET s) { SHIM_ENTER(); int r = close(s); SHIM_L
 static struct hostent *WINAPI gethostbyname_shim(const char *name)
 {
     SHIM_ENTER(); struct hostent *h = gethostbyname(name); SHIM_LEAVE(); return h;
+}
