@@ -72,3 +72,4 @@ static int WINAPI sendto_shim(SOCKET s, const char *buf, int len, int flags,
 {
     SHIM_ENTER(); int r = sendto(s, buf, len, flags, to, tolen); SHIM_LEAVE(); return r;
 }
+static int WINAPI recvfrom_shim(SOCKET s, char *buf, int len, int flags,
