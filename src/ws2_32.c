@@ -85,3 +85,4 @@ static int WINAPI select_shim(int nfds, void *r, void *w, void *e, const struct 
 }
 static int WINAPI __WSAFDIsSet(SOCKET s, void *set)
 {
+    SHIM_ENTER(); int r = FD_ISSET(s, (fd_set *)set); SHIM_LEAVE(); return r;
