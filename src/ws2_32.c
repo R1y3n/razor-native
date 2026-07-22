@@ -79,3 +79,4 @@ static int WINAPI recvfrom_shim(SOCKET s, char *buf, int len, int flags,
     SHIM_LEAVE(); return r;
 }
 static int WINAPI select_shim(int nfds, void *r, void *w, void *e, const struct timeval *tv)
+{
