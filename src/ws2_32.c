@@ -84,3 +84,4 @@ static int WINAPI select_shim(int nfds, void *r, void *w, void *e, const struct 
     SHIM_LEAVE(); return r2;
 }
 static int WINAPI __WSAFDIsSet(SOCKET s, void *set)
+{
