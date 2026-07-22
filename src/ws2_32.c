@@ -74,3 +74,4 @@ static int WINAPI sendto_shim(SOCKET s, const char *buf, int len, int flags,
 }
 static int WINAPI recvfrom_shim(SOCKET s, char *buf, int len, int flags,
                                 struct sockaddr *from, int *fromlen)
+{
