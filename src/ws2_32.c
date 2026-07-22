@@ -77,3 +77,4 @@ static int WINAPI recvfrom_shim(SOCKET s, char *buf, int len, int flags,
 {
     SHIM_ENTER(); int r = recvfrom(s, buf, len, flags, from, (socklen_t *)fromlen);
     SHIM_LEAVE(); return r;
+}
