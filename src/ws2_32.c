@@ -90,3 +90,4 @@ static int WINAPI __WSAFDIsSet(SOCKET s, void *set)
 static int WINAPI gethostname_shim(char *buf, int len)
 {
     SHIM_ENTER(); int r = gethostname(buf, len); SHIM_LEAVE(); return r;
+}
