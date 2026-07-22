@@ -61,3 +61,4 @@ static int WINAPI setsockopt_shim(SOCKET s, int lvl, int opt, const char *val, i
 }
 static int WINAPI getsockopt_shim(SOCKET s, int lvl, int opt, char *val, int *len)
 {
+    SHIM_ENTER(); int r = getsockopt(s, lvl, opt, val, (socklen_t *)len); SHIM_LEAVE(); return r;
