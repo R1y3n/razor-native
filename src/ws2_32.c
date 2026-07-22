@@ -91,3 +91,5 @@ static int WINAPI gethostname_shim(char *buf, int len)
 {
     SHIM_ENTER(); int r = gethostname(buf, len); SHIM_LEAVE(); return r;
 }
+static int WINAPI WSAIoctl(SOCKET s, DWORD code, void *in, DWORD inlen, void *out,
+                           DWORD outlen, DWORD *ret, void *ovl, void *cb)
