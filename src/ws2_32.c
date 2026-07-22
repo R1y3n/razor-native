@@ -70,3 +70,5 @@ static int WINAPI ioctlsocket(SOCKET s, long cmd, uint32_t *arg)
 static int WINAPI sendto_shim(SOCKET s, const char *buf, int len, int flags,
                               const struct sockaddr *to, int tolen)
 {
+    SHIM_ENTER(); int r = sendto(s, buf, len, flags, to, tolen); SHIM_LEAVE(); return r;
+}
