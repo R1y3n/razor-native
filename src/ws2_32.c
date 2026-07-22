@@ -96,3 +96,5 @@ static int WINAPI WSAIoctl(SOCKET s, DWORD code, void *in, DWORD inlen, void *ou
 {
     SHIM_ENTER(); int r = ioctl(s, code, in); SHIM_LEAVE(); return r;
 }
+
+void ws2_32_init(void)
