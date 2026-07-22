@@ -57,3 +57,4 @@ static int WINAPI bind_shim(SOCKET s, const struct sockaddr *a, int len)
 }
 static int WINAPI setsockopt_shim(SOCKET s, int lvl, int opt, const char *val, int len)
 {
+    SHIM_ENTER(); int r = setsockopt(s, lvl, opt, val, len); SHIM_LEAVE(); return r;
