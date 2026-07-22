@@ -65,3 +65,5 @@ static int WINAPI getsockopt_shim(SOCKET s, int lvl, int opt, char *val, int *le
 }
 static int WINAPI ioctlsocket(SOCKET s, long cmd, uint32_t *arg)
 {
+    SHIM_ENTER(); int r = ioctl(s, cmd, arg); SHIM_LEAVE(); return r;
+}
