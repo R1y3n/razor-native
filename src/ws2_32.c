@@ -98,3 +98,4 @@ static int WINAPI WSAIoctl(SOCKET s, DWORD code, void *in, DWORD inlen, void *ou
 }
 
 void ws2_32_init(void)
+{
