@@ -88,3 +88,4 @@ static int WINAPI __WSAFDIsSet(SOCKET s, void *set)
     SHIM_ENTER(); int r = FD_ISSET(s, (fd_set *)set); SHIM_LEAVE(); return r;
 }
 static int WINAPI gethostname_shim(char *buf, int len)
+{
