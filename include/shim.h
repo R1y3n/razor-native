@@ -22,3 +22,4 @@
 
 typedef uint8_t   BYTE;
 typedef uint16_t  WORD;
+typedef unsigned int UINT;
