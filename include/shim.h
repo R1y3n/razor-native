@@ -42,3 +42,4 @@ typedef DWORD     COLORREF;
 typedef LONG      LRESULT;
 typedef DWORD     WPARAM;
 typedef LONG      LPARAM;
+
