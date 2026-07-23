@@ -27,3 +27,4 @@ typedef uint32_t  DWORD;
 typedef int32_t   LONG;
 typedef int       BOOL;
 typedef char      CHAR;
+typedef unsigned short WCHAR;
