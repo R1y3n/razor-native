@@ -125,3 +125,4 @@ void ws2_32_init(void)
     /* The game imports Winsock almost exclusively by ordinal.  This table
      * follows the documented ws2_32.dll export ordinals. */
     registry_add_ordinal("WS2_32.dll", 115, (shim_fn_t)WSAStartup);
+    registry_add_ordinal("WS2_32.dll", 116, (shim_fn_t)WSACleanup);
