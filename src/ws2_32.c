@@ -111,3 +111,4 @@ void ws2_32_init(void)
     registry_add("WS2_32.dll", "inet_ntoa", (shim_fn_t)inet_ntoa_shim);
     registry_add("WS2_32.dll", "htonl", (shim_fn_t)htonl_shim);
     registry_add("WS2_32.dll", "htons", (shim_fn_t)htons_shim);
+    registry_add("WS2_32.dll", "bind", (shim_fn_t)bind_shim);
