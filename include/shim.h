@@ -28,3 +28,5 @@ typedef int32_t   LONG;
 typedef int       BOOL;
 typedef char      CHAR;
 typedef unsigned short WCHAR;
+typedef void     *HANDLE;
+typedef HANDLE    HWND;
