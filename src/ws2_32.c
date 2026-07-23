@@ -128,3 +128,5 @@ void ws2_32_init(void)
     registry_add_ordinal("WS2_32.dll", 116, (shim_fn_t)WSACleanup);
     registry_add_ordinal("WS2_32.dll", 3, (shim_fn_t)closesocket);
     registry_add_ordinal("WS2_32.dll", 52, (shim_fn_t)gethostbyname_shim);
+    registry_add_ordinal("WS2_32.dll", 11, (shim_fn_t)inet_addr_shim);
+    registry_add_ordinal("WS2_32.dll", 17, (shim_fn_t)recvfrom_shim);
