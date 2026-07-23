@@ -15,3 +15,4 @@
 #include <string.h>
 
 /* Game code follows the MSVC stack convention, which does not guarantee the
+ * 16-byte alignment SDL/glibc expect.  force_align_arg_pointer realigns on
