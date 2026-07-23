@@ -135,3 +135,4 @@ void ws2_32_init(void)
     registry_add_ordinal("WS2_32.dll", 23, (shim_fn_t)socket_shim);
     registry_add_ordinal("WS2_32.dll", 7, (shim_fn_t)getsockopt_shim);
     registry_add_ordinal("WS2_32.dll", 21, (shim_fn_t)setsockopt_shim);
+    registry_add_ordinal("WS2_32.dll", 2, (shim_fn_t)bind_shim);
