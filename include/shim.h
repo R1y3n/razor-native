@@ -35,3 +35,4 @@ typedef HANDLE    HMODULE;
 typedef HANDLE    HDC;
 typedef HANDLE    HGDIOBJ;
 typedef HANDLE    HICON;
+typedef HANDLE    HCURSOR;
