@@ -31,3 +31,4 @@ typedef unsigned short WCHAR;
 typedef void     *HANDLE;
 typedef HANDLE    HWND;
 typedef HANDLE    HINSTANCE;
+typedef HANDLE    HMODULE;
