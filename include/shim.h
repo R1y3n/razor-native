@@ -25,3 +25,4 @@ typedef uint16_t  WORD;
 typedef unsigned int UINT;
 typedef uint32_t  DWORD;
 typedef int32_t   LONG;
+typedef int       BOOL;
