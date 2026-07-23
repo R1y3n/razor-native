@@ -99,3 +99,4 @@ static int WINAPI WSAIoctl(SOCKET s, DWORD code, void *in, DWORD inlen, void *ou
 
 void ws2_32_init(void)
 {
+    registry_add("WS2_32.dll", "WSAStartup", (shim_fn_t)WSAStartup);
