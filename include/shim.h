@@ -17,3 +17,5 @@
 /* Game code follows the MSVC stack convention, which does not guarantee the
  * 16-byte alignment SDL/glibc expect.  force_align_arg_pointer realigns on
  * entry to every shim so native libraries can use aligned SSE operations. */
+#define WINAPI __attribute__((stdcall,force_align_arg_pointer))
+#define CALLBACK WINAPI
