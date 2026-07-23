@@ -126,3 +126,4 @@ void ws2_32_init(void)
      * follows the documented ws2_32.dll export ordinals. */
     registry_add_ordinal("WS2_32.dll", 115, (shim_fn_t)WSAStartup);
     registry_add_ordinal("WS2_32.dll", 116, (shim_fn_t)WSACleanup);
+    registry_add_ordinal("WS2_32.dll", 3, (shim_fn_t)closesocket);
