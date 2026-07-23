@@ -38,3 +38,5 @@ typedef HANDLE    HICON;
 typedef HANDLE    HCURSOR;
 typedef HANDLE    HMENU;
 typedef HANDLE    HKEY;
+typedef DWORD     COLORREF;
+typedef LONG      LRESULT;
