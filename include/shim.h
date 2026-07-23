@@ -14,3 +14,4 @@
 #include <stdlib.h>
 #include <string.h>
 
+/* Game code follows the MSVC stack convention, which does not guarantee the
