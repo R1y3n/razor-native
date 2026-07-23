@@ -101,3 +101,5 @@ void ws2_32_init(void)
 {
     registry_add("WS2_32.dll", "WSAStartup", (shim_fn_t)WSAStartup);
     registry_add("WS2_32.dll", "WSACleanup", (shim_fn_t)WSACleanup);
+    registry_add("WS2_32.dll", "WSAGetLastError", (shim_fn_t)WSAGetLastError);
+    registry_add("WS2_32.dll", "WSASocketA", (shim_fn_t)WSASocketA);
