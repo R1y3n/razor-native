@@ -109,3 +109,4 @@ void ws2_32_init(void)
     registry_add("WS2_32.dll", "gethostbyaddr", (shim_fn_t)gethostbyaddr_shim);
     registry_add("WS2_32.dll", "inet_addr", (shim_fn_t)inet_addr_shim);
     registry_add("WS2_32.dll", "inet_ntoa", (shim_fn_t)inet_ntoa_shim);
+    registry_add("WS2_32.dll", "htonl", (shim_fn_t)htonl_shim);
