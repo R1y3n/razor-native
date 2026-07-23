@@ -106,3 +106,4 @@ void ws2_32_init(void)
     registry_add("WS2_32.dll", "socket", (shim_fn_t)socket_shim);
     registry_add("WS2_32.dll", "closesocket", (shim_fn_t)closesocket);
     registry_add("WS2_32.dll", "gethostbyname", (shim_fn_t)gethostbyname_shim);
+    registry_add("WS2_32.dll", "gethostbyaddr", (shim_fn_t)gethostbyaddr_shim);
