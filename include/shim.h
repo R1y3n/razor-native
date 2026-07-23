@@ -4,3 +4,4 @@
  * The game binary is an unmodified PE32 image.  We map it at its preferred
  * base, rewrite its IAT to point at native 32-bit Linux shim functions and
  * run the x86 code directly in this process.  No Wine, no emulation.
+ */
