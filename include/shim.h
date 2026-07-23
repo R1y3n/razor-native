@@ -6,3 +6,4 @@
  * run the x86 code directly in this process.  No Wine, no emulation.
  */
 #ifndef SHIM_H
+#define SHIM_H
