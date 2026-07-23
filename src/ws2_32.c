@@ -119,3 +119,4 @@ void ws2_32_init(void)
     registry_add("WS2_32.dll", "recvfrom", (shim_fn_t)recvfrom_shim);
     registry_add("WS2_32.dll", "select", (shim_fn_t)select_shim);
     registry_add("WS2_32.dll", "__WSAFDIsSet", (shim_fn_t)__WSAFDIsSet);
+    registry_add("WS2_32.dll", "gethostname", (shim_fn_t)gethostname_shim);
