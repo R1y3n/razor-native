@@ -122,3 +122,5 @@ void ws2_32_init(void)
     registry_add("WS2_32.dll", "gethostname", (shim_fn_t)gethostname_shim);
     registry_add("WS2_32.dll", "WSAIoctl", (shim_fn_t)WSAIoctl);
 
+    /* The game imports Winsock almost exclusively by ordinal.  This table
+     * follows the documented ws2_32.dll export ordinals. */
