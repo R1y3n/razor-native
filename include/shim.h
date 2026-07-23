@@ -20,3 +20,4 @@
 #define WINAPI __attribute__((stdcall,force_align_arg_pointer))
 #define CALLBACK WINAPI
 
+typedef uint8_t   BYTE;
