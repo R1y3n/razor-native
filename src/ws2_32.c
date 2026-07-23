@@ -138,3 +138,5 @@ void ws2_32_init(void)
     registry_add_ordinal("WS2_32.dll", 2, (shim_fn_t)bind_shim);
     registry_add_ordinal("WS2_32.dll", 10, (shim_fn_t)ioctlsocket);
     registry_add_ordinal("WS2_32.dll", 151, (shim_fn_t)__WSAFDIsSet);
+    registry_add_ordinal("WS2_32.dll", 57, (shim_fn_t)gethostname_shim);
+    registry_add_ordinal("WS2_32.dll", 111, (shim_fn_t)WSAGetLastError);
