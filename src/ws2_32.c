@@ -143,3 +143,5 @@ void ws2_32_init(void)
     registry_add_ordinal("WS2_32.dll", 9, (shim_fn_t)htons_shim);
     registry_add_ordinal("WS2_32.dll", 20, (shim_fn_t)sendto_shim);
     registry_add_ordinal("WS2_32.dll", 18, (shim_fn_t)select_shim);
+    registry_add_ordinal("WS2_32.dll", 12, (shim_fn_t)inet_ntoa_shim);
+}
