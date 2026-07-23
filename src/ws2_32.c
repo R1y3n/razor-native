@@ -116,3 +116,4 @@ void ws2_32_init(void)
     registry_add("WS2_32.dll", "getsockopt", (shim_fn_t)getsockopt_shim);
     registry_add("WS2_32.dll", "ioctlsocket", (shim_fn_t)ioctlsocket);
     registry_add("WS2_32.dll", "sendto", (shim_fn_t)sendto_shim);
+    registry_add("WS2_32.dll", "recvfrom", (shim_fn_t)recvfrom_shim);
