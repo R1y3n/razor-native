@@ -37,3 +37,4 @@ typedef HANDLE    HGDIOBJ;
 typedef HANDLE    HICON;
 typedef HANDLE    HCURSOR;
 typedef HANDLE    HMENU;
+typedef HANDLE    HKEY;
