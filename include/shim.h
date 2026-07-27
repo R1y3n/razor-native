@@ -58,3 +58,4 @@ typedef struct _SYSTEMTIME {
 } SYSTEMTIME;
 
 #define TRUE 1
+#define FALSE 0
