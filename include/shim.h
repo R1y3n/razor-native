@@ -105,3 +105,4 @@ DWORD rtl_get_last_error(void);
 #define GAME_FS_OFF() rtl_set_fs(__saved_fs__)
 
 /* ------------------------------------------------------------------ */
+/* shim registry                                                        */
