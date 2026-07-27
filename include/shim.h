@@ -99,3 +99,4 @@ DWORD rtl_get_last_error(void);
     unsigned short __game_fs__ = rtl_current_fs(); \
     rtl_set_glibc_fs()
 #define SHIM_LEAVE() rtl_set_fs(__game_fs__)
+#define GAME_FS_ON() \
