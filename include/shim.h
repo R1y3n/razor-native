@@ -89,3 +89,4 @@ void *rtl_peb(void);
 void rtl_set_stack(void *low, size_t size);
 void rtl_set_last_error(DWORD e);
 DWORD rtl_get_last_error(void);
+
