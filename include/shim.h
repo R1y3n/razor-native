@@ -53,3 +53,4 @@ typedef union _LARGE_INTEGER {
 } LARGE_INTEGER;
 
 typedef struct _FILETIME { DWORD dwLowDateTime, dwHighDateTime; } FILETIME;
+typedef struct _SYSTEMTIME {
