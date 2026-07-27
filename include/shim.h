@@ -82,3 +82,4 @@ void shim_log(const char *tag, const char *fmt, ...);
 void rtl_init_thread(void);          /* install a fresh TEB for this thread */
 void rtl_set_game_fs(void);          /* switch %fs to the game TEB */
 void rtl_set_glibc_fs(void);         /* switch %fs back to glibc TLS */
+unsigned short rtl_current_fs(void);
