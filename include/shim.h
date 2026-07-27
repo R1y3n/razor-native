@@ -119,3 +119,4 @@ const char *registry_module_name(HMODULE mod);
 #define REGISTER(dll, name) \
     static void __reg_##dll##_##name(void) __attribute__((constructor(101))); \
     static void __reg_##dll##_##name(void) { registry_add(#dll, #name, (shim_fn_t)name); }
+
