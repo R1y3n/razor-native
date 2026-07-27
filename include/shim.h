@@ -78,3 +78,4 @@ void shim_log(const char *tag, const char *fmt, ...);
 /* Game code expects fs:[0] (SEH), fs:[0x18] (TEB), fs:[0x30] (PEB).    *
  * glibc owns %fs for its own TLS, so shims switch %fs to the game TEB  *
  * selector on entry and restore the glibc selector on exit.           */
+/* ------------------------------------------------------------------ */
