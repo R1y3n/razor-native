@@ -103,3 +103,4 @@ DWORD rtl_get_last_error(void);
     unsigned short __saved_fs__ = rtl_current_fs(); \
     rtl_set_game_fs()
 #define GAME_FS_OFF() rtl_set_fs(__saved_fs__)
+
