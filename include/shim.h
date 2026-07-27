@@ -73,3 +73,4 @@ void shim_log(const char *tag, const char *fmt, ...);
 #define FIXME(...) shim_log("FIXME", __VA_ARGS__)
 
 /* ------------------------------------------------------------------ */
+/* Windows segment handling                                            */
