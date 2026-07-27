@@ -115,3 +115,4 @@ shim_fn_t registry_find(const char *dll, const char *name);
 shim_fn_t registry_find_ordinal(const char *dll, DWORD ord);
 HMODULE registry_module(const char *dll);
 const char *registry_module_name(HMODULE mod);
+
