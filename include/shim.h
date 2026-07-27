@@ -44,3 +44,5 @@ typedef DWORD     WPARAM;
 typedef LONG      LPARAM;
 
 typedef struct tagRECT { LONG left, top, right, bottom; } RECT;
+typedef struct tagPOINT { LONG x, y; } POINT;
+typedef struct tagSIZE { LONG cx, cy; } SIZE;
