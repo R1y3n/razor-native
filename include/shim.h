@@ -52,3 +52,4 @@ typedef union _LARGE_INTEGER {
     int64_t QuadPart;
 } LARGE_INTEGER;
 
+typedef struct _FILETIME { DWORD dwLowDateTime, dwHighDateTime; } FILETIME;
