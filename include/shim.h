@@ -51,3 +51,4 @@ typedef union _LARGE_INTEGER {
     struct { DWORD LowPart; LONG HighPart; } u;
     int64_t QuadPart;
 } LARGE_INTEGER;
+
