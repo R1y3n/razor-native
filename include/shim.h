@@ -48,3 +48,4 @@ typedef struct tagPOINT { LONG x, y; } POINT;
 typedef struct tagSIZE { LONG cx, cy; } SIZE;
 
 typedef union _LARGE_INTEGER {
+    struct { DWORD LowPart; LONG HighPart; } u;
