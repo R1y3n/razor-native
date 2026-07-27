@@ -111,3 +111,4 @@ typedef void (*shim_fn_t)(void);
 void registry_init(void);
 void registry_add(const char *dll, const char *name, shim_fn_t fn);
 void registry_add_ordinal(const char *dll, DWORD ord, shim_fn_t fn);
+shim_fn_t registry_find(const char *dll, const char *name);
