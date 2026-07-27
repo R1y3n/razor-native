@@ -63,3 +63,4 @@ typedef struct _SYSTEMTIME {
 #define NULL_HANDLE ((HANDLE)0)
 
 /* ------------------------------------------------------------------ */
+/* logging                                                             */
