@@ -122,3 +122,5 @@ const char *registry_module_name(HMODULE mod);
 
 /* ------------------------------------------------------------------ */
 /* helper functions                                                     */
+/* ------------------------------------------------------------------ */
+char *win_path(const char *path);     /* malloc'd host path */
