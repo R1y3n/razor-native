@@ -96,3 +96,5 @@ DWORD rtl_get_last_error(void);
  * GAME_FS_ON(), and GAME_FS_OFF() afterwards.
  */
 #define SHIM_ENTER() \
+    unsigned short __game_fs__ = rtl_current_fs(); \
+    rtl_set_glibc_fs()
