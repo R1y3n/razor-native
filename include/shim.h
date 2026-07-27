@@ -121,3 +121,4 @@ const char *registry_module_name(HMODULE mod);
     static void __reg_##dll##_##name(void) { registry_add(#dll, #name, (shim_fn_t)name); }
 
 /* ------------------------------------------------------------------ */
+/* helper functions                                                     */
