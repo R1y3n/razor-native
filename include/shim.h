@@ -79,3 +79,4 @@ void shim_log(const char *tag, const char *fmt, ...);
  * glibc owns %fs for its own TLS, so shims switch %fs to the game TEB  *
  * selector on entry and restore the glibc selector on exit.           */
 /* ------------------------------------------------------------------ */
+void rtl_init_thread(void);          /* install a fresh TEB for this thread */
