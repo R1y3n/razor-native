@@ -95,3 +95,4 @@ DWORD rtl_get_last_error(void);
  * saved on entry and restored on exit.  Before invoking a game callback use
  * GAME_FS_ON(), and GAME_FS_OFF() afterwards.
  */
+#define SHIM_ENTER() \
