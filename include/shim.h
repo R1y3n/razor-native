@@ -86,3 +86,5 @@ unsigned short rtl_current_fs(void);
 void rtl_set_fs(unsigned short sel);
 void *rtl_teb(void);
 void *rtl_peb(void);
+void rtl_set_stack(void *low, size_t size);
+void rtl_set_last_error(DWORD e);
