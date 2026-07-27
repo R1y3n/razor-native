@@ -67,3 +67,4 @@ typedef struct _SYSTEMTIME {
 /* ------------------------------------------------------------------ */
 extern int shim_verbose;
 void shim_log_init(void);
+void shim_log(const char *tag, const char *fmt, ...);
