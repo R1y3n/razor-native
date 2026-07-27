@@ -70,3 +70,5 @@ void shim_log_init(void);
 void shim_log(const char *tag, const char *fmt, ...);
 #define LOG(tag, ...) do { if (shim_verbose) shim_log(tag, __VA_ARGS__); } while (0)
 #define TRACE(...) LOG("trace", __VA_ARGS__)
+#define FIXME(...) shim_log("FIXME", __VA_ARGS__)
+
