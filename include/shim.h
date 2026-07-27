@@ -59,3 +59,5 @@ typedef struct _SYSTEMTIME {
 
 #define TRUE 1
 #define FALSE 0
+#define INVALID_HANDLE_VALUE ((HANDLE)(intptr_t)-1)
+#define NULL_HANDLE ((HANDLE)0)
