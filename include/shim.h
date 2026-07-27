@@ -84,3 +84,4 @@ void rtl_set_game_fs(void);          /* switch %fs to the game TEB */
 void rtl_set_glibc_fs(void);         /* switch %fs back to glibc TLS */
 unsigned short rtl_current_fs(void);
 void rtl_set_fs(unsigned short sel);
+void *rtl_teb(void);
