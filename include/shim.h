@@ -72,3 +72,4 @@ void shim_log(const char *tag, const char *fmt, ...);
 #define TRACE(...) LOG("trace", __VA_ARGS__)
 #define FIXME(...) shim_log("FIXME", __VA_ARGS__)
 
+/* ------------------------------------------------------------------ */
