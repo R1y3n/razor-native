@@ -43,3 +43,4 @@ typedef LONG      LRESULT;
 typedef DWORD     WPARAM;
 typedef LONG      LPARAM;
 
+typedef struct tagRECT { LONG left, top, right, bottom; } RECT;
