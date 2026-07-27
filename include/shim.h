@@ -109,3 +109,4 @@ DWORD rtl_get_last_error(void);
 /* ------------------------------------------------------------------ */
 typedef void (*shim_fn_t)(void);
 void registry_init(void);
+void registry_add(const char *dll, const char *name, shim_fn_t fn);
