@@ -128,3 +128,5 @@ void shim_sleep_ms(DWORD ms);
 DWORD shim_tick_count(void);
 LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out);
 
+/* global state shared between shim modules */
+extern char g_bin_dir[4096];
