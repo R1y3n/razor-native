@@ -126,3 +126,4 @@ const char *registry_module_name(HMODULE mod);
 char *win_path(const char *path);     /* malloc'd host path */
 void shim_sleep_ms(DWORD ms);
 DWORD shim_tick_count(void);
+LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out);
