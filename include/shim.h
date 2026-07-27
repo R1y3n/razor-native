@@ -107,3 +107,5 @@ DWORD rtl_get_last_error(void);
 /* ------------------------------------------------------------------ */
 /* shim registry                                                        */
 /* ------------------------------------------------------------------ */
+typedef void (*shim_fn_t)(void);
+void registry_init(void);
