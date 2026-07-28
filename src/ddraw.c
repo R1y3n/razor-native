@@ -51,3 +51,4 @@ static const unsigned dd_arity[23] = {
     2, /* 00 QueryInterface */
     0, /* 01 AddRef */
     0, /* 02 Release */
+    0, /* 03 Compact */
