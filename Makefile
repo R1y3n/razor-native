@@ -4,3 +4,4 @@
 CC      := gcc
 CFLAGS  := -m32 -O2 -g -Wall -Wno-unused-parameter -fPIC -fno-stack-protector \
            -mstackrealign -Iinclude $(shell pkg-config --cflags sdl2 2>/dev/null)
+LDFLAGS := -m32 -Wl,-z,relro
