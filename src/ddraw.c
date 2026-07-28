@@ -15,3 +15,5 @@ static volatile LONG dd_stub_mark;
     { SHIM_ENTER(); dd_stub_mark = (n); SHIM_LEAVE(); return 0; }
 
 DD_STUB(0, (void *a))
+DD_STUB(1, (void *a, DWORD b))
+DD_STUB(2, (void *a, DWORD b, DWORD c))
