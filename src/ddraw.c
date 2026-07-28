@@ -38,3 +38,4 @@ static void *stub_by_arity(unsigned n)
     default: return (void *)dd_stub8;
     }
 }
+
