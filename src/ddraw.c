@@ -54,3 +54,4 @@ static const unsigned dd_arity[23] = {
     0, /* 03 Compact */
     2, /* 04 CreateClipper */
     3, /* 05 CreatePalette */
+    3, /* 06 CreateSurface */
