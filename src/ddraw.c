@@ -45,3 +45,4 @@ static LONG WINAPI dd_query(void *me, void *iid, void **out)
 }
 static DWORD WINAPI dd_addref(void *me) { (void)me; return 1; }
 static DWORD WINAPI dd_release(void *me) { (void)me; return 0; }
+
