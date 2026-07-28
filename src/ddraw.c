@@ -1,1 +1,3 @@
 /* DirectDraw shims.  D3D8 is the renderer; DirectDraw is used by the game for
+ * adapter enumeration, a primary surface and capability checks.
+ *
