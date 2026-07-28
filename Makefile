@@ -20,3 +20,4 @@ $(TARGET): $(SRC) include/shim.h src/d3d8_vtable.inc
 
 clean:
 	rm -f $(TARGET)
+
