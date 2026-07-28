@@ -56,3 +56,4 @@ static const unsigned dd_arity[23] = {
     3, /* 05 CreatePalette */
     3, /* 06 CreateSurface */
     2, /* 07 DuplicateSurface */
+    4, /* 08 EnumDisplayModes */
