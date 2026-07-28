@@ -4,3 +4,5 @@
  * Every vtable entry must be a stdcall function with exactly the argument
  * count the game pushes.  A wrong count leaves (or eats) stack words and
  * corrupts the caller's frame, which is much worse than a stubbed result.
+ */
+#include "shim.h"
