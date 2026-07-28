@@ -131,3 +131,4 @@ LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out);
 /* global state shared between shim modules */
 extern char g_bin_dir[4096];
 extern char g_game_dir[4096];
+extern HWND g_main_hwnd;
