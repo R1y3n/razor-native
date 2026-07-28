@@ -11,3 +11,4 @@ SRC := src/loader.c src/rtl.c src/registry.c src/kernel32.c src/user32.c \
        src/gdi32.c src/advapi32.c src/ole32.c src/winmm.c src/ws2_32.c \
        src/ddraw.c src/d3d8.c src/dinput8.c src/dsound.c
 
+TARGET := razor-native
