@@ -7,3 +7,4 @@
  */
 #include "shim.h"
 
+/* Generic stubs with fixed arities.  A is the COM `this` pointer.  The unique
