@@ -24,3 +24,4 @@ DD_STUB(6, (void *a, DWORD b, DWORD c, DWORD d, DWORD e, DWORD f, DWORD g))
 DD_STUB(7, (void *a, DWORD b, DWORD c, DWORD d, DWORD e, DWORD f, DWORD g, DWORD h))
 DD_STUB(8, (void *a, DWORD b, DWORD c, DWORD d, DWORD e, DWORD f, DWORD g, DWORD h, DWORD i))
 
+static void *stub_by_arity(unsigned n)
