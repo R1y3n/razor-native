@@ -49,3 +49,4 @@ static DWORD WINAPI dd_release(void *me) { (void)me; return 0; }
 /* IDirectDraw vtable: method -> explicit argument count (this excluded). */
 static const unsigned dd_arity[23] = {
     2, /* 00 QueryInterface */
+    0, /* 01 AddRef */
