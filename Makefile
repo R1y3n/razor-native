@@ -18,3 +18,5 @@ all: $(TARGET)
 $(TARGET): $(SRC) include/shim.h src/d3d8_vtable.inc
 	$(CC) $(CFLAGS) $(LDFLAGS) -o $@ $(SRC) $(LDLIBS)
 
+clean:
+	rm -f $(TARGET)
