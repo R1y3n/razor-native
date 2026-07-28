@@ -59,3 +59,4 @@ static const unsigned dd_arity[23] = {
     4, /* 08 EnumDisplayModes */
     4, /* 09 EnumSurfaces */
     0, /* 10 FlipToGDISurface */
+    2, /* 11 GetCaps */
