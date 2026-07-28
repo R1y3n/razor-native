@@ -36,3 +36,5 @@ static void *stub_by_arity(unsigned n)
     case 6: return (void *)dd_stub6;
     case 7: return (void *)dd_stub7;
     default: return (void *)dd_stub8;
+    }
+}
