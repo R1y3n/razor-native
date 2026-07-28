@@ -15,3 +15,4 @@ TARGET := razor-native
 
 all: $(TARGET)
 
+$(TARGET): $(SRC) include/shim.h src/d3d8_vtable.inc
