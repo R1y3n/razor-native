@@ -12,3 +12,4 @@ SRC := src/loader.c src/rtl.c src/registry.c src/kernel32.c src/user32.c \
        src/ddraw.c src/d3d8.c src/dinput8.c src/dsound.c
 
 TARGET := razor-native
+
