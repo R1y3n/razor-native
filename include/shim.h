@@ -133,3 +133,4 @@ extern char g_bin_dir[4096];
 extern char g_game_dir[4096];
 extern HWND g_main_hwnd;
 
+#endif
