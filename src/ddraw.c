@@ -12,3 +12,4 @@
 static volatile LONG dd_stub_mark;
 #define DD_STUB(n, args) \
     static LONG WINAPI dd_stub##n args \
+    { SHIM_ENTER(); dd_stub_mark = (n); SHIM_LEAVE(); return 0; }
