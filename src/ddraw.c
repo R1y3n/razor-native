@@ -39,3 +39,4 @@ static void *stub_by_arity(unsigned n)
     }
 }
 
+static LONG WINAPI dd_query(void *me, void *iid, void **out)
