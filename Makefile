@@ -13,3 +13,5 @@ SRC := src/loader.c src/rtl.c src/registry.c src/kernel32.c src/user32.c \
 
 TARGET := razor-native
 
+all: $(TARGET)
+
