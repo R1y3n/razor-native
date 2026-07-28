@@ -41,3 +41,5 @@ static void *stub_by_arity(unsigned n)
 
 static LONG WINAPI dd_query(void *me, void *iid, void **out)
 {
+    SHIM_ENTER(); if (out) *out = me; SHIM_LEAVE(); return 0; /* S_OK */
+}
