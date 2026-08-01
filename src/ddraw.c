@@ -75,3 +75,4 @@ static const unsigned dd_arity[23] = {
 
 /* IDirectDrawSurface vtable (DirectDraw 1/2). */
 static const unsigned dds_arity[36] = {
+    2, 0, 0, 1, 1, 5, 2, 5, 1, 2, 3, 2, 2, 1, 1, 1, 2, 1, 1,
