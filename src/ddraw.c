@@ -106,3 +106,4 @@ static LONG WINAPI dd_create_palette(void *me, DWORD flags, void *table,
     SHIM_ENTER();
     if (out) *out = make_obj(ddc_vtbl);
     SHIM_LEAVE(); return 0;
+}
