@@ -64,3 +64,4 @@ static const unsigned dd_arity[23] = {
     2, /* 13 GetFourCCCodes */
     1, /* 14 GetGDISurface */
     1, /* 15 GetMonitorFrequency */
+    1, /* 16 GetScanLine */
