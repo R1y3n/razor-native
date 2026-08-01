@@ -101,3 +101,4 @@ static LONG WINAPI dd_create_clipper(void *me, DWORD flags, void **out, void *ou
 }
 static LONG WINAPI dd_create_palette(void *me, DWORD flags, void *table,
                                      void **out, void *outer)
+{
