@@ -93,3 +93,4 @@ static dd_obj *make_obj(void **vtbl)
 }
 
 static LONG WINAPI dd_create_clipper(void *me, DWORD flags, void **out, void *outer)
+{
