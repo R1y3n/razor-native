@@ -97,3 +97,4 @@ static LONG WINAPI dd_create_clipper(void *me, DWORD flags, void **out, void *ou
     (void)me; (void)flags; (void)outer;
     SHIM_ENTER();
     if (out) *out = make_obj(ddc_vtbl);
+    SHIM_LEAVE(); return 0;
