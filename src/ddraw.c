@@ -103,3 +103,4 @@ static LONG WINAPI dd_create_palette(void *me, DWORD flags, void *table,
                                      void **out, void *outer)
 {
     (void)me; (void)flags; (void)table; (void)outer;
+    SHIM_ENTER();
