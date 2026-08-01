@@ -72,3 +72,4 @@ static const unsigned dd_arity[23] = {
     3, /* 21 SetDisplayMode */
     2, /* 22 WaitForVerticalBlank */
 };
+
