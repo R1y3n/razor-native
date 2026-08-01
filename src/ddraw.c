@@ -82,3 +82,4 @@ static const unsigned dds_arity[36] = {
 typedef struct { void **vtbl; } dd_obj;
 
 static void *dd_vtbl[23];
+static void *dds_vtbl[36];
