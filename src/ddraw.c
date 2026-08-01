@@ -91,3 +91,4 @@ static dd_obj *make_obj(void **vtbl)
     o->vtbl = vtbl;
     return o;
 }
+
