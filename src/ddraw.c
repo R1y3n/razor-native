@@ -83,3 +83,5 @@ typedef struct { void **vtbl; } dd_obj;
 
 static void *dd_vtbl[23];
 static void *dds_vtbl[36];
+static void *ddc_vtbl[9];       /* clipper/palette are only released */
+
