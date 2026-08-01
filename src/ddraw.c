@@ -87,3 +87,4 @@ static void *ddc_vtbl[9];       /* clipper/palette are only released */
 
 static dd_obj *make_obj(void **vtbl)
 {
+    dd_obj *o = calloc(1, sizeof(*o));
