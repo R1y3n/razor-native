@@ -67,3 +67,5 @@ static const unsigned dd_arity[23] = {
     1, /* 16 GetScanLine */
     1, /* 17 GetVerticalBlankStatus */
     1, /* 18 Initialize */
+    0, /* 19 RestoreDisplayMode */
+    2, /* 20 SetCooperativeLevel */
