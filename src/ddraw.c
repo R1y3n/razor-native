@@ -99,3 +99,5 @@ static LONG WINAPI dd_create_clipper(void *me, DWORD flags, void **out, void *ou
     if (out) *out = make_obj(ddc_vtbl);
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI dd_create_palette(void *me, DWORD flags, void *table,
+                                     void **out, void *outer)
