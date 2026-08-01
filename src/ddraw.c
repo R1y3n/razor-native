@@ -61,3 +61,4 @@ static const unsigned dd_arity[23] = {
     0, /* 10 FlipToGDISurface */
     2, /* 11 GetCaps */
     1, /* 12 GetDisplayMode */
+    2, /* 13 GetFourCCCodes */
