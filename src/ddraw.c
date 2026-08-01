@@ -73,3 +73,5 @@ static const unsigned dd_arity[23] = {
     2, /* 22 WaitForVerticalBlank */
 };
 
+/* IDirectDrawSurface vtable (DirectDraw 1/2). */
+static const unsigned dds_arity[36] = {
