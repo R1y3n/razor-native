@@ -129,3 +129,4 @@ static void make_vtables(void)
     for (unsigned i = 0; i < 36; i++)
         dds_vtbl[i] = stub_by_arity(dds_arity[i]);
     dds_vtbl[0] = (void *)dd_query;
+    dds_vtbl[1] = (void *)dd_addref;
