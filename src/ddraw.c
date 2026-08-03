@@ -134,3 +134,4 @@ static void make_vtables(void)
 
     for (unsigned i = 0; i < 9; i++)
         ddc_vtbl[i] = stub_by_arity(i == 3 ? 0 : 1);
+    ddc_vtbl[0] = (void *)dd_query;
