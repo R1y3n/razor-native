@@ -132,3 +132,4 @@ static void make_vtables(void)
     dds_vtbl[1] = (void *)dd_addref;
     dds_vtbl[2] = (void *)dd_release;
 
+    for (unsigned i = 0; i < 9; i++)
