@@ -133,3 +133,4 @@ static void make_vtables(void)
     dds_vtbl[2] = (void *)dd_release;
 
     for (unsigned i = 0; i < 9; i++)
+        ddc_vtbl[i] = stub_by_arity(i == 3 ? 0 : 1);
