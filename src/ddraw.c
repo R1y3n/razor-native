@@ -139,3 +139,4 @@ static void make_vtables(void)
     ddc_vtbl[2] = (void *)dd_release;
 }
 
+static LONG WINAPI DirectDrawCreate(void *guid, void **out, void *outer)
