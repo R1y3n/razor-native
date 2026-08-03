@@ -141,3 +141,5 @@ static void make_vtables(void)
 
 static LONG WINAPI DirectDrawCreate(void *guid, void **out, void *outer)
 {
+    (void)guid; (void)outer;
+    SHIM_ENTER();
