@@ -124,3 +124,4 @@ static void make_vtables(void)
     dd_vtbl[2] = (void *)dd_release;
     dd_vtbl[4] = (void *)dd_create_clipper;
     dd_vtbl[5] = (void *)dd_create_palette;
+    dd_vtbl[6] = (void *)dd_create_surface;
