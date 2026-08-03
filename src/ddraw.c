@@ -140,3 +140,4 @@ static void make_vtables(void)
 }
 
 static LONG WINAPI DirectDrawCreate(void *guid, void **out, void *outer)
+{
