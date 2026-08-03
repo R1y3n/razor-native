@@ -127,3 +127,4 @@ static void make_vtables(void)
     dd_vtbl[6] = (void *)dd_create_surface;
 
     for (unsigned i = 0; i < 36; i++)
+        dds_vtbl[i] = stub_by_arity(dds_arity[i]);
