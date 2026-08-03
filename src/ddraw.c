@@ -115,3 +115,5 @@ static LONG WINAPI dd_create_surface(void *me, void *desc, void **out, void *out
     SHIM_LEAVE(); return 0;
 }
 
+static void make_vtables(void)
+{
