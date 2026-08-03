@@ -122,3 +122,4 @@ static void make_vtables(void)
     dd_vtbl[0] = (void *)dd_query;
     dd_vtbl[1] = (void *)dd_addref;
     dd_vtbl[2] = (void *)dd_release;
+    dd_vtbl[4] = (void *)dd_create_clipper;
