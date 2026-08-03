@@ -108,3 +108,4 @@ static LONG WINAPI dd_create_palette(void *me, DWORD flags, void *table,
     SHIM_LEAVE(); return 0;
 }
 static LONG WINAPI dd_create_surface(void *me, void *desc, void **out, void *outer)
+{
