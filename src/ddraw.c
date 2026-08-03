@@ -138,3 +138,4 @@ static void make_vtables(void)
     ddc_vtbl[1] = (void *)dd_addref;
     ddc_vtbl[2] = (void *)dd_release;
 }
+
