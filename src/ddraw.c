@@ -117,3 +117,4 @@ static LONG WINAPI dd_create_surface(void *me, void *desc, void **out, void *out
 
 static void make_vtables(void)
 {
+    for (unsigned i = 0; i < 23; i++)
