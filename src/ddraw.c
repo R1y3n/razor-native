@@ -112,3 +112,4 @@ static LONG WINAPI dd_create_surface(void *me, void *desc, void **out, void *out
     (void)me; (void)desc; (void)outer;
     SHIM_ENTER();
     if (out) *out = make_obj(dds_vtbl);
+    SHIM_LEAVE(); return 0;
