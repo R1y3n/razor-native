@@ -145,3 +145,4 @@ static LONG WINAPI DirectDrawCreate(void *guid, void **out, void *outer)
     SHIM_ENTER();
     if (out) *out = make_obj(dd_vtbl);
     LOG("ddraw", "DirectDrawCreate");
+    SHIM_LEAVE(); return 0; /* DD_OK */
