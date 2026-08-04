@@ -160,3 +160,4 @@ static LONG WINAPI DirectDrawEnumerateA(void *cb, void *ctx)
 void ddraw_init(void)
 {
     make_vtables();
+    registry_add("DDRAW.dll", "DirectDrawCreate", (shim_fn_t)DirectDrawCreate);
