@@ -153,3 +153,4 @@ static LONG WINAPI DirectDrawCreateEx(void *guid, void **out, void *iid, void *o
 }
 static LONG WINAPI DirectDrawEnumerateA(void *cb, void *ctx)
 {
+    (void)cb; (void)ctx;
