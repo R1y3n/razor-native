@@ -161,3 +161,4 @@ void ddraw_init(void)
 {
     make_vtables();
     registry_add("DDRAW.dll", "DirectDrawCreate", (shim_fn_t)DirectDrawCreate);
+    registry_add("DDRAW.dll", "DirectDrawCreateEx", (shim_fn_t)DirectDrawCreateEx);
