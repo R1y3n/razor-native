@@ -149,3 +149,4 @@ static LONG WINAPI DirectDrawCreate(void *guid, void **out, void *outer)
 }
 static LONG WINAPI DirectDrawCreateEx(void *guid, void **out, void *iid, void *outer)
 {
+    return DirectDrawCreate(guid, out, outer);
