@@ -157,3 +157,5 @@ static LONG WINAPI DirectDrawEnumerateA(void *cb, void *ctx)
     SHIM_ENTER(); SHIM_LEAVE(); return 0;
 }
 
+void ddraw_init(void)
+{
