@@ -159,3 +159,4 @@ static LONG WINAPI DirectDrawEnumerateA(void *cb, void *ctx)
 
 void ddraw_init(void)
 {
+    make_vtables();
