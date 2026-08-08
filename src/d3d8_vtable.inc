@@ -21,3 +21,4 @@ static LONG WINAPI d3d8_stub_2(void *me) { (void)me; return com_generic_stub(2, 
 static LONG WINAPI d3d8_stub_3(void *me, LONG a1) { (void)me; return com_generic_stub(3, 1, a1); }
 static LONG WINAPI d3d8_stub_4(void *me) { (void)me; return com_generic_stub(4, 0); }
 static LONG WINAPI d3d8_stub_5(void *me, LONG a1, LONG a2, LONG a3) { (void)me; return com_generic_stub(5, 3, a1, a2, a3); }
+static LONG WINAPI d3d8_stub_6(void *me, LONG a1) { (void)me; return com_generic_stub(6, 1, a1); }
