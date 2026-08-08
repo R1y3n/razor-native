@@ -17,3 +17,5 @@ static const unsigned char dev8_args[97] = {
 static LONG com_generic_stub(int idx, int nargs, ...);
 static LONG WINAPI d3d8_stub_0(void *me, LONG a1, LONG a2) { (void)me; return com_generic_stub(0, 2, a1, a2); }
 static LONG WINAPI d3d8_stub_1(void *me) { (void)me; return com_generic_stub(1, 0); }
+static LONG WINAPI d3d8_stub_2(void *me) { (void)me; return com_generic_stub(2, 0); }
+static LONG WINAPI d3d8_stub_3(void *me, LONG a1) { (void)me; return com_generic_stub(3, 1, a1); }
