@@ -5,3 +5,4 @@ static const char *d3d8_names[16] = {
 };
 static const unsigned char d3d8_args[16] = {
     2, 0, 0, 1, 0, 3, 1, 3, 2, 5, 6, 5, 5, 3, 1, 6
+};
