@@ -30,3 +30,4 @@ static LONG WINAPI d3d8_stub_11(void *me, LONG a1, LONG a2, LONG a3, LONG a4, LO
 static LONG WINAPI d3d8_stub_12(void *me, LONG a1, LONG a2, LONG a3, LONG a4, LONG a5) { (void)me; return com_generic_stub(12, 5, a1, a2, a3, a4, a5); }
 static LONG WINAPI d3d8_stub_13(void *me, LONG a1, LONG a2, LONG a3) { (void)me; return com_generic_stub(13, 3, a1, a2, a3); }
 static LONG WINAPI d3d8_stub_14(void *me, LONG a1) { (void)me; return com_generic_stub(14, 1, a1); }
+static LONG WINAPI d3d8_stub_15(void *me, LONG a1, LONG a2, LONG a3, LONG a4, LONG a5, LONG a6) { (void)me; return com_generic_stub(15, 6, a1, a2, a3, a4, a5, a6); }
