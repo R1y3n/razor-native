@@ -6,3 +6,5 @@ static const char *d3d8_names[16] = {
 static const unsigned char d3d8_args[16] = {
     2, 0, 0, 1, 0, 3, 1, 3, 2, 5, 6, 5, 5, 3, 1, 6
 };
+#define DEV8_VTABLE_SIZE 97
+static const char *dev8_names[97] = {
