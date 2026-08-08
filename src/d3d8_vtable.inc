@@ -15,3 +15,4 @@ static const unsigned char dev8_args[97] = {
 };
 /* Stdcall-safe logging stubs: the argument count must match the ABI. */
 static LONG com_generic_stub(int idx, int nargs, ...);
+static LONG WINAPI d3d8_stub_0(void *me, LONG a1, LONG a2) { (void)me; return com_generic_stub(0, 2, a1, a2); }
