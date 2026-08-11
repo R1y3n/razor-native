@@ -80,3 +80,5 @@ static LONG WINAPI dev8_stub_45(void *me, LONG a1, LONG a2) { (void)me; return c
 static LONG WINAPI dev8_stub_46(void *me, LONG a1, LONG a2) { (void)me; return com_generic_stub(46, 2, a1, a2); }
 static LONG WINAPI dev8_stub_47(void *me, LONG a1, LONG a2) { (void)me; return com_generic_stub(47, 2, a1, a2); }
 static LONG WINAPI dev8_stub_48(void *me, LONG a1, LONG a2) { (void)me; return com_generic_stub(48, 2, a1, a2); }
+static LONG WINAPI dev8_stub_49(void *me, LONG a1, LONG a2) { (void)me; return com_generic_stub(49, 2, a1, a2); }
+static LONG WINAPI dev8_stub_50(void *me, LONG a1, LONG a2) { (void)me; return com_generic_stub(50, 2, a1, a2); }
