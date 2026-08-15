@@ -2,3 +2,5 @@
 1 AddRef 0
 2 Release 0
 3 TestCooperativeLevel 0
+4 GetAvailableTextureMem 0
+5 ResourceManagerDiscardBytes 1
