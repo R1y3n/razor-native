@@ -9,3 +9,4 @@
 8 GetDisplayMode 1
 9 GetCreationParameters 1
 10 SetCursorProperties 3
+11 SetCursorPosition 3
