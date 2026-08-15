@@ -11,3 +11,4 @@
 10 SetCursorProperties 3
 11 SetCursorPosition 3
 12 ShowCursor 1
+13 CreateAdditionalSwapChain 2
