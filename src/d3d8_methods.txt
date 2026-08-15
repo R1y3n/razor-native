@@ -10,3 +10,4 @@
 9 GetCreationParameters 1
 10 SetCursorProperties 3
 11 SetCursorPosition 3
+12 ShowCursor 1
