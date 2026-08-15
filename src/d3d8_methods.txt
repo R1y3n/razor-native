@@ -15,3 +15,4 @@
 14 Reset 1
 15 Present 4
 16 GetBackBuffer 3
+17 GetRasterStatus 1
