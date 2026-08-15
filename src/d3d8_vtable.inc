@@ -127,3 +127,5 @@ static LONG WINAPI dev8_stub_92(void *me, LONG a1, LONG a2, LONG a3) { (void)me;
 static LONG WINAPI dev8_stub_93(void *me, LONG a1, LONG a2, LONG a3) { (void)me; return com_generic_stub(93, 3, a1, a2, a3); }
 static LONG WINAPI dev8_stub_94(void *me, LONG a1, LONG a2, LONG a3) { (void)me; return com_generic_stub(94, 3, a1, a2, a3); }
 static LONG WINAPI dev8_stub_95(void *me, LONG a1, LONG a2, LONG a3) { (void)me; return com_generic_stub(95, 3, a1, a2, a3); }
+static LONG WINAPI dev8_stub_96(void *me, LONG a1) { (void)me; return com_generic_stub(96, 1, a1); }
+static void *d3d8_vtbl[16] = {
