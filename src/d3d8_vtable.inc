@@ -131,3 +131,4 @@ static LONG WINAPI dev8_stub_96(void *me, LONG a1) { (void)me; return com_generi
 static void *d3d8_vtbl[16] = {
     (void *)d3d8_stub_0, (void *)d3d8_stub_1, (void *)d3d8_stub_2, (void *)d3d8_stub_3, (void *)d3d8_stub_4, (void *)d3d8_stub_5, (void *)d3d8_stub_6, (void *)d3d8_stub_7, (void *)d3d8_stub_8, (void *)d3d8_stub_9, (void *)d3d8_stub_10, (void *)d3d8_stub_11, (void *)d3d8_stub_12, (void *)d3d8_stub_13, (void *)d3d8_stub_14, (void *)d3d8_stub_15
 };
+static void *dev8_vtbl[97] = {
