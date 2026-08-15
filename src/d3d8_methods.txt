@@ -12,3 +12,5 @@
 11 SetCursorPosition 3
 12 ShowCursor 1
 13 CreateAdditionalSwapChain 2
+14 Reset 1
+15 Present 4
