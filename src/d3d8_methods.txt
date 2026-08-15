@@ -7,3 +7,5 @@
 6 GetDirect3D 1
 7 GetDeviceCaps 1
 8 GetDisplayMode 1
+9 GetCreationParameters 1
+10 SetCursorProperties 3
