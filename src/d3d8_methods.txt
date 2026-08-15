@@ -4,3 +4,4 @@
 3 TestCooperativeLevel 0
 4 GetAvailableTextureMem 0
 5 ResourceManagerDiscardBytes 1
+6 GetDirect3D 1
