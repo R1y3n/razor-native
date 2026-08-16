@@ -86,3 +86,5 @@
 85 SetIndices 2
 86 GetIndices 2
 87 CreatePixelShader 2
+88 SetPixelShader 1
+89 GetPixelShader 1
