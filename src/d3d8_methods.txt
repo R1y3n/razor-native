@@ -22,3 +22,4 @@
 21 CreateVolumeTexture 8
 22 CreateCubeTexture 6
 23 CreateVertexBuffer 5
+24 CreateIndexBuffer 5
