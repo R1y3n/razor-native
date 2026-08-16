@@ -80,3 +80,5 @@
 79 SetVertexShaderConstant 3
 80 GetVertexShaderConstant 3
 81 GetVertexShaderDeclaration 3
+82 GetVertexShaderFunction 3
+83 SetStreamSource 3
