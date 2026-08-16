@@ -58,3 +58,4 @@
 57 CreateStateBlock 2
 58 SetClipStatus 1
 59 GetClipStatus 1
+60 GetTexture 2
