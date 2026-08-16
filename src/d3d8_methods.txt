@@ -63,3 +63,4 @@
 62 GetTextureStageState 3
 63 SetTextureStageState 3
 64 ValidateDevice 1
+65 GetInfo 3
