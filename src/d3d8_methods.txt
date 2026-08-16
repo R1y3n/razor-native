@@ -67,3 +67,4 @@
 66 SetPaletteEntries 2
 67 GetPaletteEntries 2
 68 SetCurrentTexturePalette 1
+69 GetCurrentTexturePalette 1
