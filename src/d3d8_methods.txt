@@ -84,3 +84,4 @@
 83 SetStreamSource 3
 84 GetStreamSource 3
 85 SetIndices 2
+86 GetIndices 2
