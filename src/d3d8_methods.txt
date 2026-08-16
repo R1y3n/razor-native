@@ -68,3 +68,4 @@
 67 GetPaletteEntries 2
 68 SetCurrentTexturePalette 1
 69 GetCurrentTexturePalette 1
+70 DrawPrimitive 3
