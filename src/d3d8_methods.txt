@@ -25,3 +25,4 @@
 24 CreateIndexBuffer 5
 25 CreateRenderTarget 6
 26 CreateDepthStencilSurface 5
+27 CreateImageSurface 4
