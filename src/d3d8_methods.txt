@@ -40,3 +40,4 @@
 39 MultiplyTransform 2
 40 SetViewport 1
 41 GetViewport 1
+42 SetMaterial 1
