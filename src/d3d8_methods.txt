@@ -23,3 +23,5 @@
 22 CreateCubeTexture 6
 23 CreateVertexBuffer 5
 24 CreateIndexBuffer 5
+25 CreateRenderTarget 6
+26 CreateDepthStencilSurface 5
