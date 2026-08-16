@@ -47,3 +47,4 @@
 46 LightEnable 2
 47 GetLightEnable 2
 48 SetClipPlane 2
+49 GetClipPlane 2
