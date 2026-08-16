@@ -2,3 +2,4 @@
  * D3D8 shim.  COM vtables have the same layout as the real Direct3D 8
  * objects; unimplemented methods log through the generated stdcall-safe
  * stubs, while the methods the game actually uses are implemented here.
+ * Rendering backend: OpenGL through SDL.
