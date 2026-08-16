@@ -64,3 +64,4 @@
 63 SetTextureStageState 3
 64 ValidateDevice 1
 65 GetInfo 3
+66 SetPaletteEntries 2
