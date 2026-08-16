@@ -61,3 +61,4 @@
 60 GetTexture 2
 61 SetTexture 2
 62 GetTextureStageState 3
+63 SetTextureStageState 3
