@@ -83,3 +83,4 @@
 82 GetVertexShaderFunction 3
 83 SetStreamSource 3
 84 GetStreamSource 3
+85 SetIndices 2
