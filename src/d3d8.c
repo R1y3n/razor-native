@@ -3,3 +3,4 @@
  * objects; unimplemented methods log through the generated stdcall-safe
  * stubs, while the methods the game actually uses are implemented here.
  * Rendering backend: OpenGL through SDL.
+ */
