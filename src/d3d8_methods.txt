@@ -35,3 +35,4 @@
 34 BeginScene 0
 35 EndScene 0
 36 Clear 6
+37 SetTransform 2
