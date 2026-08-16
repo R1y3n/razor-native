@@ -28,3 +28,5 @@
 27 CreateImageSurface 4
 28 CopyRects 5
 29 UpdateTexture 2
+30 GetFrontBuffer 1
+31 SetRenderTarget 2
