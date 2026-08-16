@@ -31,3 +31,4 @@
 30 GetFrontBuffer 1
 31 SetRenderTarget 2
 32 GetRenderTarget 1
+33 GetDepthStencilSurface 1
