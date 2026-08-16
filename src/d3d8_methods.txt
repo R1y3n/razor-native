@@ -17,3 +17,5 @@
 16 GetBackBuffer 3
 17 GetRasterStatus 1
 18 SetGammaRamp 2
+19 GetGammaRamp 1
+20 CreateTexture 7
