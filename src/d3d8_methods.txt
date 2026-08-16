@@ -89,3 +89,4 @@
 88 SetPixelShader 1
 89 GetPixelShader 1
 90 DeletePixelShader 1
+91 SetPixelShaderConstant 3
