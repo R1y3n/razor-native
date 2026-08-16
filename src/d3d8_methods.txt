@@ -70,3 +70,5 @@
 69 GetCurrentTexturePalette 1
 70 DrawPrimitive 3
 71 DrawIndexedPrimitive 5
+72 DrawPrimitiveUP 4
+73 DrawIndexedPrimitiveUP 8
