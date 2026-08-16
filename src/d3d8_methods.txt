@@ -65,3 +65,5 @@
 64 ValidateDevice 1
 65 GetInfo 3
 66 SetPaletteEntries 2
+67 GetPaletteEntries 2
+68 SetCurrentTexturePalette 1
