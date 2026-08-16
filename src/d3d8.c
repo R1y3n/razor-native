@@ -6,3 +6,4 @@
  */
 #define _GNU_SOURCE
 #include "shim.h"
+#include <SDL2/SDL.h>
