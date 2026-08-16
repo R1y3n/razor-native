@@ -44,3 +44,5 @@
 43 GetMaterial 1
 44 SetLight 2
 45 GetLight 2
+46 LightEnable 2
+47 GetLightEnable 2
