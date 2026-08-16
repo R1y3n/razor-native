@@ -49,3 +49,5 @@
 48 SetClipPlane 2
 49 GetClipPlane 2
 50 SetRenderState 2
+51 GetRenderState 2
+52 BeginStateBlock 0
