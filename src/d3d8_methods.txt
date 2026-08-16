@@ -74,3 +74,4 @@
 73 DrawIndexedPrimitiveUP 8
 74 ProcessVertices 5
 75 CreateVertexShader 4
+76 SetVertexShader 1
