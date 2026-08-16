@@ -52,3 +52,4 @@
 51 GetRenderState 2
 52 BeginStateBlock 0
 53 EndStateBlock 1
+54 ApplyStateBlock 1
