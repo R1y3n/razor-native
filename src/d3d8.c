@@ -4,3 +4,5 @@
  * stubs, while the methods the game actually uses are implemented here.
  * Rendering backend: OpenGL through SDL.
  */
+#define _GNU_SOURCE
+#include "shim.h"
