@@ -56,3 +56,4 @@
 55 CaptureStateBlock 1
 56 DeleteStateBlock 1
 57 CreateStateBlock 2
+58 SetClipStatus 1
