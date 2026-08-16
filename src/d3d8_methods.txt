@@ -78,3 +78,4 @@
 77 GetVertexShader 1
 78 DeleteVertexShader 1
 79 SetVertexShaderConstant 3
+80 GetVertexShaderConstant 3
