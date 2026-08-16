@@ -19,3 +19,4 @@
 18 SetGammaRamp 2
 19 GetGammaRamp 1
 20 CreateTexture 7
+21 CreateVolumeTexture 8
