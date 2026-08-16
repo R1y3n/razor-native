@@ -91,3 +91,5 @@
 90 DeletePixelShader 1
 91 SetPixelShaderConstant 3
 92 GetPixelShaderConstant 3
+93 GetPixelShaderFunction 3
+94 DrawRectPatch 3
