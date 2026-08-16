@@ -27,3 +27,4 @@
 26 CreateDepthStencilSurface 5
 27 CreateImageSurface 4
 28 CopyRects 5
+29 UpdateTexture 2
