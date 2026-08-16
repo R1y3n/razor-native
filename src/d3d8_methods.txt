@@ -93,3 +93,4 @@
 92 GetPixelShaderConstant 3
 93 GetPixelShaderFunction 3
 94 DrawRectPatch 3
+95 DrawTriPatch 3
