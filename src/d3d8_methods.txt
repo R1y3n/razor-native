@@ -42,3 +42,4 @@
 41 GetViewport 1
 42 SetMaterial 1
 43 GetMaterial 1
+44 SetLight 2
