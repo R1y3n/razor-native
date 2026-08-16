@@ -30,3 +30,4 @@
 29 UpdateTexture 2
 30 GetFrontBuffer 1
 31 SetRenderTarget 2
+32 GetRenderTarget 1
