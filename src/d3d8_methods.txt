@@ -16,3 +16,4 @@
 15 Present 4
 16 GetBackBuffer 3
 17 GetRasterStatus 1
+18 SetGammaRamp 2
