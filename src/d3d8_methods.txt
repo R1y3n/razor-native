@@ -43,3 +43,4 @@
 42 SetMaterial 1
 43 GetMaterial 1
 44 SetLight 2
+45 GetLight 2
