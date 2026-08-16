@@ -37,3 +37,4 @@
 36 Clear 6
 37 SetTransform 2
 38 GetTransform 2
+39 MultiplyTransform 2
