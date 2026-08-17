@@ -9,3 +9,4 @@
 #include <SDL2/SDL.h>
 #include <SDL2/SDL_opengl.h>
 #include "d3d8_vtable.inc"
+
