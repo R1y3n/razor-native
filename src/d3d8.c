@@ -36,3 +36,5 @@ typedef struct {
     float mat_diffuse[4], mat_ambient[4], mat_specular[4], mat_emissive[4];
     float mat_power;
     int vp_logo;
+} dev_obj;
+
