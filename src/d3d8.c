@@ -12,3 +12,4 @@
 
 typedef struct {
     DWORD type;
+    float diffuse[4], specular[4], ambient[4];
