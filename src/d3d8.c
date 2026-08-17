@@ -24,3 +24,4 @@ typedef struct {
     SDL_Window *window;
     SDL_GLContext gl;
     int width, height;
+    DWORD fvf;
