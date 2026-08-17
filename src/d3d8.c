@@ -27,3 +27,4 @@ typedef struct {
     DWORD fvf;
     void *cur_texture[8];
     DWORD render_states[256];
+    DWORD stage_state[8][32];
