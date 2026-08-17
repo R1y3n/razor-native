@@ -18,3 +18,4 @@ typedef struct {
 } light8;
 
 typedef struct {
+    void **vtbl;
