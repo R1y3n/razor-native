@@ -22,3 +22,4 @@ typedef struct {
     int ref;
     void *d3d;
     SDL_Window *window;
+    SDL_GLContext gl;
