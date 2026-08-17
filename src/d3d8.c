@@ -33,3 +33,4 @@ typedef struct {
     light8 lights[8];
     int light_on[8];
     float ambient[4];
+    float mat_diffuse[4], mat_ambient[4], mat_specular[4], mat_emissive[4];
