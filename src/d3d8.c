@@ -25,3 +25,5 @@ typedef struct {
     SDL_GLContext gl;
     int width, height;
     DWORD fvf;
+    void *cur_texture[8];
+    DWORD render_states[256];
