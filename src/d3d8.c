@@ -38,3 +38,4 @@ typedef struct {
     int vp_logo;
 } dev_obj;
 
+/* Texture and surface objects.  Both expose small COM vtables with the exact
