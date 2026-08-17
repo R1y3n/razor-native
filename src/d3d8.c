@@ -31,3 +31,5 @@ typedef struct {
     float world[16], view[16], proj[16]; /* D3D row-major matrices */
     float texmat[8][16];
     light8 lights[8];
+    int light_on[8];
+    float ambient[4];
