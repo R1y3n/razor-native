@@ -10,3 +10,5 @@
 #include <SDL2/SDL_opengl.h>
 #include "d3d8_vtable.inc"
 
+typedef struct {
+    DWORD type;
