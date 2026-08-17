@@ -23,3 +23,4 @@ typedef struct {
     void *d3d;
     SDL_Window *window;
     SDL_GLContext gl;
+    int width, height;
