@@ -17,3 +17,4 @@ typedef struct {
     float range, falloff, att0, att1, att2, theta, phi;
 } light8;
 
+typedef struct {
