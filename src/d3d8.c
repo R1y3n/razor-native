@@ -30,3 +30,4 @@ typedef struct {
     DWORD stage_state[8][32];
     float world[16], view[16], proj[16]; /* D3D row-major matrices */
     float texmat[8][16];
+    light8 lights[8];
