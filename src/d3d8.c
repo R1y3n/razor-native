@@ -15,3 +15,5 @@ typedef struct {
     float diffuse[4], specular[4], ambient[4];
     float position[3], direction[3];
     float range, falloff, att0, att1, att2, theta, phi;
+} light8;
+
