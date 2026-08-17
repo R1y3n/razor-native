@@ -20,3 +20,5 @@ typedef struct {
 typedef struct {
     void **vtbl;
     int ref;
+    void *d3d;
+    SDL_Window *window;
