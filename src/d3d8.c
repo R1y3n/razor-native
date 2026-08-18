@@ -69,3 +69,4 @@ static LONG com_generic_stub(int idx, int nargs, ...)
     const char *name = (idx >= 0 && idx < count) ? names[idx] : "unknown";
     LOG("d3d8", "%s method %d (%s)", g_com_kind, idx, name);
     (void)nargs;
+    SHIM_LEAVE();
