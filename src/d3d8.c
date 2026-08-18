@@ -87,3 +87,4 @@ static LONG WINAPI d3d_get_display_mode(d3d_obj *me, DWORD adapter, void *mode)
 {
     SHIM_ENTER();
     if (mode) {
+        DWORD *m = mode;
