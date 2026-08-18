@@ -82,3 +82,4 @@ static LONG WINAPI d3d_query_interface(d3d_obj *me, void *iid, void **out)
 }
 static DWORD WINAPI d3d_addref(d3d_obj *me) { return ++me->ref; }
 static DWORD WINAPI d3d_release(d3d_obj *me) { return --me->ref; }
+static DWORD WINAPI d3d_get_adapter_count(d3d_obj *me) { return 1; }
