@@ -46,3 +46,5 @@ typedef struct {
     dev_obj *dev;
     GLuint gltex;
     DWORD width, height;
+    DWORD format;
+    DWORD levels;
