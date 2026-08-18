@@ -81,3 +81,4 @@ static LONG WINAPI d3d_query_interface(d3d_obj *me, void *iid, void **out)
     SHIM_ENTER(); if (out) *out = me; SHIM_LEAVE(); return 0;
 }
 static DWORD WINAPI d3d_addref(d3d_obj *me) { return ++me->ref; }
+static DWORD WINAPI d3d_release(d3d_obj *me) { return --me->ref; }
