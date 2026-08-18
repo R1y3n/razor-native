@@ -45,3 +45,4 @@ typedef struct {
     int ref;
     dev_obj *dev;
     GLuint gltex;
+    DWORD width, height;
