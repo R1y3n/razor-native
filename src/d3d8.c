@@ -48,3 +48,4 @@ typedef struct {
     DWORD width, height;
     DWORD format;
     DWORD levels;
+    DWORD pitch;
