@@ -114,3 +114,4 @@ static LONG WINAPI d3d_enum_adapter_modes(d3d_obj *me, DWORD adapter, DWORD inde
 static void fill_caps8(unsigned char *c)
 {
     memset(c, 0, 212);
+    *(DWORD *)(c + 0)   = 1;            /* DeviceType = D3DDEVTYPE_HAL */
