@@ -52,3 +52,5 @@ typedef struct {
     void *bits;
 } tex_obj;
 
+typedef struct {
+    void **vtbl;
