@@ -98,3 +98,4 @@ static DWORD WINAPI d3d_get_adapter_mode_count(d3d_obj *me, DWORD adapter)
     SHIM_ENTER(); SHIM_LEAVE(); return adapter == 0 ? 1 : 0;
 }
 static LONG WINAPI d3d_enum_adapter_modes(d3d_obj *me, DWORD adapter, DWORD index, void *mode)
+{
