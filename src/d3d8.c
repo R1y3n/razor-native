@@ -103,3 +103,4 @@ static LONG WINAPI d3d_enum_adapter_modes(d3d_obj *me, DWORD adapter, DWORD inde
     if (adapter == 0 && index == 0 && mode) {
         DWORD *m = mode;
         m[0] = 640; m[1] = 480; m[2] = 60; m[3] = 22;
+    }
