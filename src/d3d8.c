@@ -66,3 +66,4 @@ static LONG com_generic_stub(int idx, int nargs, ...)
     int is_dev = (g_com_kind[1] == 'e');
     const char *const *names = is_dev ? dev8_names : d3d8_names;
     int count = is_dev ? DEV8_VTABLE_SIZE : D3D8_VTABLE_SIZE;
+    const char *name = (idx >= 0 && idx < count) ? names[idx] : "unknown";
