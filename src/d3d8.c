@@ -56,3 +56,4 @@ typedef struct {
     void **vtbl;
     int ref;
     tex_obj *tex;
+} surf_obj;
