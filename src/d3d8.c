@@ -57,3 +57,5 @@ typedef struct {
     int ref;
     tex_obj *tex;
 } surf_obj;
+
+static const char *g_com_kind = "d3d8";
