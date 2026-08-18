@@ -44,3 +44,4 @@ typedef struct {
     void **vtbl;
     int ref;
     dev_obj *dev;
+    GLuint gltex;
