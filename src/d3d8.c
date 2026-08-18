@@ -88,3 +88,5 @@ static LONG WINAPI d3d_get_display_mode(d3d_obj *me, DWORD adapter, void *mode)
     SHIM_ENTER();
     if (mode) {
         DWORD *m = mode;
+        /* D3DDISPLAYMODE: Width, Height, RefreshRate, Format. */
+        m[0] = 640; m[1] = 480; m[2] = 60; m[3] = 22; /* X8R8G8B8 */
