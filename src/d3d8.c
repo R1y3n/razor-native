@@ -59,3 +59,4 @@ typedef struct {
 } surf_obj;
 
 static const char *g_com_kind = "d3d8";
+
