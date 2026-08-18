@@ -115,3 +115,5 @@ static void fill_caps8(unsigned char *c)
 {
     memset(c, 0, 212);
     *(DWORD *)(c + 0)   = 1;            /* DeviceType = D3DDEVTYPE_HAL */
+    *(DWORD *)(c + 4)   = 0;            /* AdapterOrdinal */
+    *(DWORD *)(c + 8)   = 0x00000000;   /* Caps */
