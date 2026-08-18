@@ -117,3 +117,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 0)   = 1;            /* DeviceType = D3DDEVTYPE_HAL */
     *(DWORD *)(c + 4)   = 0;            /* AdapterOrdinal */
     *(DWORD *)(c + 8)   = 0x00000000;   /* Caps */
+    *(DWORD *)(c + 12)  = 0x200a0000;   /* Caps2 */
