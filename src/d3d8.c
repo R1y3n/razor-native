@@ -51,3 +51,4 @@ typedef struct {
     DWORD pitch;
     void *bits;
 } tex_obj;
+
