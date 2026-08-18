@@ -75,3 +75,4 @@ static LONG com_generic_stub(int idx, int nargs, ...)
 
 /* ---------------- D3D8 object ---------------- */
 typedef struct { void **vtbl; int ref; } d3d_obj;
+
