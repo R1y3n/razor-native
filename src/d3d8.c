@@ -108,3 +108,4 @@ static LONG WINAPI d3d_enum_adapter_modes(d3d_obj *me, DWORD adapter, DWORD inde
     return (adapter == 0 && index == 0) ? 0 : -1;
 }
 /* Fill a D3DCAPS8 with the same capability set Wine/wined3d reports on this
+ * machine.  The game inspects MaxTextureBlendStages / MaxSimultaneousTextures
