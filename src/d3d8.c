@@ -49,3 +49,4 @@ typedef struct {
     DWORD format;
     DWORD levels;
     DWORD pitch;
+    void *bits;
