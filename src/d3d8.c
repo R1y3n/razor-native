@@ -54,3 +54,4 @@ typedef struct {
 
 typedef struct {
     void **vtbl;
+    int ref;
