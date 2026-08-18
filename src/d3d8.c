@@ -62,3 +62,5 @@ static const char *g_com_kind = "d3d8";
 
 static LONG com_generic_stub(int idx, int nargs, ...)
 {
+    SHIM_ENTER();
+    int is_dev = (g_com_kind[1] == 'e');
