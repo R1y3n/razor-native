@@ -106,3 +106,4 @@ static LONG WINAPI d3d_enum_adapter_modes(d3d_obj *me, DWORD adapter, DWORD inde
     }
     SHIM_LEAVE();
     return (adapter == 0 && index == 0) ? 0 : -1;
+}
