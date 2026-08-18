@@ -41,3 +41,5 @@ typedef struct {
 /* Texture and surface objects.  Both expose small COM vtables with the exact
  * stdcall arities of IDirect3DTexture8 / IDirect3DSurface8. */
 typedef struct {
+    void **vtbl;
+    int ref;
