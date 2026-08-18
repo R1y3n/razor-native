@@ -71,3 +71,4 @@ static LONG com_generic_stub(int idx, int nargs, ...)
     (void)nargs;
     SHIM_LEAVE();
     return 0;
+}
