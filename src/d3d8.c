@@ -50,3 +50,4 @@ typedef struct {
     DWORD levels;
     DWORD pitch;
     void *bits;
+} tex_obj;
