@@ -70,3 +70,4 @@ static LONG com_generic_stub(int idx, int nargs, ...)
     LOG("d3d8", "%s method %d (%s)", g_com_kind, idx, name);
     (void)nargs;
     SHIM_LEAVE();
+    return 0;
