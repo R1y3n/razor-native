@@ -109,3 +109,5 @@ static LONG WINAPI d3d_enum_adapter_modes(d3d_obj *me, DWORD adapter, DWORD inde
 }
 /* Fill a D3DCAPS8 with the same capability set Wine/wined3d reports on this
  * machine.  The game inspects MaxTextureBlendStages / MaxSimultaneousTextures
+ * and GetAvailableTextureMem to decide whether to load textures at all, so a
+ * zeroed caps struct makes it silently fall back to an untextured renderer. */
