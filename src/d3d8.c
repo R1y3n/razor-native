@@ -113,3 +113,4 @@ static LONG WINAPI d3d_enum_adapter_modes(d3d_obj *me, DWORD adapter, DWORD inde
  * zeroed caps struct makes it silently fall back to an untextured renderer. */
 static void fill_caps8(unsigned char *c)
 {
+    memset(c, 0, 212);
