@@ -77,3 +77,4 @@ static LONG com_generic_stub(int idx, int nargs, ...)
 typedef struct { void **vtbl; int ref; } d3d_obj;
 
 static LONG WINAPI d3d_query_interface(d3d_obj *me, void *iid, void **out)
+{
