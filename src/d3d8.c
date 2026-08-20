@@ -138,3 +138,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 84)  = 0x0000001f;   /* LineCaps */
     *(DWORD *)(c + 88)  = 16384;        /* MaxTextureWidth */
     *(DWORD *)(c + 92)  = 16384;        /* MaxTextureHeight */
+    *(DWORD *)(c + 96)  = 2048;         /* MaxVolumeExtent */
