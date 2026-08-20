@@ -151,3 +151,5 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 136) = 0x000000ff;   /* StencilCaps */
     *(DWORD *)(c + 140) = 0x00100008;   /* FVFCaps */
     *(DWORD *)(c + 144) = 0x03feffff;   /* TextureOpCaps */
+    *(DWORD *)(c + 148) = 8;            /* MaxTextureBlendStages */
+    *(DWORD *)(c + 152) = 8;            /* MaxSimultaneousTextures */
