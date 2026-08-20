@@ -166,3 +166,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 196) = 0xfffe0101;   /* VertexShaderVersion 1.1 */
     *(DWORD *)(c + 200) = 256;          /* MaxVertexShaderConst */
     *(DWORD *)(c + 204) = 0xffff0104;   /* PixelShaderVersion 1.4 */
+    *(float  *)(c + 208) = 1.0f;        /* MaxPixelShaderValue */
