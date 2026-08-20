@@ -153,3 +153,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 144) = 0x03feffff;   /* TextureOpCaps */
     *(DWORD *)(c + 148) = 8;            /* MaxTextureBlendStages */
     *(DWORD *)(c + 152) = 8;            /* MaxSimultaneousTextures */
+    *(DWORD *)(c + 156) = 0x0000003b;   /* VertexProcessingCaps */
