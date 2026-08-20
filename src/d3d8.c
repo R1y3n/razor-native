@@ -136,3 +136,5 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 76)  = 0x0000003f;   /* TextureAddressCaps */
     *(DWORD *)(c + 80)  = 0x0000003f;   /* VolumeTextureAddressCaps */
     *(DWORD *)(c + 84)  = 0x0000001f;   /* LineCaps */
+    *(DWORD *)(c + 88)  = 16384;        /* MaxTextureWidth */
+    *(DWORD *)(c + 92)  = 16384;        /* MaxTextureHeight */
