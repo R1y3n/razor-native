@@ -150,3 +150,4 @@ static void fill_caps8(unsigned char *c)
     *(float  *)(c + 132) =  0.0f;       /* ExtentsAdjust */
     *(DWORD *)(c + 136) = 0x000000ff;   /* StencilCaps */
     *(DWORD *)(c + 140) = 0x00100008;   /* FVFCaps */
+    *(DWORD *)(c + 144) = 0x03feffff;   /* TextureOpCaps */
