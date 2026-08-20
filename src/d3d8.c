@@ -191,3 +191,4 @@ static LONG WINAPI d3d_get_adapter_identifier(d3d_obj *me, DWORD adapter,
         *(DWORD *)(p + 1032) = 0x8086;     /* VendorId */
         *(DWORD *)(p + 1036) = 0x0166;     /* DeviceId */
         *(DWORD *)(p + 1040) = 0;          /* SubSysId */
+        *(DWORD *)(p + 1044) = 0;          /* Revision */
