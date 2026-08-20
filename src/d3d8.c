@@ -171,3 +171,4 @@ static void fill_caps8(unsigned char *c)
 
 static LONG WINAPI d3d_get_device_caps(d3d_obj *me, DWORD adapter, DWORD type, void *caps)
 {
+    SHIM_ENTER();
