@@ -187,3 +187,4 @@ static LONG WINAPI d3d_get_adapter_identifier(d3d_obj *me, DWORD adapter,
         strncpy((char *)p, "igdumdim32.dll", 511);
         strncpy((char *)p + 512, "Intel(R) HD Graphics 4000", 511);
         *(DWORD *)(p + 1024) = 0;          /* DriverVersionLowPart */
+        *(DWORD *)(p + 1028) = 0;          /* DriverVersionHighPart */
