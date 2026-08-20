@@ -123,3 +123,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 24)  = 0x00000003;   /* CursorCaps */
     *(DWORD *)(c + 28)  = 0x0019aff1;   /* DevCaps */
     *(DWORD *)(c + 32)  = 0x00000ff2;   /* PrimitiveMiscCaps */
+    *(DWORD *)(c + 36)  = 0x00336199;   /* RasterCaps */
