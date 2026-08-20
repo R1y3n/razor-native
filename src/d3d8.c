@@ -161,3 +161,4 @@ static void fill_caps8(unsigned char *c)
     *(float  *)(c + 176) = 255.0f;      /* MaxPointSize */
     *(DWORD *)(c + 180) = 0x00555555;   /* MaxPrimitiveCount */
     *(DWORD *)(c + 184) = 0x00ffffff;   /* MaxVertexIndex */
+    *(DWORD *)(c + 188) = 16;           /* MaxStreams */
