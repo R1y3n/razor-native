@@ -128,3 +128,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 44)  = 0x00001fff;   /* SrcBlendCaps */
     *(DWORD *)(c + 48)  = 0x000007ff;   /* DestBlendCaps */
     *(DWORD *)(c + 52)  = 0x000000ff;   /* AlphaCmpCaps */
+    *(DWORD *)(c + 56)  = 0x000c528a;   /* ShadeCaps */
