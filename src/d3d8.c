@@ -175,3 +175,4 @@ static LONG WINAPI d3d_get_device_caps(d3d_obj *me, DWORD adapter, DWORD type, v
     if (caps) fill_caps8(caps);
     LOG("d3d8", "GetDeviceCaps adapter=%u type=%u", adapter, type);
     SHIM_LEAVE(); return 0;
+}
