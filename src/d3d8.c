@@ -180,3 +180,4 @@ static LONG WINAPI d3d_get_device_caps(d3d_obj *me, DWORD adapter, DWORD type, v
 static LONG WINAPI d3d_get_adapter_identifier(d3d_obj *me, DWORD adapter,
                                               DWORD flags, void *id)
 {
+    SHIM_ENTER();
