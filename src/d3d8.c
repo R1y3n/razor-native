@@ -143,3 +143,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 104) = 16384;        /* MaxTextureAspectRatio */
     *(DWORD *)(c + 108) = 16;           /* MaxAnisotropy */
     *(float  *)(c + 112) = 1.0e10f;     /* MaxVertexW */
+    *(float  *)(c + 116) = -32768.0f;   /* GuardBandLeft */
