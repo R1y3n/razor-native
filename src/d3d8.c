@@ -157,3 +157,5 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 160) = 8;            /* MaxActiveLights */
     *(DWORD *)(c + 164) = 8;            /* MaxUserClipPlanes */
     *(DWORD *)(c + 168) = 4;            /* MaxVertexBlendMatrices */
+    *(DWORD *)(c + 172) = 0;            /* MaxVertexBlendMatrixIndex */
+    *(float  *)(c + 176) = 255.0f;      /* MaxPointSize */
