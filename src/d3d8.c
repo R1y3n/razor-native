@@ -183,3 +183,5 @@ static LONG WINAPI d3d_get_adapter_identifier(d3d_obj *me, DWORD adapter,
     SHIM_ENTER();
     if (id) {
         unsigned char *p = id;
+        memset(p, 0, 1068); /* sizeof(D3DADAPTER_IDENTIFIER8) */
+        strncpy((char *)p, "igdumdim32.dll", 511);
