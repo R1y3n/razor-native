@@ -195,3 +195,4 @@ static LONG WINAPI d3d_get_adapter_identifier(d3d_obj *me, DWORD adapter,
         *(DWORD *)(p + 1064) = 0;          /* WHQLLevel */
     }
     LOG("d3d8", "GetAdapterIdentifier adapter=%u flags=%u", adapter, flags);
+    SHIM_LEAVE(); return 0;
