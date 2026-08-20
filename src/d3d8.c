@@ -129,3 +129,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 48)  = 0x000007ff;   /* DestBlendCaps */
     *(DWORD *)(c + 52)  = 0x000000ff;   /* AlphaCmpCaps */
     *(DWORD *)(c + 56)  = 0x000c528a;   /* ShadeCaps */
+    *(DWORD *)(c + 60)  = 0x0001ec85;   /* TextureCaps */
