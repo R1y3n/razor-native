@@ -148,3 +148,4 @@ static void fill_caps8(unsigned char *c)
     *(float  *)(c + 124) =  32768.0f;   /* GuardBandRight */
     *(float  *)(c + 128) =  32768.0f;   /* GuardBandBottom */
     *(float  *)(c + 132) =  0.0f;       /* ExtentsAdjust */
+    *(DWORD *)(c + 136) = 0x000000ff;   /* StencilCaps */
