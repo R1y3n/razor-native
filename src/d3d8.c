@@ -132,3 +132,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 60)  = 0x0001ec85;   /* TextureCaps */
     *(DWORD *)(c + 64)  = 0x07030700;   /* TextureFilterCaps */
     *(DWORD *)(c + 68)  = 0x07030700;   /* CubeTextureFilterCaps */
+    *(DWORD *)(c + 72)  = 0x03030300;   /* VolumeTextureFilterCaps */
