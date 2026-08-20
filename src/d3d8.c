@@ -182,3 +182,4 @@ static LONG WINAPI d3d_get_adapter_identifier(d3d_obj *me, DWORD adapter,
 {
     SHIM_ENTER();
     if (id) {
+        unsigned char *p = id;
