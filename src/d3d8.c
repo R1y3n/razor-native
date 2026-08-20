@@ -155,3 +155,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 152) = 8;            /* MaxSimultaneousTextures */
     *(DWORD *)(c + 156) = 0x0000003b;   /* VertexProcessingCaps */
     *(DWORD *)(c + 160) = 8;            /* MaxActiveLights */
+    *(DWORD *)(c + 164) = 8;            /* MaxUserClipPlanes */
