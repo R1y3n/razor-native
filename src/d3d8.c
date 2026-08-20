@@ -188,3 +188,5 @@ static LONG WINAPI d3d_get_adapter_identifier(d3d_obj *me, DWORD adapter,
         strncpy((char *)p + 512, "Intel(R) HD Graphics 4000", 511);
         *(DWORD *)(p + 1024) = 0;          /* DriverVersionLowPart */
         *(DWORD *)(p + 1028) = 0;          /* DriverVersionHighPart */
+        *(DWORD *)(p + 1032) = 0x8086;     /* VendorId */
+        *(DWORD *)(p + 1036) = 0x0166;     /* DeviceId */
