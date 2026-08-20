@@ -145,3 +145,4 @@ static void fill_caps8(unsigned char *c)
     *(float  *)(c + 112) = 1.0e10f;     /* MaxVertexW */
     *(float  *)(c + 116) = -32768.0f;   /* GuardBandLeft */
     *(float  *)(c + 120) = -32768.0f;   /* GuardBandTop */
+    *(float  *)(c + 124) =  32768.0f;   /* GuardBandRight */
