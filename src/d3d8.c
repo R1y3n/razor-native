@@ -124,3 +124,4 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 28)  = 0x0019aff1;   /* DevCaps */
     *(DWORD *)(c + 32)  = 0x00000ff2;   /* PrimitiveMiscCaps */
     *(DWORD *)(c + 36)  = 0x00336199;   /* RasterCaps */
+    *(DWORD *)(c + 40)  = 0x000000ff;   /* ZCmpCaps */
