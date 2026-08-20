@@ -162,3 +162,5 @@ static void fill_caps8(unsigned char *c)
     *(DWORD *)(c + 180) = 0x00555555;   /* MaxPrimitiveCount */
     *(DWORD *)(c + 184) = 0x00ffffff;   /* MaxVertexIndex */
     *(DWORD *)(c + 188) = 16;           /* MaxStreams */
+    *(DWORD *)(c + 192) = 1024;         /* MaxStreamStride */
+    *(DWORD *)(c + 196) = 0xfffe0101;   /* VertexShaderVersion 1.1 */
