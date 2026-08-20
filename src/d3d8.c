@@ -198,3 +198,4 @@ static LONG WINAPI d3d_get_adapter_identifier(d3d_obj *me, DWORD adapter,
     SHIM_LEAVE(); return 0;
 }
 
+static void *WINAPI d3d_get_adapter_monitor(d3d_obj *me, DWORD adapter)
