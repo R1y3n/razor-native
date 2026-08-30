@@ -239,3 +239,4 @@ static DWORD WINAPI dev_get_available_texture_mem(dev_obj *me)
 static LONG WINAPI dev_get_device_caps(dev_obj *me, void *caps)
 {
     SHIM_ENTER(); if (caps) fill_caps8(caps); SHIM_LEAVE(); return 0;
+}
