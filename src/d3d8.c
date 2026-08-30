@@ -249,3 +249,4 @@ static LONG WINAPI dev_get_texture(dev_obj *me, DWORD stage, void **out)
 static LONG WINAPI dev_get_texture_stage_state(dev_obj *me, DWORD stage, DWORD type,
                                                DWORD *value)
 {
+    SHIM_ENTER();
