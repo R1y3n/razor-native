@@ -230,3 +230,5 @@ static LONG WINAPI dev_get_display_mode(dev_obj *me, void *mode)
 }
 /* Wine reports 0x60000000 bytes of available texture memory on this machine.
  * A zero here makes the game think it cannot afford any texture and skip
+ * CreateTexture/LockRect entirely. */
+static DWORD WINAPI dev_get_available_texture_mem(dev_obj *me)
