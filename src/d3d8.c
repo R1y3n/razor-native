@@ -232,3 +232,4 @@ static LONG WINAPI dev_get_display_mode(dev_obj *me, void *mode)
  * A zero here makes the game think it cannot afford any texture and skip
  * CreateTexture/LockRect entirely. */
 static DWORD WINAPI dev_get_available_texture_mem(dev_obj *me)
+{
