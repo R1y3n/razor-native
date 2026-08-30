@@ -237,3 +237,4 @@ static DWORD WINAPI dev_get_available_texture_mem(dev_obj *me)
     return 0x60000000;
 }
 static LONG WINAPI dev_get_device_caps(dev_obj *me, void *caps)
+{
