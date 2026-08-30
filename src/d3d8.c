@@ -254,3 +254,4 @@ static LONG WINAPI dev_get_texture_stage_state(dev_obj *me, DWORD stage, DWORD t
     SHIM_LEAVE(); return 0;
 }
 static GLenum tex_wrap(DWORD a)
+{
