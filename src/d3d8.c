@@ -304,3 +304,5 @@ static LONG WINAPI dev_set_texture_stage_state(dev_obj *me, DWORD stage, DWORD t
 
 static int stage_active(const dev_obj *me, int i)
 {
+    if (i >= 8) return 0;
+    DWORD op = me->stage_state[i][1]; /* D3DTSS_COLOROP */
