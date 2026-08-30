@@ -308,3 +308,4 @@ static int stage_active(const dev_obj *me, int i)
     DWORD op = me->stage_state[i][1]; /* D3DTSS_COLOROP */
     if (op == D3DTOP_DISABLE_D8) return 0;
     /* D3D's default is SELECTARG1 on stage 0 and DISABLE on stages 1-7. */
+    if (i != 0 && op == 0) return 0;
