@@ -267,3 +267,5 @@ static void apply_tex_params(dev_obj *me, DWORD stage)
     DWORD *st = me->stage_state[stage];
     glActiveTexture(GL_TEXTURE0 + stage);
     if (t) glBindTexture(GL_TEXTURE_2D, t->gltex);
+    if (t) {
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S,
