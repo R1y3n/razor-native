@@ -208,3 +208,4 @@ static LONG WINAPI d3d_check_device(void *me, DWORD a, DWORD b, DWORD c, DWORD d
     return 0; /* S_OK */
 }
 static LONG WINAPI d3d_check_format(void *me, DWORD a, DWORD b, DWORD c, DWORD d,
+                                    DWORD e, DWORD f)
