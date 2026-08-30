@@ -281,3 +281,4 @@ static void apply_tex_params(dev_obj *me, DWORD stage)
 }
 static LONG WINAPI dev_set_texture_stage_state(dev_obj *me, DWORD stage, DWORD type,
                                                DWORD value)
+{
