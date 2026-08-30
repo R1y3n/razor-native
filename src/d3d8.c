@@ -316,3 +316,4 @@ static int stage_uses_texture(const dev_obj *me, int i)
 {
     const DWORD *st = me->stage_state[i];
     DWORD op = st[1], a1 = st[2], a2 = st[3];
+    if (!stage_active(me, i)) return 0;
