@@ -262,3 +262,5 @@ static GLenum tex_wrap(DWORD a)
 }
 static void apply_tex_params(dev_obj *me, DWORD stage)
 {
+    if (!me->gl || stage >= 8 || getenv("RAZOR_SHIM_TEX_PARAMS_OFF")) return;
+    tex_obj *t = (tex_obj *)me->cur_texture[stage];
