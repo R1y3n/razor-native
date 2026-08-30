@@ -291,3 +291,4 @@ static LONG WINAPI dev_set_texture_stage_state(dev_obj *me, DWORD stage, DWORD t
     }
     SHIM_LEAVE(); return 0;
 }
+/* D3D8 texture-stage constants (d3d8types.h). */
