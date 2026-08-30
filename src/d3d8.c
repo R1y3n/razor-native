@@ -202,3 +202,4 @@ static void *WINAPI d3d_get_adapter_monitor(d3d_obj *me, DWORD adapter)
 {
     SHIM_ENTER(); SHIM_LEAVE();
     return (void *)(uintptr_t)1;
+}
