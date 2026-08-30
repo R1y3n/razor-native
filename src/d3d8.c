@@ -261,3 +261,4 @@ static GLenum tex_wrap(DWORD a)
     return GL_REPEAT;
 }
 static void apply_tex_params(dev_obj *me, DWORD stage)
+{
