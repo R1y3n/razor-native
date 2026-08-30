@@ -246,3 +246,5 @@ static LONG WINAPI dev_get_texture(dev_obj *me, DWORD stage, void **out)
     if (out) *out = (stage < 8) ? me->cur_texture[stage] : NULL;
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI dev_get_texture_stage_state(dev_obj *me, DWORD stage, DWORD type,
+                                               DWORD *value)
