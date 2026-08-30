@@ -220,3 +220,5 @@ static void *d3d_vtable[16];
 /* ---------------- device ---------------- */
 static LONG WINAPI dev_query_interface(dev_obj *me, void *iid, void **out)
 {
+    SHIM_ENTER(); if (out) *out = me; SHIM_LEAVE(); return 0;
+}
