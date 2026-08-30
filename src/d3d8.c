@@ -317,3 +317,4 @@ static int stage_uses_texture(const dev_obj *me, int i)
     const DWORD *st = me->stage_state[i];
     DWORD op = st[1], a1 = st[2], a2 = st[3];
     if (!stage_active(me, i)) return 0;
+    if (op == D3DTOP_SELECTARG1_D8) return a1 == D3DTA_TEXTURE_D8;
