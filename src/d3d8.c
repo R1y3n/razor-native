@@ -233,3 +233,4 @@ static LONG WINAPI dev_get_display_mode(dev_obj *me, void *mode)
  * CreateTexture/LockRect entirely. */
 static DWORD WINAPI dev_get_available_texture_mem(dev_obj *me)
 {
+    SHIM_ENTER(); SHIM_LEAVE();
