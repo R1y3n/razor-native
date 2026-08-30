@@ -213,3 +213,4 @@ static LONG WINAPI d3d_check_format(void *me, DWORD a, DWORD b, DWORD c, DWORD d
     return 0;
 }
 static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWND hwnd,
+                                     DWORD behavior, void *pp, void **out);
