@@ -227,3 +227,4 @@ static DWORD WINAPI dev_release(dev_obj *me) { return --me->ref; }
 static LONG WINAPI dev_get_display_mode(dev_obj *me, void *mode)
 {
     return d3d_get_display_mode(NULL, 0, mode);
+}
