@@ -218,3 +218,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
 static void *d3d_vtable[16];
 
 /* ---------------- device ---------------- */
+static LONG WINAPI dev_query_interface(dev_obj *me, void *iid, void **out)
