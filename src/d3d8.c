@@ -274,3 +274,4 @@ static void apply_tex_params(dev_obj *me, DWORD stage)
                         tex_wrap(st[14] ? st[14] : 1));
         /* Only level 0 is uploaded; mipmap filters would make the texture
          * incomplete and render it black. */
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER,
