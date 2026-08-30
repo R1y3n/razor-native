@@ -313,3 +313,4 @@ static int stage_active(const dev_obj *me, int i)
 }
 
 static int stage_uses_texture(const dev_obj *me, int i)
+{
