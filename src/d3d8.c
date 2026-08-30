@@ -311,3 +311,4 @@ static int stage_active(const dev_obj *me, int i)
     if (i != 0 && op == 0) return 0;
     return 1;
 }
+
