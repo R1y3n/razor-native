@@ -285,3 +285,4 @@ static LONG WINAPI dev_set_texture_stage_state(dev_obj *me, DWORD stage, DWORD t
     SHIM_ENTER();
     if (getenv("RAZOR_SHIM_TEX_LOG") || type == 11 || type == 24)
         LOG("d3d8", "SetTextureStageState stage=%u type=%u value=%#x", stage, type, value);
+    if (stage < 8 && type < 32) {
