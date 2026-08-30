@@ -290,3 +290,4 @@ static LONG WINAPI dev_set_texture_stage_state(dev_obj *me, DWORD stage, DWORD t
         if (type == 13 || type == 14 || type == 16) apply_tex_params(me, stage);
     }
     SHIM_LEAVE(); return 0;
+}
