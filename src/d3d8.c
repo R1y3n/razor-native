@@ -293,3 +293,5 @@ static LONG WINAPI dev_set_texture_stage_state(dev_obj *me, DWORD stage, DWORD t
 }
 /* D3D8 texture-stage constants (d3d8types.h). */
 #define D3DTOP_DISABLE_D8        1
+#define D3DTOP_SELECTARG1_D8     2
+#define D3DTOP_SELECTARG2_D8     3
