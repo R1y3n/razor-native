@@ -256,3 +256,5 @@ static LONG WINAPI dev_get_texture_stage_state(dev_obj *me, DWORD stage, DWORD t
 static GLenum tex_wrap(DWORD a)
 {
     if (a == 2) return GL_CLAMP_TO_EDGE;
+    if (a == 3) return GL_MIRRORED_REPEAT;
+    if (a == 4) return GL_CLAMP_TO_BORDER;
