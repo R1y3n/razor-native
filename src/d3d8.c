@@ -271,3 +271,4 @@ static void apply_tex_params(dev_obj *me, DWORD stage)
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S,
                         tex_wrap(st[13] ? st[13] : 1));
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T,
+                        tex_wrap(st[14] ? st[14] : 1));
