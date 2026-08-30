@@ -206,3 +206,4 @@ static void *WINAPI d3d_get_adapter_monitor(d3d_obj *me, DWORD adapter)
 static LONG WINAPI d3d_check_device(void *me, DWORD a, DWORD b, DWORD c, DWORD d, DWORD e)
 {
     return 0; /* S_OK */
+}
