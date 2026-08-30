@@ -301,3 +301,4 @@ static LONG WINAPI dev_set_texture_stage_state(dev_obj *me, DWORD stage, DWORD t
 #define D3DTOP_ADD_D8            7
 #define D3DTA_CURRENT_D8         1
 #define D3DTA_TEXTURE_D8         2
+
