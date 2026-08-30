@@ -253,3 +253,4 @@ static LONG WINAPI dev_get_texture_stage_state(dev_obj *me, DWORD stage, DWORD t
     if (value) *value = (stage < 8 && type < 32) ? me->stage_state[stage][type] : 0;
     SHIM_LEAVE(); return 0;
 }
+static GLenum tex_wrap(DWORD a)
