@@ -223,3 +223,4 @@ static LONG WINAPI dev_query_interface(dev_obj *me, void *iid, void **out)
     SHIM_ENTER(); if (out) *out = me; SHIM_LEAVE(); return 0;
 }
 static DWORD WINAPI dev_addref(dev_obj *me) { return ++me->ref; }
+static DWORD WINAPI dev_release(dev_obj *me) { return --me->ref; }
