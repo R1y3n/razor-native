@@ -224,3 +224,4 @@ static LONG WINAPI dev_query_interface(dev_obj *me, void *iid, void **out)
 }
 static DWORD WINAPI dev_addref(dev_obj *me) { return ++me->ref; }
 static DWORD WINAPI dev_release(dev_obj *me) { return --me->ref; }
+static LONG WINAPI dev_get_display_mode(dev_obj *me, void *mode)
