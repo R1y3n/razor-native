@@ -427,3 +427,4 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
            made small-viewport geometry (the rotating logo) disappear. */
         glClearDepth(1.0f);
         (void)z;
+        GLbitfield bits = 0;
