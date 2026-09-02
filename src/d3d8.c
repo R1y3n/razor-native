@@ -411,3 +411,4 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
                              DWORD color, float z, DWORD stencil)
 {
     SHIM_ENTER();
+    LOG("d3d8", "Clear flags=%#x color=%#lx z=%f", flags, (unsigned long)color, z);
