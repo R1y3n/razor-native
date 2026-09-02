@@ -364,3 +364,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
                                HWND override, const void *dirty)
 {
     SHIM_ENTER();
+    static int present_count = 0;
