@@ -330,3 +330,5 @@ static void sync_texenv(dev_obj *me, int i)
     if (!stage_active(me, i)) {
         env = GL_REPLACE;
     } else if (op == D3DTOP_SELECTARG1_D8 || op == D3DTOP_SELECTARG2_D8) {
+        /* With a texture argument, D3D SELECTARG passes the sample through
+         * unmodified; GL_REPLACE is the matching operation. */
