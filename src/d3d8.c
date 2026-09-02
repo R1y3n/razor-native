@@ -365,3 +365,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
 {
     SHIM_ENTER();
     static int present_count = 0;
+    int pc = ++present_count;
