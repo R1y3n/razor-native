@@ -329,3 +329,4 @@ static void sync_texenv(dev_obj *me, int i)
     GLenum env = GL_MODULATE;
     if (!stage_active(me, i)) {
         env = GL_REPLACE;
+    } else if (op == D3DTOP_SELECTARG1_D8 || op == D3DTOP_SELECTARG2_D8) {
