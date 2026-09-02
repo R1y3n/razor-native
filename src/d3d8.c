@@ -382,3 +382,5 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
                     unsigned char *p = bits + (y * w + x) * 4;
                     fwrite(p, 1, 3, f);
                 }
+            fclose(f);
+        }
