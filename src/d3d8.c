@@ -426,3 +426,4 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
            (see SetViewport) is not a glClearDepth value, and passing it through
            made small-viewport geometry (the rotating logo) disappear. */
         glClearDepth(1.0f);
+        (void)z;
