@@ -343,3 +343,4 @@ static void sync_texenv(dev_obj *me, int i)
 static void color_from_dword(DWORD c, float out[4])
 {
     out[0] = ((c >> 16) & 0xff) / 255.0f;
+    out[1] = ((c >> 8) & 0xff) / 255.0f;
