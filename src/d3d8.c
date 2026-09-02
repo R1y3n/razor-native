@@ -409,3 +409,5 @@ static LONG WINAPI dev_begin_scene(dev_obj *me) { SHIM_ENTER(); SHIM_LEAVE(); re
 static LONG WINAPI dev_end_scene(dev_obj *me) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
 static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flags,
                              DWORD color, float z, DWORD stencil)
+{
+    SHIM_ENTER();
