@@ -321,3 +321,4 @@ static int stage_uses_texture(const dev_obj *me, int i)
     if (op == D3DTOP_SELECTARG2_D8) return a2 == D3DTA_TEXTURE_D8;
     return a1 == D3DTA_TEXTURE_D8 || a2 == D3DTA_TEXTURE_D8;
 }
+
