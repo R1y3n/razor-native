@@ -413,3 +413,4 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
     SHIM_ENTER();
     LOG("d3d8", "Clear flags=%#x color=%#lx z=%f", flags, (unsigned long)color, z);
     if (me->gl) {
+        int r = getenv("RAZOR_SHIM_REDCLEAR") ? 255 : (color >> 16) & 0xff;
