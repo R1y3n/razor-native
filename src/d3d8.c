@@ -334,3 +334,4 @@ static void sync_texenv(dev_obj *me, int i)
          * unmodified; GL_REPLACE is the matching operation. */
         env = GL_REPLACE;
     } else if (op == D3DTOP_ADD_D8) {
+        env = GL_ADD;
