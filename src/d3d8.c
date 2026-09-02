@@ -323,3 +323,4 @@ static int stage_uses_texture(const dev_obj *me, int i)
 }
 
 static void sync_texenv(dev_obj *me, int i)
+{
