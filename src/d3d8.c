@@ -371,3 +371,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
     if (trig) { fclose(trig); remove("/tmp/razor-capture-now"); capture = 1; }
     if (me->gl && capture) {
         int w = me->width > 0 ? me->width : 640;
+        int h = me->height > 0 ? me->height : 480;
