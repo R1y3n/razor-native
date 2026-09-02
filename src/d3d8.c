@@ -361,3 +361,5 @@ static LONG WINAPI dev_reset(dev_obj *me, void *pp)
     SHIM_ENTER(); LOG("d3d8", "Reset"); SHIM_LEAVE(); return 0;
 }
 static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
+                               HWND override, const void *dirty)
+{
