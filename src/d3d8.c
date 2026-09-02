@@ -367,3 +367,5 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
     static int present_count = 0;
     int pc = ++present_count;
     int capture = 0;
+    FILE *trig = fopen("/tmp/razor-capture-now", "rb");
+    if (trig) { fclose(trig); remove("/tmp/razor-capture-now"); capture = 1; }
