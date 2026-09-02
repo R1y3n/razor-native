@@ -358,3 +358,4 @@ static LONG WINAPI dev_validate_device(dev_obj *me, DWORD *passes)
 }
 static LONG WINAPI dev_reset(dev_obj *me, void *pp)
 {
+    SHIM_ENTER(); LOG("d3d8", "Reset"); SHIM_LEAVE(); return 0;
