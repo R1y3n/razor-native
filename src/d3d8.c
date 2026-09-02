@@ -353,3 +353,4 @@ static void copy_color(float dst[4], const float *src)
 }
 
 static LONG WINAPI dev_validate_device(dev_obj *me, DWORD *passes)
+{
