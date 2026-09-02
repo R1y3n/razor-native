@@ -400,3 +400,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
             frames = 0;
         }
     }
+    LOG("d3d8", "Present gl=%p window=%p", me->gl, me->window);
