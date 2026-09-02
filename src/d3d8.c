@@ -416,3 +416,4 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
         int r = getenv("RAZOR_SHIM_REDCLEAR") ? 255 : (color >> 16) & 0xff;
         int g = (color >> 8) & 0xff, b = color & 0xff;
         /* D3D Clear ignores depth/color/scissor write masks; GL clear does not. */
+        glPushAttrib(GL_DEPTH_BUFFER_BIT | GL_COLOR_BUFFER_BIT | GL_SCISSOR_BIT | GL_STENCIL_BUFFER_BIT);
