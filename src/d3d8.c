@@ -386,3 +386,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
         }
         free(bits);
         LOG("d3d8", "Captured frame %d to /tmp/razor-frame.ppm glerr=%#x", pc, glGetError());
+    }
