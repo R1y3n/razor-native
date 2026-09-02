@@ -429,3 +429,4 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
         (void)z;
         GLbitfield bits = 0;
         if (flags & 1) bits |= GL_COLOR_BUFFER_BIT;
+        if (flags & 2) bits |= GL_DEPTH_BUFFER_BIT;
