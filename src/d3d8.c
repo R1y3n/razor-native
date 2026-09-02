@@ -379,3 +379,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
             fprintf(f, "P6\n%d %d\n255\n", w, h);
             for (int y = h - 1; y >= 0; y--)
                 for (int x = 0; x < w; x++) {
+                    unsigned char *p = bits + (y * w + x) * 4;
