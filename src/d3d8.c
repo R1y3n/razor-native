@@ -414,3 +414,5 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
     LOG("d3d8", "Clear flags=%#x color=%#lx z=%f", flags, (unsigned long)color, z);
     if (me->gl) {
         int r = getenv("RAZOR_SHIM_REDCLEAR") ? 255 : (color >> 16) & 0xff;
+        int g = (color >> 8) & 0xff, b = color & 0xff;
+        /* D3D Clear ignores depth/color/scissor write masks; GL clear does not. */
