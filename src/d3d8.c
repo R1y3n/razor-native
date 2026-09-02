@@ -335,3 +335,5 @@ static void sync_texenv(dev_obj *me, int i)
         env = GL_REPLACE;
     } else if (op == D3DTOP_ADD_D8) {
         env = GL_ADD;
+    }
+    glActiveTexture(GL_TEXTURE0 + i);
