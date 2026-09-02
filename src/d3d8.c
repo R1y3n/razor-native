@@ -422,3 +422,4 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
         glDepthMask(GL_TRUE);
         glStencilMask(~0u);
         glClearColor(r / 255.0f, g / 255.0f, b / 255.0f, ((color >> 24) & 0xff) / 255.0f);
+        /* Keep the fixed OpenGL clear value: the game's D3D viewport minZ/maxZ
