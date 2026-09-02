@@ -380,3 +380,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
             for (int y = h - 1; y >= 0; y--)
                 for (int x = 0; x < w; x++) {
                     unsigned char *p = bits + (y * w + x) * 4;
+                    fwrite(p, 1, 3, f);
