@@ -322,3 +322,4 @@ static int stage_uses_texture(const dev_obj *me, int i)
     return a1 == D3DTA_TEXTURE_D8 || a2 == D3DTA_TEXTURE_D8;
 }
 
+static void sync_texenv(dev_obj *me, int i)
