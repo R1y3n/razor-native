@@ -384,3 +384,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
                 }
             fclose(f);
         }
+        free(bits);
