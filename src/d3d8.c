@@ -406,3 +406,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
     SHIM_LEAVE(); return 0;
 }
 static LONG WINAPI dev_begin_scene(dev_obj *me) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
+static LONG WINAPI dev_end_scene(dev_obj *me) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
