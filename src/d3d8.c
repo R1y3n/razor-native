@@ -349,3 +349,4 @@ static void color_from_dword(DWORD c, float out[4])
 }
 static void copy_color(float dst[4], const float *src)
 {
+    for (int i = 0; i < 4; i++) dst[i] = src[i];
