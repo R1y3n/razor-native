@@ -342,3 +342,4 @@ static void sync_texenv(dev_obj *me, int i)
 /* D3DCOLORVALUE in D3DRS_AMBIENT is a packed A8R8G8B8 DWORD. */
 static void color_from_dword(DWORD c, float out[4])
 {
+    out[0] = ((c >> 16) & 0xff) / 255.0f;
