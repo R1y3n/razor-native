@@ -356,3 +356,5 @@ static LONG WINAPI dev_validate_device(dev_obj *me, DWORD *passes)
 {
     SHIM_ENTER(); if (passes) *passes = 1; SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI dev_reset(dev_obj *me, void *pp)
+{
