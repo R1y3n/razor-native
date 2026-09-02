@@ -392,3 +392,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
         static int frames;
         Uint32 now = SDL_GetTicks();
         frames++;
+        if (!last) last = now;
