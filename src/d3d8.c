@@ -327,3 +327,4 @@ static void sync_texenv(dev_obj *me, int i)
     const DWORD *st = me->stage_state[i];
     DWORD op = st[1];
     GLenum env = GL_MODULATE;
+    if (!stage_active(me, i)) {
