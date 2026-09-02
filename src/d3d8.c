@@ -338,3 +338,4 @@ static void sync_texenv(dev_obj *me, int i)
     }
     glActiveTexture(GL_TEXTURE0 + i);
     glTexEnvf(GL_TEXTURE_ENV, GL_TEXTURE_ENV_MODE, env);
+}
