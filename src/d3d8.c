@@ -376,3 +376,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
         glReadPixels(0, 0, w, h, GL_RGBA, GL_UNSIGNED_BYTE, bits);
         FILE *f = fopen("/tmp/razor-frame.ppm", "wb");
         if (f) {
+            fprintf(f, "P6\n%d %d\n255\n", w, h);
