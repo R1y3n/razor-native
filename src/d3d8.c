@@ -395,3 +395,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
         if (!last) last = now;
         else if (now - last >= 1000) {
             fprintf(stderr, "[d3d8] FPS presents=%d elapsed=%u\n", frames, now - last);
+            fflush(stderr);
