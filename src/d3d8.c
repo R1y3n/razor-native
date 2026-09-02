@@ -348,3 +348,4 @@ static void color_from_dword(DWORD c, float out[4])
     out[3] = ((c >> 24) & 0xff) / 255.0f;
 }
 static void copy_color(float dst[4], const float *src)
+{
