@@ -369,3 +369,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
     int capture = 0;
     FILE *trig = fopen("/tmp/razor-capture-now", "rb");
     if (trig) { fclose(trig); remove("/tmp/razor-capture-now"); capture = 1; }
+    if (me->gl && capture) {
