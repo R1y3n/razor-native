@@ -402,3 +402,4 @@ static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
     }
     LOG("d3d8", "Present gl=%p window=%p", me->gl, me->window);
     if (me->gl) SDL_GL_SwapWindow(me->window);
+    else if (me->window) SDL_UpdateWindowSurface(me->window);
