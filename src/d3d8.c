@@ -434,3 +434,4 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
         glClear(bits);
         glPopAttrib();
     }
+    SHIM_LEAVE(); return 0;
