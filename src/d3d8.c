@@ -363,3 +363,4 @@ static LONG WINAPI dev_reset(dev_obj *me, void *pp)
 static LONG WINAPI dev_present(dev_obj *me, const void *src, const void *dst,
                                HWND override, const void *dirty)
 {
+    SHIM_ENTER();
