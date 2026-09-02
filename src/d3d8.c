@@ -433,3 +433,4 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
         if (flags & 4) bits |= GL_STENCIL_BUFFER_BIT;
         glClear(bits);
         glPopAttrib();
+    }
