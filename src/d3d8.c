@@ -440,3 +440,5 @@ static void mat_identity(float m[16])
 {
     memset(m, 0, sizeof(float) * 16);
     m[0] = m[5] = m[10] = m[15] = 1.0f;
+}
+static void mat_copy(float dst[16], const void *src)
