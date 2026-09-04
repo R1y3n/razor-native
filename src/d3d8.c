@@ -460,3 +460,4 @@ static void apply_matrices(dev_obj *me, int screen_space)
     if (screen_space) {
         glMatrixMode(GL_PROJECTION);
         glLoadIdentity();
+        glOrtho(0, me->width > 0 ? me->width : 640,
