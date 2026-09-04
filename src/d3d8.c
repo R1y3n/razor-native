@@ -449,3 +449,4 @@ static void mat_copy(float dst[16], const void *src)
 /* D3D uses row vectors with row-major storage; OpenGL uses column vectors
  * with column-major storage.  Copying the 16 floats verbatim gives the same
  * mathematical transform: D3D v*M == GL M^T*v. */
+static void mat_gl(const float src[16], float dst[16])
