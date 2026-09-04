@@ -466,3 +466,4 @@ static void apply_matrices(dev_obj *me, int screen_space)
         glLoadIdentity();
         return;
     }
+    /* D3D clip-space Z is [0,1]; OpenGL wants [-1,1].  Transform the
