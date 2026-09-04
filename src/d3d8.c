@@ -444,3 +444,4 @@ static void mat_identity(float m[16])
 static void mat_copy(float dst[16], const void *src)
 {
     if (src) memcpy(dst, src, sizeof(float) * 16);
+    else mat_identity(dst);
