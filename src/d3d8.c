@@ -454,3 +454,4 @@ static void mat_gl(const float src[16], float dst[16])
     memcpy(dst, src, sizeof(float) * 16);
 }
 
+static void apply_matrices(dev_obj *me, int screen_space)
