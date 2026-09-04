@@ -465,3 +465,4 @@ static void apply_matrices(dev_obj *me, int screen_space)
         glMatrixMode(GL_MODELVIEW);
         glLoadIdentity();
         return;
+    }
