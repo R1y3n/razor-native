@@ -470,3 +470,4 @@ static void apply_matrices(dev_obj *me, int screen_space)
      * projection matrix rows: z' = 2*z - w. */
     mat_gl(me->proj, tmp);
     for (int col = 0; col < 4; col++)
+        tmp[col * 4 + 2] = 2.0f * tmp[col * 4 + 2] - tmp[col * 4 + 3];
