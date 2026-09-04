@@ -464,3 +464,4 @@ static void apply_matrices(dev_obj *me, int screen_space)
                 me->height > 0 ? me->height : 480, 0, -1, 1);
         glMatrixMode(GL_MODELVIEW);
         glLoadIdentity();
+        return;
