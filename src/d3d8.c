@@ -474,3 +474,4 @@ static void apply_matrices(dev_obj *me, int screen_space)
     glMatrixMode(GL_PROJECTION);
     if (getenv("RAZOR_SHIM_IDENTITY")) glLoadIdentity(); else glLoadMatrixf(tmp);
     glMatrixMode(GL_MODELVIEW);
+    if (getenv("RAZOR_SHIM_IDENTITY")) glLoadIdentity();
