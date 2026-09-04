@@ -451,3 +451,5 @@ static void mat_copy(float dst[16], const void *src)
  * mathematical transform: D3D v*M == GL M^T*v. */
 static void mat_gl(const float src[16], float dst[16])
 {
+    memcpy(dst, src, sizeof(float) * 16);
+}
