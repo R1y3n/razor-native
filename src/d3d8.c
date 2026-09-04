@@ -472,3 +472,5 @@ static void apply_matrices(dev_obj *me, int screen_space)
     for (int col = 0; col < 4; col++)
         tmp[col * 4 + 2] = 2.0f * tmp[col * 4 + 2] - tmp[col * 4 + 3];
     glMatrixMode(GL_PROJECTION);
+    if (getenv("RAZOR_SHIM_IDENTITY")) glLoadIdentity(); else glLoadMatrixf(tmp);
+    glMatrixMode(GL_MODELVIEW);
