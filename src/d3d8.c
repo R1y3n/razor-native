@@ -442,3 +442,4 @@ static void mat_identity(float m[16])
     m[0] = m[5] = m[10] = m[15] = 1.0f;
 }
 static void mat_copy(float dst[16], const void *src)
+{
