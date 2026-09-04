@@ -435,3 +435,5 @@ static LONG WINAPI dev_clear(dev_obj *me, DWORD n, const void *rects, DWORD flag
         glPopAttrib();
     }
     SHIM_LEAVE(); return 0;
+}
+static void mat_identity(float m[16])
