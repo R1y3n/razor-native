@@ -446,3 +446,5 @@ static void mat_copy(float dst[16], const void *src)
     if (src) memcpy(dst, src, sizeof(float) * 16);
     else mat_identity(dst);
 }
+/* D3D uses row vectors with row-major storage; OpenGL uses column vectors
+ * with column-major storage.  Copying the 16 floats verbatim gives the same
