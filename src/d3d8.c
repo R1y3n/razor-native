@@ -479,3 +479,4 @@ static void apply_matrices(dev_obj *me, int screen_space)
         mat_gl(me->view, tmp); glLoadMatrixf(tmp);
         mat_gl(me->world, tmp); glMultMatrixf(tmp);
     }
+}
