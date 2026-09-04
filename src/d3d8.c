@@ -459,3 +459,4 @@ static void apply_matrices(dev_obj *me, int screen_space)
     float tmp[16];
     if (screen_space) {
         glMatrixMode(GL_PROJECTION);
+        glLoadIdentity();
