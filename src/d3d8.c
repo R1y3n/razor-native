@@ -467,3 +467,5 @@ static void apply_matrices(dev_obj *me, int screen_space)
         return;
     }
     /* D3D clip-space Z is [0,1]; OpenGL wants [-1,1].  Transform the
+     * projection matrix rows: z' = 2*z - w. */
+    mat_gl(me->proj, tmp);
