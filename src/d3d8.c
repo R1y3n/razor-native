@@ -498,3 +498,5 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
             ((float *)matrix)[12], ((float *)matrix)[13], ((float *)matrix)[14], ((float *)matrix)[15]);
     if (state == 2) mat_copy(me->view, matrix);
     else if (state == 3) mat_copy(me->proj, matrix);
+    else if (state >= 16 && state < 24) {
+        mat_copy(me->texmat[state - 16], matrix);
