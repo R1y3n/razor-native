@@ -519,3 +519,5 @@ static LONG WINAPI dev_set_viewport(dev_obj *me, const DWORD *vp)
         /* The rotating 3D logo is the only geometry drawn into this small
          * viewport.  Its layered passes rely on depth-test ALWAYS semantics;
          * forcing that for other small viewports (e.g. a viewmodel) would be
+         * wrong, so scope it to the exact logo dimensions. */
+        me->vp_logo = (vp[2] == 170 && vp[3] == 180);
