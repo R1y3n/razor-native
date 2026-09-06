@@ -545,3 +545,5 @@ static LONG WINAPI dev_set_material(dev_obj *me, const void *mat)
                 me->mat_emissive[0], me->mat_emissive[1], me->mat_emissive[2],
                 me->mat_power);
     }
+    SHIM_LEAVE(); return 0;
+}
