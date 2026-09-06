@@ -514,3 +514,5 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
 static LONG WINAPI dev_set_viewport(dev_obj *me, const DWORD *vp)
 {
     SHIM_ENTER();
+    if (me->gl && vp) {
+        glViewport(vp[0], vp[1], vp[2], vp[3]);
