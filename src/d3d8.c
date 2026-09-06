@@ -512,3 +512,4 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
     SHIM_LEAVE(); return 0;
 }
 static LONG WINAPI dev_set_viewport(dev_obj *me, const DWORD *vp)
+{
