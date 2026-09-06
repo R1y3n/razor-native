@@ -513,3 +513,4 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
 }
 static LONG WINAPI dev_set_viewport(dev_obj *me, const DWORD *vp)
 {
+    SHIM_ENTER();
