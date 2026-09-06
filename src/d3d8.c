@@ -485,3 +485,4 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
     SHIM_ENTER();
     static int dbg_proj = 0, dbg_view = 0;
     if (state == 3 && dbg_proj++ < 2 && matrix)
+        LOG("d3d8", "PROJ %f %f %f %f / %f %f %f %f / %f %f %f %f / %f %f %f %f",
