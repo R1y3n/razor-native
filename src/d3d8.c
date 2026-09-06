@@ -511,3 +511,4 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
     else if (state >= 256 && state < 264) mat_copy(me->world, matrix);
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI dev_set_viewport(dev_obj *me, const DWORD *vp)
