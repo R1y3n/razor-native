@@ -503,3 +503,5 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
         if (getenv("RAZOR_SHIM_TEX_LOG"))
             LOG("d3d8", "SetTransform D3DTS_TEXTURE%u %f %f %f %f / %f %f %f %f",
                 state - 16,
+                ((float *)matrix)[0], ((float *)matrix)[1],
+                ((float *)matrix)[4], ((float *)matrix)[5],
