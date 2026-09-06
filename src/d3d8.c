@@ -482,3 +482,5 @@ static void apply_matrices(dev_obj *me, int screen_space)
 }
 static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matrix)
 {
+    SHIM_ENTER();
+    static int dbg_proj = 0, dbg_view = 0;
