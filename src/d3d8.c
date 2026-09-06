@@ -534,3 +534,4 @@ static LONG WINAPI dev_set_material(dev_obj *me, const void *mat)
         const float *p = mat; /* Diffuse, Ambient, Specular, Emissive, Power */
         copy_color(me->mat_diffuse, p);
         copy_color(me->mat_ambient, p + 4);
+        copy_color(me->mat_specular, p + 8);
