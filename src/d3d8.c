@@ -487,3 +487,4 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
     if (state == 3 && dbg_proj++ < 2 && matrix)
         LOG("d3d8", "PROJ %f %f %f %f / %f %f %f %f / %f %f %f %f / %f %f %f %f",
             ((float *)matrix)[0], ((float *)matrix)[1], ((float *)matrix)[2], ((float *)matrix)[3],
+            ((float *)matrix)[4], ((float *)matrix)[5], ((float *)matrix)[6], ((float *)matrix)[7],
