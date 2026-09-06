@@ -522,3 +522,4 @@ static LONG WINAPI dev_set_viewport(dev_obj *me, const DWORD *vp)
          * wrong, so scope it to the exact logo dimensions. */
         me->vp_logo = (vp[2] == 170 && vp[3] == 180);
         if (getenv("RAZOR_SHIM_VP_LOG"))
+            LOG("d3d8", "SetViewport %u,%u %ux%u minZ=%f maxZ=%f", vp[0], vp[1],
