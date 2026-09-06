@@ -532,3 +532,4 @@ static LONG WINAPI dev_set_material(dev_obj *me, const void *mat)
     SHIM_ENTER();
     if (mat) {
         const float *p = mat; /* Diffuse, Ambient, Specular, Emissive, Power */
+        copy_color(me->mat_diffuse, p);
