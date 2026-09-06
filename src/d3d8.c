@@ -501,3 +501,4 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
     else if (state >= 16 && state < 24) {
         mat_copy(me->texmat[state - 16], matrix);
         if (getenv("RAZOR_SHIM_TEX_LOG"))
+            LOG("d3d8", "SetTransform D3DTS_TEXTURE%u %f %f %f %f / %f %f %f %f",
