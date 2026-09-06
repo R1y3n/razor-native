@@ -524,3 +524,5 @@ static LONG WINAPI dev_set_viewport(dev_obj *me, const DWORD *vp)
         if (getenv("RAZOR_SHIM_VP_LOG"))
             LOG("d3d8", "SetViewport %u,%u %ux%u minZ=%f maxZ=%f", vp[0], vp[1],
                 vp[2], vp[3], *(float *)(vp + 4), *(float *)(vp + 5));
+    }
+    SHIM_LEAVE(); return 0;
