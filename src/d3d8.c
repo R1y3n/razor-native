@@ -508,3 +508,4 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
                 ((float *)matrix)[8], ((float *)matrix)[9],
                 ((float *)matrix)[12], ((float *)matrix)[13]);
     }
+    else if (state >= 256 && state < 264) mat_copy(me->world, matrix);
