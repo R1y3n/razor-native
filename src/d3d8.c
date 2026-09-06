@@ -526,3 +526,4 @@ static LONG WINAPI dev_set_viewport(dev_obj *me, const DWORD *vp)
                 vp[2], vp[3], *(float *)(vp + 4), *(float *)(vp + 5));
     }
     SHIM_LEAVE(); return 0;
+}
