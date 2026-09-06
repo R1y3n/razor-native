@@ -543,3 +543,4 @@ static LONG WINAPI dev_set_material(dev_obj *me, const void *mat)
                 me->mat_ambient[0], me->mat_ambient[1], me->mat_ambient[2],
                 me->mat_specular[0], me->mat_specular[1], me->mat_specular[2],
                 me->mat_emissive[0], me->mat_emissive[1], me->mat_emissive[2],
+                me->mat_power);
