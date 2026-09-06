@@ -506,3 +506,4 @@ static LONG WINAPI dev_set_transform(dev_obj *me, DWORD state, const void *matri
                 ((float *)matrix)[0], ((float *)matrix)[1],
                 ((float *)matrix)[4], ((float *)matrix)[5],
                 ((float *)matrix)[8], ((float *)matrix)[9],
+                ((float *)matrix)[12], ((float *)matrix)[13]);
