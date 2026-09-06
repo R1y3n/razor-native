@@ -527,3 +527,4 @@ static LONG WINAPI dev_set_viewport(dev_obj *me, const DWORD *vp)
     }
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI dev_set_material(dev_obj *me, const void *mat)
