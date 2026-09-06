@@ -539,3 +539,4 @@ static LONG WINAPI dev_set_material(dev_obj *me, const void *mat)
         me->mat_power = p[16];
         if (getenv("RAZOR_SHIM_LIGHT_LOG"))
             LOG("d3d8", "SetMaterial diff=%f,%f,%f amb=%f,%f,%f spec=%f,%f,%f emis=%f,%f,%f power=%f",
+                me->mat_diffuse[0], me->mat_diffuse[1], me->mat_diffuse[2],
