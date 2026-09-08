@@ -558,3 +558,4 @@ static LONG WINAPI dev_set_light(dev_obj *me, DWORD index, const void *light)
                 me->lights[index].diffuse[0], me->lights[index].diffuse[1],
                 me->lights[index].diffuse[2],
                 me->lights[index].direction[0], me->lights[index].direction[1],
+                me->lights[index].direction[2]);
