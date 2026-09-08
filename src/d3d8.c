@@ -572,3 +572,5 @@ static LONG WINAPI dev_light_enable(dev_obj *me, DWORD index, BOOL enable)
     }
     SHIM_LEAVE(); return 0;
 }
+static GLenum gl_compare(DWORD cmp)
+{
