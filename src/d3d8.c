@@ -560,3 +560,4 @@ static LONG WINAPI dev_set_light(dev_obj *me, DWORD index, const void *light)
                 me->lights[index].direction[0], me->lights[index].direction[1],
                 me->lights[index].direction[2]);
     }
+    SHIM_LEAVE(); return 0;
