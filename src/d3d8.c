@@ -595,3 +595,4 @@ static GLenum gl_blend_factor(DWORD blend)
         case 5: return GL_SRC_ALPHA;
         case 6: return GL_ONE_MINUS_SRC_ALPHA;
         case 7: return GL_DST_ALPHA;
+        case 8: return GL_ONE_MINUS_DST_ALPHA;
