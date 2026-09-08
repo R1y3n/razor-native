@@ -632,3 +632,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
             case 15: /* D3DRS_ALPHATESTENABLE */
                 if (value) glEnable(GL_ALPHA_TEST); else glDisable(GL_ALPHA_TEST);
                 break;
+            case 19: /* D3DRS_SRCBLEND */
