@@ -554,3 +554,4 @@ static LONG WINAPI dev_set_light(dev_obj *me, DWORD index, const void *light)
         memcpy(&me->lights[index], light, sizeof(light8));
         if (getenv("RAZOR_SHIM_LIGHT_LOG"))
             LOG("d3d8", "SetLight %u type=%u diff=%f,%f,%f dir=%f,%f,%f",
+                index, me->lights[index].type,
