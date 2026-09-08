@@ -640,3 +640,5 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 if (value == 1 || getenv("RAZOR_SHIM_NOCULL")) glDisable(GL_CULL_FACE);
                 else {
                     glEnable(GL_CULL_FACE);
+                    /* D3D screen-space Y is inverted relative to GL, so the
+                     * visible winding is reversed. */
