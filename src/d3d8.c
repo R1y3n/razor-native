@@ -634,3 +634,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 break;
             case 19: /* D3DRS_SRCBLEND */
             case 20: /* D3DRS_DESTBLEND */
+                apply_blend(me);
