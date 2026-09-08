@@ -576,3 +576,4 @@ static GLenum gl_compare(DWORD cmp)
 {
     switch (cmp) {
         case 1: return GL_NEVER;
+        case 2: return GL_LESS;
