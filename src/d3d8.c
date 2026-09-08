@@ -590,3 +590,4 @@ static GLenum gl_blend_factor(DWORD blend)
     switch (blend) {
         case 1: return GL_ZERO;
         case 2: return GL_ONE;
+        case 3: return GL_SRC_COLOR;
