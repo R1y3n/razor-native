@@ -575,3 +575,4 @@ static LONG WINAPI dev_light_enable(dev_obj *me, DWORD index, BOOL enable)
 static GLenum gl_compare(DWORD cmp)
 {
     switch (cmp) {
+        case 1: return GL_NEVER;
