@@ -637,3 +637,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 apply_blend(me);
                 break;
             case 22: /* D3DRS_CULLMODE */
+                if (value == 1 || getenv("RAZOR_SHIM_NOCULL")) glDisable(GL_CULL_FACE);
