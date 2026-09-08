@@ -617,3 +617,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
     if (me->gl) {
         switch (state) {
             case 7:  /* D3DRS_ZENABLE */
+                if (value) glEnable(GL_DEPTH_TEST); else glDisable(GL_DEPTH_TEST);
