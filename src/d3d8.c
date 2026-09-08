@@ -556,3 +556,5 @@ static LONG WINAPI dev_set_light(dev_obj *me, DWORD index, const void *light)
             LOG("d3d8", "SetLight %u type=%u diff=%f,%f,%f dir=%f,%f,%f",
                 index, me->lights[index].type,
                 me->lights[index].diffuse[0], me->lights[index].diffuse[1],
+                me->lights[index].diffuse[2],
+                me->lights[index].direction[0], me->lights[index].direction[1],
