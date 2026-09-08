@@ -628,3 +628,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 break;
             case 14: /* D3DRS_ZWRITEENABLE */
                 glDepthMask(value ? GL_TRUE : GL_FALSE);
+                break;
