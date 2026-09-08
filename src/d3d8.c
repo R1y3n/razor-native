@@ -547,3 +547,4 @@ static LONG WINAPI dev_set_material(dev_obj *me, const void *mat)
     }
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI dev_set_light(dev_obj *me, DWORD index, const void *light)
