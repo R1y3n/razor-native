@@ -610,3 +610,4 @@ static void apply_blend(dev_obj *me)
     GLenum dst = me->render_states[20] ? gl_blend_factor(me->render_states[20]) : GL_ZERO;
     glBlendFunc(src, dst);
 }
+static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
