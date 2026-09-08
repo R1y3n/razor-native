@@ -605,3 +605,4 @@ static GLenum gl_blend_factor(DWORD blend)
     }
 }
 static void apply_blend(dev_obj *me)
+{
