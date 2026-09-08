@@ -649,3 +649,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 glDepthFunc(gl_compare(value));
                 break;
             case 24: /* D3DRS_ALPHAREF */
+            case 25: /* D3DRS_ALPHAFUNC */
