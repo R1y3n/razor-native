@@ -608,3 +608,5 @@ static void apply_blend(dev_obj *me)
 {
     GLenum src = me->render_states[19] ? gl_blend_factor(me->render_states[19]) : GL_ONE;
     GLenum dst = me->render_states[20] ? gl_blend_factor(me->render_states[20]) : GL_ZERO;
+    glBlendFunc(src, dst);
+}
