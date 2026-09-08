@@ -584,3 +584,4 @@ static GLenum gl_compare(DWORD cmp)
         case 7: return GL_GEQUAL;
         default: return GL_ALWAYS; /* 8 = D3DCMP_ALWAYS */
     }
+}
