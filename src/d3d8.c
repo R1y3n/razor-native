@@ -571,3 +571,4 @@ static LONG WINAPI dev_light_enable(dev_obj *me, DWORD index, BOOL enable)
             LOG("d3d8", "LightEnable %u %u", index, me->light_on[index]);
     }
     SHIM_LEAVE(); return 0;
+}
