@@ -645,3 +645,5 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                     glCullFace(value == 2 ? GL_BACK : GL_FRONT);
                 }
                 break;
+            case 23: /* D3DRS_ZFUNC */
+                glDepthFunc(gl_compare(value));
