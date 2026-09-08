@@ -565,3 +565,4 @@ static LONG WINAPI dev_set_light(dev_obj *me, DWORD index, const void *light)
 static LONG WINAPI dev_light_enable(dev_obj *me, DWORD index, BOOL enable)
 {
     SHIM_ENTER();
+    if (index < 8) {
