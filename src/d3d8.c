@@ -626,3 +626,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
             case 9:  /* D3DRS_SHADEMODE */
                 glShadeModel(value == 1 ? GL_FLAT : GL_SMOOTH);
                 break;
+            case 14: /* D3DRS_ZWRITEENABLE */
