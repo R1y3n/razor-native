@@ -647,3 +647,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 break;
             case 23: /* D3DRS_ZFUNC */
                 glDepthFunc(gl_compare(value));
+                break;
