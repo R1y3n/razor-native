@@ -616,3 +616,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
     if (state < 256) me->render_states[state] = value;
     if (me->gl) {
         switch (state) {
+            case 7:  /* D3DRS_ZENABLE */
