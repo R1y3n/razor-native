@@ -643,3 +643,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                     /* D3D screen-space Y is inverted relative to GL, so the
                      * visible winding is reversed. */
                     glCullFace(value == 2 ? GL_BACK : GL_FRONT);
+                }
