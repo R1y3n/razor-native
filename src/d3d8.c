@@ -580,3 +580,4 @@ static GLenum gl_compare(DWORD cmp)
         case 3: return GL_EQUAL;
         case 4: return GL_LEQUAL;
         case 5: return GL_GREATER;
+        case 6: return GL_NOTEQUAL;
