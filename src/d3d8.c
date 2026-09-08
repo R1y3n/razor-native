@@ -585,3 +585,4 @@ static GLenum gl_compare(DWORD cmp)
         default: return GL_ALWAYS; /* 8 = D3DCMP_ALWAYS */
     }
 }
+static GLenum gl_blend_factor(DWORD blend)
