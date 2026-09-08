@@ -606,3 +606,4 @@ static GLenum gl_blend_factor(DWORD blend)
 }
 static void apply_blend(dev_obj *me)
 {
+    GLenum src = me->render_states[19] ? gl_blend_factor(me->render_states[19]) : GL_ONE;
