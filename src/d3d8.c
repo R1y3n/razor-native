@@ -624,3 +624,5 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                     value == 2 ? GL_LINE : (value == 3 ? GL_POINTS : GL_FILL));
                 break;
             case 9:  /* D3DRS_SHADEMODE */
+                glShadeModel(value == 1 ? GL_FLAT : GL_SMOOTH);
+                break;
