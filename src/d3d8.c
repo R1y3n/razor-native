@@ -549,3 +549,4 @@ static LONG WINAPI dev_set_material(dev_obj *me, const void *mat)
 }
 static LONG WINAPI dev_set_light(dev_obj *me, DWORD index, const void *light)
 {
+    SHIM_ENTER();
