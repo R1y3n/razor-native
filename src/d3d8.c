@@ -621,3 +621,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 break;
             case 8:  /* D3DRS_FILLMODE */
                 glPolygonMode(GL_FRONT_AND_BACK,
+                    value == 2 ? GL_LINE : (value == 3 ? GL_POINTS : GL_FILL));
