@@ -650,3 +650,5 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 break;
             case 24: /* D3DRS_ALPHAREF */
             case 25: /* D3DRS_ALPHAFUNC */
+                glAlphaFunc(gl_compare(me->render_states[25] ? me->render_states[25] : 8),
+                            me->render_states[24] / 255.0f);
