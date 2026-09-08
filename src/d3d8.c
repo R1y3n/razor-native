@@ -566,3 +566,5 @@ static LONG WINAPI dev_light_enable(dev_obj *me, DWORD index, BOOL enable)
 {
     SHIM_ENTER();
     if (index < 8) {
+        me->light_on[index] = enable ? 1 : 0;
+        if (getenv("RAZOR_SHIM_LIGHT_LOG"))
