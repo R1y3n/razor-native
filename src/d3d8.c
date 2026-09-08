@@ -551,3 +551,5 @@ static LONG WINAPI dev_set_light(dev_obj *me, DWORD index, const void *light)
 {
     SHIM_ENTER();
     if (index < 8 && light) {
+        memcpy(&me->lights[index], light, sizeof(light8));
+        if (getenv("RAZOR_SHIM_LIGHT_LOG"))
