@@ -611,3 +611,4 @@ static void apply_blend(dev_obj *me)
     glBlendFunc(src, dst);
 }
 static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
+{
