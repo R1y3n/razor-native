@@ -563,3 +563,4 @@ static LONG WINAPI dev_set_light(dev_obj *me, DWORD index, const void *light)
     SHIM_LEAVE(); return 0;
 }
 static LONG WINAPI dev_light_enable(dev_obj *me, DWORD index, BOOL enable)
+{
