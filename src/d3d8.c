@@ -603,3 +603,5 @@ static GLenum gl_blend_factor(DWORD blend)
         case 15: return GL_ONE_MINUS_CONSTANT_COLOR;
         default: return GL_SRC_ALPHA;
     }
+}
+static void apply_blend(dev_obj *me)
