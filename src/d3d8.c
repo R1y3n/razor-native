@@ -600,3 +600,4 @@ static GLenum gl_blend_factor(DWORD blend)
         case 10: return GL_ONE_MINUS_DST_COLOR;
         case 11: return GL_SRC_ALPHA_SATURATE;
         case 14: return GL_CONSTANT_COLOR;
+        case 15: return GL_ONE_MINUS_CONSTANT_COLOR;
