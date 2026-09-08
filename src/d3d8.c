@@ -613,3 +613,4 @@ static void apply_blend(dev_obj *me)
 static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
 {
     SHIM_ENTER();
+    if (state < 256) me->render_states[state] = value;
