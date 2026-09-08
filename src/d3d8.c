@@ -586,3 +586,4 @@ static GLenum gl_compare(DWORD cmp)
     }
 }
 static GLenum gl_blend_factor(DWORD blend)
+{
