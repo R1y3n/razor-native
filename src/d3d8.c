@@ -656,3 +656,5 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
             case 27: /* D3DRS_ALPHABLENDENABLE */
                 if (value) { apply_blend(me); glEnable(GL_BLEND); }
                 else glDisable(GL_BLEND);
+                break;
+            case 28: /* D3DRS_FOGENABLE */
