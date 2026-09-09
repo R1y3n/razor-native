@@ -685,3 +685,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
 }
 static LONG WINAPI dev_set_vertex_shader(dev_obj *me, DWORD handle)
 {
+    SHIM_ENTER();
