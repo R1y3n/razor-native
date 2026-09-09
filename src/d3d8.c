@@ -687,3 +687,5 @@ static LONG WINAPI dev_set_vertex_shader(dev_obj *me, DWORD handle)
 {
     SHIM_ENTER();
     me->fvf = handle;
+    LOG("d3d8", "SetVertexShader fvf=%#x", handle);
+    SHIM_LEAVE(); return 0;
