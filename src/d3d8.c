@@ -692,3 +692,5 @@ static LONG WINAPI dev_set_vertex_shader(dev_obj *me, DWORD handle)
 }
 /* ---------------- texture / surface objects ---------------- */
 static LONG WINAPI tex_query(tex_obj *me, void *iid, void **out)
+{
+    (void)iid; if (out) *out = me; return 0;
