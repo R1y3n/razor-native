@@ -675,3 +675,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
             case 139: /* D3DRS_AMBIENT */
                 color_from_dword(value, me->ambient);
                 if (getenv("RAZOR_SHIM_LIGHT_LOG"))
+                    LOG("d3d8", "SetRenderState ambient=%f,%f,%f,%f",
