@@ -668,3 +668,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 if (value) glEnable(GL_STENCIL_TEST); else glDisable(GL_STENCIL_TEST);
                 break;
             case 137: /* D3DRS_LIGHTING */
+                if (getenv("RAZOR_SHIM_LIGHT_LOG"))
