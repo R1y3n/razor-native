@@ -691,3 +691,4 @@ static LONG WINAPI dev_set_vertex_shader(dev_obj *me, DWORD handle)
     SHIM_LEAVE(); return 0;
 }
 /* ---------------- texture / surface objects ---------------- */
+static LONG WINAPI tex_query(tex_obj *me, void *iid, void **out)
