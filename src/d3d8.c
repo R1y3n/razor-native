@@ -716,3 +716,4 @@ static LONG WINAPI tex_get_level_desc(tex_obj *me, DWORD level, void *desc)
 {
     (void)level;
     if (desc) {
+        memset(desc, 0, 32);
