@@ -663,3 +663,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 break;
             case 143: /* D3DRS_NORMALIZENORMALS */
                 if (value) glEnable(GL_NORMALIZE); else glDisable(GL_NORMALIZE);
+                break;
