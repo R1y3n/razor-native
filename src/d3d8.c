@@ -708,3 +708,5 @@ static LONG WINAPI tex_stub3(void *me, LONG a1, LONG a2, LONG a3)
 {
     (void)me; (void)a1; (void)a2; (void)a3; return 0;
 }
+static LONG WINAPI tex_stub4(void *me, LONG a1, LONG a2, LONG a3, LONG a4)
+{
