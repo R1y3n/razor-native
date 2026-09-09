@@ -670,3 +670,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
             case 137: /* D3DRS_LIGHTING */
                 if (getenv("RAZOR_SHIM_LIGHT_LOG"))
                     LOG("d3d8", "SetRenderState lighting=%u", value);
+                if (!value) { glDisable(GL_LIGHTING); glDisable(GL_COLOR_MATERIAL); }
