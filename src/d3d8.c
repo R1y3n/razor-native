@@ -679,3 +679,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                         me->ambient[0], me->ambient[1], me->ambient[2], me->ambient[3]);
                 glLightModelfv(GL_LIGHT_MODEL_AMBIENT, me->ambient);
                 break;
+        }
