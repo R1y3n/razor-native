@@ -700,3 +700,4 @@ static DWORD WINAPI tex_release(tex_obj *me) { return --me->ref; }
 static LONG WINAPI tex_get_device(tex_obj *me, void **out)
 {
     if (out) *out = me->dev; return 0;
+}
