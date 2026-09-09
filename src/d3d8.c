@@ -665,3 +665,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 if (value) glEnable(GL_NORMALIZE); else glDisable(GL_NORMALIZE);
                 break;
             case 52: /* D3DRS_STENCILENABLE */
+                if (value) glEnable(GL_STENCIL_TEST); else glDisable(GL_STENCIL_TEST);
