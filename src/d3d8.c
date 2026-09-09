@@ -681,3 +681,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 break;
         }
     }
+    SHIM_LEAVE(); return 0;
