@@ -666,3 +666,5 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 break;
             case 52: /* D3DRS_STENCILENABLE */
                 if (value) glEnable(GL_STENCIL_TEST); else glDisable(GL_STENCIL_TEST);
+                break;
+            case 137: /* D3DRS_LIGHTING */
