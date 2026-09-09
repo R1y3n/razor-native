@@ -703,3 +703,5 @@ static LONG WINAPI tex_get_device(tex_obj *me, void **out)
 }
 static LONG WINAPI tex_stub0(void *me) { (void)me; return 0; }
 static LONG WINAPI tex_stub1(void *me, LONG a1) { (void)me; (void)a1; return 0; }
+static LONG WINAPI tex_stub2(void *me, LONG a1, LONG a2) { (void)me; (void)a1; (void)a2; return 0; }
+static LONG WINAPI tex_stub3(void *me, LONG a1, LONG a2, LONG a3)
