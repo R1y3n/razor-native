@@ -658,3 +658,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 else glDisable(GL_BLEND);
                 break;
             case 28: /* D3DRS_FOGENABLE */
+                /* Keep GL fog off until D3D fog parameters are translated. */
