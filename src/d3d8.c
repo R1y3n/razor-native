@@ -712,3 +712,4 @@ static LONG WINAPI tex_stub4(void *me, LONG a1, LONG a2, LONG a3, LONG a4)
 {
     (void)me; (void)a1; (void)a2; (void)a3; (void)a4; return 0;
 }
+static LONG WINAPI tex_get_level_desc(tex_obj *me, DWORD level, void *desc)
