@@ -695,3 +695,4 @@ static LONG WINAPI tex_query(tex_obj *me, void *iid, void **out)
 {
     (void)iid; if (out) *out = me; return 0;
 }
+static DWORD WINAPI tex_addref(tex_obj *me) { return ++me->ref; }
