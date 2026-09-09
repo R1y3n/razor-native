@@ -673,3 +673,4 @@ static LONG WINAPI dev_set_render_state(dev_obj *me, DWORD state, DWORD value)
                 if (!value) { glDisable(GL_LIGHTING); glDisable(GL_COLOR_MATERIAL); }
                 break;
             case 139: /* D3DRS_AMBIENT */
+                color_from_dword(value, me->ambient);
