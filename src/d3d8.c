@@ -813,3 +813,5 @@ static LONG tex_upload(tex_obj *me)
     glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, me->width, me->height,
                     GL_RGBA, GL_UNSIGNED_BYTE, rgba);
     free(rgba);
+    return 0;
+}
