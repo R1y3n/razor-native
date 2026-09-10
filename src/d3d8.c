@@ -750,3 +750,5 @@ static void expand_rgba(const tex_obj *me, unsigned char *dst)
         unsigned v;
         switch (f) {
             case 21: dst[0] = src[2]; dst[1] = src[1]; dst[2] = src[0]; dst[3] = src[3]; break;
+            case 22: dst[0] = src[2]; dst[1] = src[1]; dst[2] = src[0]; dst[3] = 255; break;
+            case 20: dst[0] = src[2]; dst[1] = src[1]; dst[2] = src[0]; dst[3] = 255; break;
