@@ -745,3 +745,5 @@ static void expand_rgba(const tex_obj *me, unsigned char *dst)
     const unsigned char *src = me->bits;
     DWORD f = me->format;
     int bpp = fmt_bytes(f);
+    int n = (int)(me->width * me->height);
+    for (int i = 0; i < n; i++, src += bpp, dst += 4) {
