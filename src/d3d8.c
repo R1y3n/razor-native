@@ -823,3 +823,4 @@ static LONG WINAPI tex_lock_rect(tex_obj *me, DWORD level, void *locked,
 }
 static LONG WINAPI tex_unlock_rect(tex_obj *me, DWORD level)
 {
+    (void)level; return tex_upload(me);
