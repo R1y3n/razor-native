@@ -743,3 +743,4 @@ static int fmt_bytes(DWORD format)
 static void expand_rgba(const tex_obj *me, unsigned char *dst)
 {
     const unsigned char *src = me->bits;
+    DWORD f = me->format;
