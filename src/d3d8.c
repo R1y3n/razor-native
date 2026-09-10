@@ -723,3 +723,4 @@ static LONG WINAPI tex_get_level_desc(tex_obj *me, DWORD level, void *desc)
         ((DWORD *)desc)[4] = me->width * me->height * 4; /* Size */
         ((DWORD *)desc)[6] = me->width;    /* Width */
         ((DWORD *)desc)[7] = me->height;   /* Height */
+    }
