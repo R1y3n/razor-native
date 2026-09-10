@@ -775,3 +775,4 @@ static void expand_rgba(const tex_obj *me, unsigned char *dst)
                 break;
             case 25:
                 v = src[0] | (src[1] << 8);
+                dst[3] = ((v >> 15) & 1) ? 255 : 0;
