@@ -791,3 +791,4 @@ static void expand_rgba(const tex_obj *me, unsigned char *dst)
             case 51: dst[0] = dst[1] = dst[2] = src[0]; dst[3] = src[1]; break;
             default: memcpy(dst, src, 4); break;
         }
+    }
