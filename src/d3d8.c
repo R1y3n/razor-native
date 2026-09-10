@@ -812,3 +812,4 @@ static LONG tex_upload(tex_obj *me)
     expand_rgba(me, rgba);
     glTexSubImage2D(GL_TEXTURE_2D, 0, 0, 0, me->width, me->height,
                     GL_RGBA, GL_UNSIGNED_BYTE, rgba);
+    free(rgba);
