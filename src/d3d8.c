@@ -803,3 +803,5 @@ static LONG tex_lock_bits(tex_obj *me, void *locked)
     return 0;
 }
 static LONG tex_upload(tex_obj *me)
+{
+    if (!me->dev || !me->dev->gl || !me->bits) return 0;
