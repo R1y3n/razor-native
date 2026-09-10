@@ -792,3 +792,5 @@ static void expand_rgba(const tex_obj *me, unsigned char *dst)
             default: memcpy(dst, src, 4); break;
         }
     }
+}
+static LONG tex_lock_bits(tex_obj *me, void *locked)
