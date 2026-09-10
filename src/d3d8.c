@@ -800,3 +800,4 @@ static LONG tex_lock_bits(tex_obj *me, void *locked)
         ((DWORD *)locked)[0] = me->pitch;
         ((void **)locked)[1] = me->bits;
     }
+    return 0;
