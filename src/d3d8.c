@@ -736,3 +736,4 @@ static int fmt_bytes(DWORD format)
         case 40: case 41: return 1;              /* A8P8 / P8 */
         case 50: return 1;                       /* L8 */
         case 51: return 2;                       /* A8L8 */
+        default: return 4;
