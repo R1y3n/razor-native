@@ -728,3 +728,4 @@ static LONG WINAPI tex_get_level_desc(tex_obj *me, DWORD level, void *desc)
 }
 static int fmt_bytes(DWORD format)
 {
+    switch (format) {
