@@ -729,3 +729,5 @@ static LONG WINAPI tex_get_level_desc(tex_obj *me, DWORD level, void *desc)
 static int fmt_bytes(DWORD format)
 {
     switch (format) {
+        case 20: return 3;                       /* R8G8B8 */
+        case 21: case 22: return 4;              /* A8R8G8B8 / X8R8G8B8 */
