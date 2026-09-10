@@ -817,3 +817,4 @@ static LONG tex_upload(tex_obj *me)
 }
 static LONG WINAPI tex_lock_rect(tex_obj *me, DWORD level, void *locked,
                                  void *rect, DWORD flags)
+{
