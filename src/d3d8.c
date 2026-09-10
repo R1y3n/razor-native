@@ -732,3 +732,4 @@ static int fmt_bytes(DWORD format)
         case 20: return 3;                       /* R8G8B8 */
         case 21: case 22: return 4;              /* A8R8G8B8 / X8R8G8B8 */
         case 23: case 24: case 25: case 26: case 27:
+            return 2;                            /* 16-bit formats */
