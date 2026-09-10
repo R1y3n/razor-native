@@ -801,3 +801,4 @@ static LONG tex_lock_bits(tex_obj *me, void *locked)
         ((void **)locked)[1] = me->bits;
     }
     return 0;
+}
