@@ -719,3 +719,5 @@ static LONG WINAPI tex_get_level_desc(tex_obj *me, DWORD level, void *desc)
         memset(desc, 0, 32);
         ((DWORD *)desc)[0] = me->format;   /* Format */
         ((DWORD *)desc)[1] = 3;            /* Type = D3DRTYPE_TEXTURE */
+        ((DWORD *)desc)[3] = 1;            /* Pool = MANAGED */
+        ((DWORD *)desc)[4] = me->width * me->height * 4; /* Size */
