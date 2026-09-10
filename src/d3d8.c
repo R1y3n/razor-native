@@ -806,3 +806,4 @@ static LONG tex_upload(tex_obj *me)
 {
     if (!me->dev || !me->dev->gl || !me->bits) return 0;
     glBindTexture(GL_TEXTURE_2D, me->gltex);
+    glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
