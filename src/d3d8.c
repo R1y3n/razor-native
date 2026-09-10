@@ -805,3 +805,4 @@ static LONG tex_lock_bits(tex_obj *me, void *locked)
 static LONG tex_upload(tex_obj *me)
 {
     if (!me->dev || !me->dev->gl || !me->bits) return 0;
+    glBindTexture(GL_TEXTURE_2D, me->gltex);
