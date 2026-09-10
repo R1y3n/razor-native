@@ -832,3 +832,4 @@ static DWORD WINAPI tex_get_level_count(tex_obj *me)
 
 static LONG WINAPI surf_query(surf_obj *me, void *iid, void **out)
 {
+    (void)iid; if (out) *out = me; return 0;
