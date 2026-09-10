@@ -808,3 +808,5 @@ static LONG tex_upload(tex_obj *me)
     glBindTexture(GL_TEXTURE_2D, me->gltex);
     glPixelStorei(GL_UNPACK_ALIGNMENT, 1);
     unsigned char *rgba = malloc(me->width * me->height * 4);
+    if (!rgba) return 0;
+    expand_rgba(me, rgba);
