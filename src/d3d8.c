@@ -718,3 +718,4 @@ static LONG WINAPI tex_get_level_desc(tex_obj *me, DWORD level, void *desc)
     if (desc) {
         memset(desc, 0, 32);
         ((DWORD *)desc)[0] = me->format;   /* Format */
+        ((DWORD *)desc)[1] = 3;            /* Type = D3DRTYPE_TEXTURE */
