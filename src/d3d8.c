@@ -834,3 +834,5 @@ static LONG WINAPI surf_query(surf_obj *me, void *iid, void **out)
 {
     (void)iid; if (out) *out = me; return 0;
 }
+static DWORD WINAPI surf_addref(surf_obj *me) { return ++me->ref; }
+static DWORD WINAPI surf_release(surf_obj *me) { return --me->ref; }
