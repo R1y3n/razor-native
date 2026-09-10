@@ -739,3 +739,4 @@ static int fmt_bytes(DWORD format)
         default: return 4;
     }
 }
+/* Expand the game's texture data to 8-bit RGBA for OpenGL. */
