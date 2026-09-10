@@ -795,3 +795,4 @@ static void expand_rgba(const tex_obj *me, unsigned char *dst)
 }
 static LONG tex_lock_bits(tex_obj *me, void *locked)
 {
+    if (!me->bits) me->bits = calloc(1, me->pitch * me->height);
