@@ -821,3 +821,4 @@ static LONG WINAPI tex_lock_rect(tex_obj *me, DWORD level, void *locked,
     (void)level; (void)rect; (void)flags;
     return tex_lock_bits(me, locked);
 }
+static LONG WINAPI tex_unlock_rect(tex_obj *me, DWORD level)
