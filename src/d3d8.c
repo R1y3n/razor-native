@@ -780,3 +780,4 @@ static void expand_rgba(const tex_obj *me, unsigned char *dst)
                 dst[1] = ((v >> 5) & 0x1f) * 255 / 31;
                 dst[2] = (v & 0x1f) * 255 / 31;
                 break;
+            case 24:
