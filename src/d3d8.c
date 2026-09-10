@@ -826,3 +826,4 @@ static LONG WINAPI tex_unlock_rect(tex_obj *me, DWORD level)
     (void)level; return tex_upload(me);
 }
 static DWORD WINAPI tex_get_level_count(tex_obj *me)
+{
