@@ -740,3 +740,5 @@ static int fmt_bytes(DWORD format)
     }
 }
 /* Expand the game's texture data to 8-bit RGBA for OpenGL. */
+static void expand_rgba(const tex_obj *me, unsigned char *dst)
+{
