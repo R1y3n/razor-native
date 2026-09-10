@@ -828,3 +828,4 @@ static LONG WINAPI tex_unlock_rect(tex_obj *me, DWORD level)
 static DWORD WINAPI tex_get_level_count(tex_obj *me)
 {
     return me->levels ? me->levels : 1;
+}
