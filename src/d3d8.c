@@ -748,3 +748,4 @@ static void expand_rgba(const tex_obj *me, unsigned char *dst)
     int n = (int)(me->width * me->height);
     for (int i = 0; i < n; i++, src += bpp, dst += 4) {
         unsigned v;
+        switch (f) {
