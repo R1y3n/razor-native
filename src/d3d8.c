@@ -881,3 +881,5 @@ static LONG WINAPI dev_set_texture(dev_obj *me, DWORD stage, void *tex)
 {
     SHIM_ENTER();
     if (stage < 8) {
+        me->cur_texture[stage] = tex;
+        if (getenv("RAZOR_SHIM_TEX_LOG")) {
