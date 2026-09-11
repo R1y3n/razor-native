@@ -866,3 +866,5 @@ static void *surf_vtable[11];
 
 static LONG WINAPI tex_get_surface_level(tex_obj *me, DWORD level, void **out)
 {
+    (void)level;
+    if (!out) return 0;
