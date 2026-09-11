@@ -848,3 +848,4 @@ static LONG WINAPI surf_get_desc(surf_obj *me, void *desc)
         ((DWORD *)desc)[1] = 1;               /* Type = D3DRTYPE_SURFACE */
         ((DWORD *)desc)[3] = 1;               /* Pool = MANAGED */
         ((DWORD *)desc)[4] = me->tex->width * me->tex->height * 4;
+        ((DWORD *)desc)[6] = me->tex->width;
