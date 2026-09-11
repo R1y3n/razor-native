@@ -857,3 +857,4 @@ static LONG WINAPI surf_lock_rect(surf_obj *me, void *locked, void *rect, DWORD 
 {
     (void)rect; (void)flags; return tex_lock_bits(me->tex, locked);
 }
+static LONG WINAPI surf_unlock_rect(surf_obj *me)
