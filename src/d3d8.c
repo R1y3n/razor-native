@@ -839,3 +839,5 @@ static DWORD WINAPI surf_release(surf_obj *me) { return --me->ref; }
 static LONG WINAPI surf_get_device(surf_obj *me, void **out)
 {
     if (out) *out = me->tex->dev; return 0;
+}
+static LONG WINAPI surf_get_desc(surf_obj *me, void *desc)
