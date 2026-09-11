@@ -862,3 +862,4 @@ static LONG WINAPI surf_unlock_rect(surf_obj *me)
     return tex_upload(me->tex);
 }
 static void *tex_vtable[21];
+static void *surf_vtable[11];
