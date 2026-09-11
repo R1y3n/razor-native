@@ -894,3 +894,4 @@ static LONG WINAPI dev_set_texture(dev_obj *me, DWORD stage, void *tex)
             glActiveTexture(GL_TEXTURE0);
         }
     }
+    SHIM_LEAVE(); return 0;
