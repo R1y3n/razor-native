@@ -875,3 +875,4 @@ static LONG WINAPI tex_get_surface_level(tex_obj *me, DWORD level, void **out)
     s->tex = me;
     *out = s;
     return 0;
+}
