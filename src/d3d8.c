@@ -869,3 +869,4 @@ static LONG WINAPI tex_get_surface_level(tex_obj *me, DWORD level, void **out)
     (void)level;
     if (!out) return 0;
     surf_obj *s = calloc(1, sizeof(*s));
+    if (!s) return 0x8007000EL;
