@@ -876,3 +876,5 @@ static LONG WINAPI tex_get_surface_level(tex_obj *me, DWORD level, void **out)
     *out = s;
     return 0;
 }
+
+static LONG WINAPI dev_set_texture(dev_obj *me, DWORD stage, void *tex)
