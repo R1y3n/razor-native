@@ -902,3 +902,5 @@ static LONG WINAPI dev_create_texture(dev_obj *me, DWORD w, DWORD h, DWORD level
     SHIM_ENTER();
     (void)levels; (void)usage; (void)format; (void)pool;
     tex_obj *t = calloc(1, sizeof(*t));
+    if (!t) { SHIM_LEAVE(); return 0x8007000EL; }
+    t->vtbl = tex_vtable;
