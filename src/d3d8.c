@@ -852,3 +852,4 @@ static LONG WINAPI surf_get_desc(surf_obj *me, void *desc)
         ((DWORD *)desc)[7] = me->tex->height;
     }
     return 0;
+}
