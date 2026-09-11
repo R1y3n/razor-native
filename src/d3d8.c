@@ -873,3 +873,4 @@ static LONG WINAPI tex_get_surface_level(tex_obj *me, DWORD level, void **out)
     s->vtbl = surf_vtable;
     s->ref = 1;
     s->tex = me;
+    *out = s;
