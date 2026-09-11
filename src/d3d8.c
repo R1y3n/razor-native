@@ -896,3 +896,4 @@ static LONG WINAPI dev_set_texture(dev_obj *me, DWORD stage, void *tex)
     }
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI dev_create_texture(dev_obj *me, DWORD w, DWORD h, DWORD levels,
