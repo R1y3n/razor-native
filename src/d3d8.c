@@ -900,3 +900,4 @@ static LONG WINAPI dev_create_texture(dev_obj *me, DWORD w, DWORD h, DWORD level
                                       DWORD usage, DWORD format, DWORD pool, void **out)
 {
     SHIM_ENTER();
+    (void)levels; (void)usage; (void)format; (void)pool;
