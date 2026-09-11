@@ -890,3 +890,4 @@ static LONG WINAPI dev_set_texture(dev_obj *me, DWORD stage, void *tex)
         if (me->gl) {
             tex_obj *t = (tex_obj *)tex;
             glActiveTexture(GL_TEXTURE0 + stage);
+            glBindTexture(GL_TEXTURE_2D, t ? t->gltex : 0);
