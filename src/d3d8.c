@@ -885,3 +885,4 @@ static LONG WINAPI dev_set_texture(dev_obj *me, DWORD stage, void *tex)
         if (getenv("RAZOR_SHIM_TEX_LOG")) {
             tex_obj *t = (tex_obj *)tex;
             LOG("d3d8", "SetTexture stage=%u tex=%p gltex=%u", stage, tex,
+                t ? t->gltex : 0);
