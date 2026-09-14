@@ -968,3 +968,4 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
     o->size = off;
 }
 /* Translate D3D8 fixed-function lighting to GL.  Lit D3D vertices always have
+ * normals; screen-space/UI vertices do not, so leave GL_LIGHTING off for them
