@@ -910,3 +910,4 @@ static LONG WINAPI dev_create_texture(dev_obj *me, DWORD w, DWORD h, DWORD level
     t->height = h ? h : 1;
     t->format = format;
     t->levels = levels;
+    t->pitch = t->width * fmt_bytes(format);
