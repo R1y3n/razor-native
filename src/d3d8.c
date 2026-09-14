@@ -1017,3 +1017,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
              * position is the direction from the fragment to the light. */
             float pos[4] = {-l->direction[0], -l->direction[1], -l->direction[2], 0};
             glLightfv(li, GL_POSITION, pos);
+        } else if (l->type == 2) {
