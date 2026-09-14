@@ -974,3 +974,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
 {
     if (!me->gl) return;
     int lit = fi->normal && me->render_states[137] &&
+              !getenv("RAZOR_SHIM_LIGHT_OFF");
