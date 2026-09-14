@@ -927,3 +927,4 @@ static LONG WINAPI dev_create_image_surface(dev_obj *me, DWORD w, DWORD h,
                                             DWORD format, void **out)
 {
     return dev_create_texture(me, w, h, 1, 0, format, 0, out);
+}
