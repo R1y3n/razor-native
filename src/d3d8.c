@@ -1001,3 +1001,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
     glMatrixMode(GL_MODELVIEW);
     glPushMatrix();
     {
+        float tmp[16];
