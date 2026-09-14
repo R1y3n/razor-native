@@ -988,3 +988,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
     glMaterialfv(GL_FRONT_AND_BACK, GL_DIFFUSE, me->mat_diffuse);
     glMaterialfv(GL_FRONT_AND_BACK, GL_AMBIENT, me->mat_ambient);
     glMaterialfv(GL_FRONT_AND_BACK, GL_SPECULAR, me->mat_specular);
+    glMaterialfv(GL_FRONT_AND_BACK, GL_EMISSION, me->mat_emissive);
