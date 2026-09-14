@@ -983,3 +983,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
         return;
     }
     glEnable(GL_LIGHTING);
+    glLightModelfv(GL_LIGHT_MODEL_AMBIENT, me->ambient);
