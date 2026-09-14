@@ -936,3 +936,4 @@ typedef struct {
 
 static void fvf_parse(DWORD fvf, fvf_info *o)
 {
+    memset(o, 0, sizeof(*o));
