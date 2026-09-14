@@ -1022,3 +1022,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
             float dir[3] = {l->direction[0], l->direction[1], l->direction[2]};
             glLightfv(li, GL_POSITION, pos);
             glLightfv(li, GL_SPOT_DIRECTION, dir);
+            glLightf(li, GL_SPOT_CUTOFF, l->phi * 180.0f / 3.14159265f);
