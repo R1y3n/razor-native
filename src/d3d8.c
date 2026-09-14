@@ -952,3 +952,4 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
     o->off_pos = off;
     off += (o->rhw ? 4 : 3) * 4 + weights * 4;
     o->normal = (fvf & 0x010) ? 1 : 0;
+    if (o->normal) { o->off_norm = off; off += 12; }
