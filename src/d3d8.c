@@ -934,3 +934,5 @@ typedef struct {
     int off_pos, off_norm, off_diff, off_spec, off_tex[8];
 } fvf_info;
 
+static void fvf_parse(DWORD fvf, fvf_info *o)
+{
