@@ -938,3 +938,4 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
 {
     memset(o, 0, sizeof(*o));
     int weights = 0;
+    switch (fvf & 0x00e) {
