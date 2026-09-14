@@ -1013,3 +1013,5 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
         glLightfv(li, GL_SPECULAR, l->specular);
         glLightfv(li, GL_AMBIENT, l->ambient);
         if (l->type == 3) {
+            /* D3D DIRECTIONAL Direction is the ray direction; GL's w=0
+             * position is the direction from the fragment to the light. */
