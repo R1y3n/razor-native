@@ -931,3 +931,4 @@ static LONG WINAPI dev_create_image_surface(dev_obj *me, DWORD w, DWORD h,
 typedef struct {
     int rhw, nweights, normal, diffuse, specular, ntex, size;
     int texsz[8];
+    int off_pos, off_norm, off_diff, off_spec, off_tex[8];
