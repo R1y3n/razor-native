@@ -959,3 +959,4 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
     if (o->specular) { o->off_spec = off; off += 4; }
     o->ntex = (fvf >> 8) & 7;
     for (int i = 0; i < o->ntex; i++) {
+        /* D3DFVF_TEXCOORDSIZE bits: 0 = default 2D coords, 1..4 = explicit. */
