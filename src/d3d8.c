@@ -979,3 +979,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
     for (int i = 0; i < 8; i++) if (me->light_on[i]) any = 1;
     if (!lit || !any) {
         glDisable(GL_LIGHTING);
+        glDisable(GL_COLOR_MATERIAL);
