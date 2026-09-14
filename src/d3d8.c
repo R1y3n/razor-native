@@ -980,3 +980,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
     if (!lit || !any) {
         glDisable(GL_LIGHTING);
         glDisable(GL_COLOR_MATERIAL);
+        return;
