@@ -1002,3 +1002,5 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
     glPushMatrix();
     {
         float tmp[16];
+        mat_gl(me->view, tmp);
+        if (getenv("RAZOR_SHIM_IDENTITY")) glLoadIdentity(); else glLoadMatrixf(tmp);
