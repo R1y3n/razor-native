@@ -946,3 +946,4 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
         case 14: weights = 5; break;
         default: break;
     }
+    o->rhw = (fvf & 0x004) ? 1 : 0;
