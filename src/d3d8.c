@@ -907,3 +907,4 @@ static LONG WINAPI dev_create_texture(dev_obj *me, DWORD w, DWORD h, DWORD level
     t->ref = 1;
     t->dev = me;
     t->width = w ? w : 1;
+    t->height = h ? h : 1;
