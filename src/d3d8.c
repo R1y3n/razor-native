@@ -992,3 +992,5 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
     glMaterialf(GL_FRONT_AND_BACK, GL_SHININESS, me->mat_power);
     if (fi->diffuse) {
         glColorMaterial(GL_FRONT_AND_BACK, GL_DIFFUSE);
+        glEnable(GL_COLOR_MATERIAL);
+    } else {
