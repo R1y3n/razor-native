@@ -971,3 +971,5 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
  * normals; screen-space/UI vertices do not, so leave GL_LIGHTING off for them
  * instead of letting a missing normal turn the geometry black. */
 static void apply_lighting(dev_obj *me, const fvf_info *fi)
+{
+    if (!me->gl) return;
