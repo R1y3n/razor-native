@@ -1007,3 +1007,5 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
     }
     for (int i = 0; i < 8; i++) {
         GLenum li = GL_LIGHT0 + i;
+        if (!me->light_on[i]) { glDisable(li); continue; }
+        light8 *l = &me->lights[i];
