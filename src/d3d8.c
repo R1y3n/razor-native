@@ -964,3 +964,4 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
         o->texsz[i] = sz ? sz : 2;
         o->off_tex[i] = off;
         off += o->texsz[i] * 4;
+    }
