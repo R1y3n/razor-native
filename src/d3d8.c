@@ -953,3 +953,4 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
     off += (o->rhw ? 4 : 3) * 4 + weights * 4;
     o->normal = (fvf & 0x010) ? 1 : 0;
     if (o->normal) { o->off_norm = off; off += 12; }
+    o->diffuse = (fvf & 0x040) ? 1 : 0;
