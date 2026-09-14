@@ -1010,3 +1010,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
         if (!me->light_on[i]) { glDisable(li); continue; }
         light8 *l = &me->lights[i];
         glLightfv(li, GL_DIFFUSE, l->diffuse);
+        glLightfv(li, GL_SPECULAR, l->specular);
