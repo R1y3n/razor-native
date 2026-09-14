@@ -1012,3 +1012,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
         glLightfv(li, GL_DIFFUSE, l->diffuse);
         glLightfv(li, GL_SPECULAR, l->specular);
         glLightfv(li, GL_AMBIENT, l->ambient);
+        if (l->type == 3) {
