@@ -962,3 +962,4 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
         /* D3DFVF_TEXCOORDSIZE bits: 0 = default 2D coords, 1..4 = explicit. */
         int sz = (int)((fvf >> (16 + 2 * i)) & 3);
         o->texsz[i] = sz ? sz : 2;
+        o->off_tex[i] = off;
