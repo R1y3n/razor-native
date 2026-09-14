@@ -944,3 +944,5 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
         case 10: weights = 3; break;
         case 12: weights = 4; break;
         case 14: weights = 5; break;
+        default: break;
+    }
