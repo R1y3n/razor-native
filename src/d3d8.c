@@ -1020,3 +1020,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
         } else if (l->type == 2) {
             float pos[4] = {l->position[0], l->position[1], l->position[2], 1};
             float dir[3] = {l->direction[0], l->direction[1], l->direction[2]};
+            glLightfv(li, GL_POSITION, pos);
