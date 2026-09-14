@@ -996,3 +996,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
     } else {
         glDisable(GL_COLOR_MATERIAL);
     }
+    /* D3D lights are in world space.  GL transforms light position/direction
