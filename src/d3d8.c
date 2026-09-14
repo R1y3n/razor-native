@@ -922,3 +922,4 @@ static LONG WINAPI dev_create_texture(dev_obj *me, DWORD w, DWORD h, DWORD level
     if (out) *out = t;
     LOG("d3d8", "CreateTexture %ux%u lv=%u fmt=%u gltex=%u", w, h, levels, format, t->gltex);
     SHIM_LEAVE(); return 0;
+}
