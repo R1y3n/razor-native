@@ -986,3 +986,5 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
     glLightModelfv(GL_LIGHT_MODEL_AMBIENT, me->ambient);
     glLightModeli(GL_LIGHT_MODEL_LOCAL_VIEWER, GL_TRUE);
     glMaterialfv(GL_FRONT_AND_BACK, GL_DIFFUSE, me->mat_diffuse);
+    glMaterialfv(GL_FRONT_AND_BACK, GL_AMBIENT, me->mat_ambient);
+    glMaterialfv(GL_FRONT_AND_BACK, GL_SPECULAR, me->mat_specular);
