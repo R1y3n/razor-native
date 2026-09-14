@@ -995,3 +995,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
         glEnable(GL_COLOR_MATERIAL);
     } else {
         glDisable(GL_COLOR_MATERIAL);
+    }
