@@ -1011,3 +1011,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
         light8 *l = &me->lights[i];
         glLightfv(li, GL_DIFFUSE, l->diffuse);
         glLightfv(li, GL_SPECULAR, l->specular);
+        glLightfv(li, GL_AMBIENT, l->ambient);
