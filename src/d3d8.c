@@ -1000,3 +1000,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
      * by current modelview at glLightfv time, so set view-only matrix. */
     glMatrixMode(GL_MODELVIEW);
     glPushMatrix();
+    {
