@@ -957,3 +957,4 @@ static void fvf_parse(DWORD fvf, fvf_info *o)
     if (o->diffuse) { o->off_diff = off; off += 4; }
     o->specular = (fvf & 0x080) ? 1 : 0;
     if (o->specular) { o->off_spec = off; off += 4; }
+    o->ntex = (fvf >> 8) & 7;
