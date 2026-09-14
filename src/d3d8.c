@@ -1006,3 +1006,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
         if (getenv("RAZOR_SHIM_IDENTITY")) glLoadIdentity(); else glLoadMatrixf(tmp);
     }
     for (int i = 0; i < 8; i++) {
+        GLenum li = GL_LIGHT0 + i;
