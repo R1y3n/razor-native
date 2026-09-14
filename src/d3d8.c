@@ -915,3 +915,4 @@ static LONG WINAPI dev_create_texture(dev_obj *me, DWORD w, DWORD h, DWORD level
         glGenTextures(1, &t->gltex);
         glBindTexture(GL_TEXTURE_2D, t->gltex);
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR);
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR);
