@@ -1041,3 +1041,4 @@ static GLenum gl_primitive(DWORD type)
         case 1: return GL_POINTS;
         case 2: return GL_LINES;
         case 3: return GL_LINE_STRIP;
+        case 5: return GL_TRIANGLE_STRIP;
