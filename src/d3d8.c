@@ -1069,3 +1069,4 @@ static void bind_textures(dev_obj *me)
          * the sky change texture every frame. */
         if (t && stage_uses_texture(me, i)) {
             glEnable(GL_TEXTURE_2D);
+            glBindTexture(GL_TEXTURE_2D, t->gltex);
