@@ -1039,3 +1039,5 @@ static GLenum gl_primitive(DWORD type)
 {
     switch (type) {
         case 1: return GL_POINTS;
+        case 2: return GL_LINES;
+        case 3: return GL_LINE_STRIP;
