@@ -1068,3 +1068,4 @@ static void bind_textures(dev_obj *me)
          * texgen/texture for the following draw, so leaving it enabled made
          * the sky change texture every frame. */
         if (t && stage_uses_texture(me, i)) {
+            glEnable(GL_TEXTURE_2D);
