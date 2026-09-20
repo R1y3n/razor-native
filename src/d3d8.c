@@ -1063,3 +1063,4 @@ static void bind_textures(dev_obj *me)
         tex_obj *t = (tex_obj *)me->cur_texture[i];
         sync_texenv(me, i);
         glActiveTexture(GL_TEXTURE0 + i);
+        /* A stage with COLOROP=DISABLE must not sample its last texture.
