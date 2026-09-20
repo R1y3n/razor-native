@@ -1046,3 +1046,4 @@ static GLenum gl_primitive(DWORD type)
         default: return GL_TRIANGLES;
     }
 }
+static DWORD primitive_vertices(DWORD type, DWORD count)
