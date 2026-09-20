@@ -1058,3 +1058,4 @@ static DWORD primitive_vertices(DWORD type, DWORD count)
 }
 static void bind_textures(dev_obj *me)
 {
+    if (!me->gl) return;
