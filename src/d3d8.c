@@ -1026,3 +1026,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
             glLightf(li, GL_SPOT_EXPONENT, l->falloff);
         } else {
             float pos[4] = {l->position[0], l->position[1], l->position[2], 1};
+            glLightfv(li, GL_POSITION, pos);
