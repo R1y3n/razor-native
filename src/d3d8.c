@@ -1023,3 +1023,5 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
             glLightfv(li, GL_POSITION, pos);
             glLightfv(li, GL_SPOT_DIRECTION, dir);
             glLightf(li, GL_SPOT_CUTOFF, l->phi * 180.0f / 3.14159265f);
+            glLightf(li, GL_SPOT_EXPONENT, l->falloff);
+        } else {
