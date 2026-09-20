@@ -1055,3 +1055,5 @@ static DWORD primitive_vertices(DWORD type, DWORD count)
         case 5: case 6: return count + 2;
         default: return count * 3;
     }
+}
+static void bind_textures(dev_obj *me)
