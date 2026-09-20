@@ -1028,3 +1028,5 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
             float pos[4] = {l->position[0], l->position[1], l->position[2], 1};
             glLightfv(li, GL_POSITION, pos);
         }
+        glLightf(li, GL_CONSTANT_ATTENUATION, l->att0);
+        glLightf(li, GL_LINEAR_ATTENUATION, l->att1);
