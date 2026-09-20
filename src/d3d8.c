@@ -1052,3 +1052,4 @@ static DWORD primitive_vertices(DWORD type, DWORD count)
         case 1: return count;
         case 2: return count * 2;
         case 3: return count + 1;
+        case 5: case 6: return count + 2;
