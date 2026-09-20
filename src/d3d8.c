@@ -1036,3 +1036,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
     glPopMatrix();
 }
 static GLenum gl_primitive(DWORD type)
+{
