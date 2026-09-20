@@ -1049,3 +1049,5 @@ static GLenum gl_primitive(DWORD type)
 static DWORD primitive_vertices(DWORD type, DWORD count)
 {
     switch (type) {
+        case 1: return count;
+        case 2: return count * 2;
