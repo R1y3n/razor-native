@@ -1060,3 +1060,5 @@ static void bind_textures(dev_obj *me)
 {
     if (!me->gl) return;
     for (int i = 0; i < 8; i++) {
+        tex_obj *t = (tex_obj *)me->cur_texture[i];
+        sync_texenv(me, i);
