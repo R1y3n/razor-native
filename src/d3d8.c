@@ -1032,3 +1032,4 @@ static void apply_lighting(dev_obj *me, const fvf_info *fi)
         glLightf(li, GL_LINEAR_ATTENUATION, l->att1);
         glLightf(li, GL_QUADRATIC_ATTENUATION, l->att2);
         glEnable(li);
+    }
