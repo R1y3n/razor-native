@@ -1064,3 +1064,4 @@ static void bind_textures(dev_obj *me)
         sync_texenv(me, i);
         glActiveTexture(GL_TEXTURE0 + i);
         /* A stage with COLOROP=DISABLE must not sample its last texture.
+         * Razor uses this for the sky while reusing stage 1's reflection
