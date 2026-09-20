@@ -1047,3 +1047,4 @@ static GLenum gl_primitive(DWORD type)
     }
 }
 static DWORD primitive_vertices(DWORD type, DWORD count)
+{
