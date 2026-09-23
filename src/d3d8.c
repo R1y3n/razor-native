@@ -1083,3 +1083,4 @@ static void bind_textures(dev_obj *me)
             if (!getenv("RAZOR_SHIM_TEX_MATRIX_OFF") && count) {
                 float src[16], m[16];
                 mat_copy(src, me->texmat[i]);
+                /* D3D COUNT2/3 return 2/3 components with no projective divide;
