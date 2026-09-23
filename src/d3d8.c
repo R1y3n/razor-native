@@ -1079,3 +1079,4 @@ static void bind_textures(dev_obj *me)
         glMatrixMode(GL_TEXTURE);
         {
             DWORD ttf = me->stage_state[i][24];
+            DWORD count = ttf & 7;
