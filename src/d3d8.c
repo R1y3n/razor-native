@@ -1070,3 +1070,5 @@ static void bind_textures(dev_obj *me)
         if (t && stage_uses_texture(me, i)) {
             glEnable(GL_TEXTURE_2D);
             glBindTexture(GL_TEXTURE_2D, t->gltex);
+        } else {
+            glDisable(GL_TEXTURE_2D);
