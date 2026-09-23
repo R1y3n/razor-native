@@ -1074,3 +1074,4 @@ static void bind_textures(dev_obj *me)
             glDisable(GL_TEXTURE_2D);
             glBindTexture(GL_TEXTURE_2D, 0);
         }
+        /* D3DTS_TEXTUREi + D3DTSS_TEXTURETRANSFORMFLAGS drive the fixed
