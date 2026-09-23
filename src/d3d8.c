@@ -1081,3 +1081,5 @@ static void bind_textures(dev_obj *me)
             DWORD ttf = me->stage_state[i][24];
             DWORD count = ttf & 7;
             if (!getenv("RAZOR_SHIM_TEX_MATRIX_OFF") && count) {
+                float src[16], m[16];
+                mat_copy(src, me->texmat[i]);
