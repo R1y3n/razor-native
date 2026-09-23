@@ -1073,3 +1073,4 @@ static void bind_textures(dev_obj *me)
         } else {
             glDisable(GL_TEXTURE_2D);
             glBindTexture(GL_TEXTURE_2D, 0);
+        }
