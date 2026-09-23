@@ -1075,3 +1075,4 @@ static void bind_textures(dev_obj *me)
             glBindTexture(GL_TEXTURE_2D, 0);
         }
         /* D3DTS_TEXTUREi + D3DTSS_TEXTURETRANSFORMFLAGS drive the fixed
+         * texture-coordinate transform.  GL stores it per texture unit. */
