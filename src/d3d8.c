@@ -1093,3 +1093,4 @@ static void bind_textures(dev_obj *me)
                     src[15] = 1;
                 }
                 mat_gl(src, m);
+                glLoadMatrixf(m);
