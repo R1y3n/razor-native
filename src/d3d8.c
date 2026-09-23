@@ -1078,3 +1078,4 @@ static void bind_textures(dev_obj *me)
          * texture-coordinate transform.  GL stores it per texture unit. */
         glMatrixMode(GL_TEXTURE);
         {
+            DWORD ttf = me->stage_state[i][24];
