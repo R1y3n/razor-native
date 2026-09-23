@@ -1090,3 +1090,4 @@ static void bind_textures(dev_obj *me)
                 if (!(ttf & 0x100)) {
                     if (count <= 2) { src[8] = src[9] = src[10] = src[11] = 0; }
                     src[3] = src[7] = src[11] = 0;
+                    src[15] = 1;
