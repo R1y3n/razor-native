@@ -1085,3 +1085,4 @@ static void bind_textures(dev_obj *me)
                 mat_copy(src, me->texmat[i]);
                 /* D3D COUNT2/3 return 2/3 components with no projective divide;
                  * GL always divides by q.  Keep the D3D fourth-row translation
+                 * (elements 12..14) or scrolling sky/water textures freeze;
