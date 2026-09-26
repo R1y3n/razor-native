@@ -1174,3 +1174,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                 glEnable(GL_TEXTURE_GEN_T);
                 glEnable(GL_TEXTURE_GEN_R);
             } else {
+                /* Unknown gen mode (SPHEREMAP 0x40000 etc): fall back to FVF
