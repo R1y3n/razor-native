@@ -1201,3 +1201,4 @@ static void disable_arrays(const fvf_info *fi)
     glDisableClientState(GL_VERTEX_ARRAY);
     if (fi->normal) glDisableClientState(GL_NORMAL_ARRAY);
     if (fi->diffuse) glDisableClientState(GL_COLOR_ARRAY);
+    for (int i = 0; i < 8; i++) {
