@@ -1202,3 +1202,5 @@ static void disable_arrays(const fvf_info *fi)
     if (fi->normal) glDisableClientState(GL_NORMAL_ARRAY);
     if (fi->diffuse) glDisableClientState(GL_COLOR_ARRAY);
     for (int i = 0; i < 8; i++) {
+        glClientActiveTexture(GL_TEXTURE0 + i);
+        glActiveTexture(GL_TEXTURE0 + i);
