@@ -1178,3 +1178,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                  * texcoords so we don't render with no coordinates. */
                 int idx = (int)(raw & 7);
                 if (idx < fi->ntex) {
+                    glEnableClientState(GL_TEXTURE_COORD_ARRAY);
