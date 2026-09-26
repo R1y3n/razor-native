@@ -1209,3 +1209,4 @@ static void disable_arrays(const fvf_info *fi)
         glDisable(GL_TEXTURE_GEN_T);
         glDisable(GL_TEXTURE_GEN_R);
         glDisable(GL_TEXTURE_GEN_Q);
+    }
