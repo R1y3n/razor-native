@@ -1112,3 +1112,5 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
         glEnableClientState(GL_NORMAL_ARRAY);
         glNormalPointer(GL_FLOAT, stride, base + fi->off_norm);
     }
+    if (fi->diffuse) {
+        glEnableClientState(GL_COLOR_ARRAY);
