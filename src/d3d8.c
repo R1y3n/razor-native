@@ -1125,3 +1125,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
     static const float eye_q[4] = {0, 0, 0, 1};
     int old_mode = !!getenv("RAZOR_SHIM_TEX_INDEX_OFF");
     for (int i = 0; i < 8; i++) {
+        glClientActiveTexture(GL_TEXTURE0 + i);
