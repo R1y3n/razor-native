@@ -1146,3 +1146,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                  * specification time.  Set modelview to identity so the plane
                  * is in eye/camera space, giving camera-space position. */
                 glMatrixMode(GL_MODELVIEW);
+                glPushMatrix();
