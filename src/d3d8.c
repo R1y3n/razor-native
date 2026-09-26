@@ -1173,3 +1173,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                 glEnable(GL_TEXTURE_GEN_S);
                 glEnable(GL_TEXTURE_GEN_T);
                 glEnable(GL_TEXTURE_GEN_R);
+            } else {
