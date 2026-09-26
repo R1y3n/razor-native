@@ -1211,3 +1211,4 @@ static void disable_arrays(const fvf_info *fi)
         glDisable(GL_TEXTURE_GEN_Q);
     }
     glActiveTexture(GL_TEXTURE0);
+    glClientActiveTexture(GL_TEXTURE0);
