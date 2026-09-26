@@ -1186,3 +1186,5 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
         }
         int idx = old_mode ? i : (int)(raw & 7);
         if (idx < fi->ntex) {
+            glEnableClientState(GL_TEXTURE_COORD_ARRAY);
+            glTexCoordPointer(fi->texsz[idx], GL_FLOAT, stride, base + fi->off_tex[idx]);
