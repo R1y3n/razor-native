@@ -1102,3 +1102,5 @@ static void bind_textures(dev_obj *me)
     glActiveTexture(GL_TEXTURE0);
     glMatrixMode(GL_MODELVIEW);
 }
+static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info *fi,
+                         const DWORD tex_index[8], const DWORD tex_ttf[8],
