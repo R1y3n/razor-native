@@ -1214,3 +1214,4 @@ static void disable_arrays(const fvf_info *fi)
     glClientActiveTexture(GL_TEXTURE0);
 }
 static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
+                                         const void *verts, DWORD stride)
