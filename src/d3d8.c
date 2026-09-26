@@ -1126,3 +1126,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
     int old_mode = !!getenv("RAZOR_SHIM_TEX_INDEX_OFF");
     for (int i = 0; i < 8; i++) {
         glClientActiveTexture(GL_TEXTURE0 + i);
+        glActiveTexture(GL_TEXTURE0 + i);
