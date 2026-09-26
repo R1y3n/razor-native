@@ -1198,3 +1198,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
 }
 static void disable_arrays(const fvf_info *fi)
 {
+    glDisableClientState(GL_VERTEX_ARRAY);
