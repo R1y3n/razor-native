@@ -1139,3 +1139,5 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
         DWORD gen = raw & 0xffff0000u;
         if (gen) {
             glDisableClientState(GL_TEXTURE_COORD_ARRAY);
+            DWORD count = tex_ttf ? (tex_ttf[i] & 7) : 0;
+            if (count == 0) count = 2;
