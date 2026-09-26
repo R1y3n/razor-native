@@ -1193,3 +1193,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
             glTexCoordPointer(2, GL_FLOAT, stride, base);
         }
     }
+    glActiveTexture(GL_TEXTURE0);
