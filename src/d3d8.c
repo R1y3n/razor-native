@@ -1143,3 +1143,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
             if (count == 0) count = 2;
             if (gen == 0x20000u) {
                 /* EYE_LINEAR planes are transformed by inverse modelview at
+                 * specification time.  Set modelview to identity so the plane
