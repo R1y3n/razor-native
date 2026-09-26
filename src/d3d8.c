@@ -1095,3 +1095,4 @@ static void bind_textures(dev_obj *me)
                 mat_gl(src, m);
                 glLoadMatrixf(m);
             } else {
+                glLoadIdentity();
