@@ -1191,3 +1191,5 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
         } else {
             glDisableClientState(GL_TEXTURE_COORD_ARRAY);
             glTexCoordPointer(2, GL_FLOAT, stride, base);
+        }
+    }
