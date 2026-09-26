@@ -1159,3 +1159,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                     glTexGenfv(GL_R, GL_EYE_PLANE, eye_r);
                     glEnable(GL_TEXTURE_GEN_R);
                 }
+                if (count >= 4) {
