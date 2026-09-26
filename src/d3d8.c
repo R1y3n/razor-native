@@ -1183,3 +1183,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                 }
             }
             continue;
+        }
