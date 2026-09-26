@@ -1153,3 +1153,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                 glTexGenfv(GL_S, GL_EYE_PLANE, eye_s);
                 glTexGenfv(GL_T, GL_EYE_PLANE, eye_t);
                 glEnable(GL_TEXTURE_GEN_S);
+                glEnable(GL_TEXTURE_GEN_T);
