@@ -1172,3 +1172,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                 glTexGeni(GL_R, GL_TEXTURE_GEN_MODE, mode);
                 glEnable(GL_TEXTURE_GEN_S);
                 glEnable(GL_TEXTURE_GEN_T);
+                glEnable(GL_TEXTURE_GEN_R);
