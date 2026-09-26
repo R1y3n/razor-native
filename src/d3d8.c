@@ -1118,3 +1118,5 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
     }
     /* D3DTSS_TEXCOORDINDEX can select generated coordinates, not just one of
      * the FVF coordinate sets.  0x20000 is camera-space position; 0x10000 is
+     * camera-space normal and 0x30000 is a reflection vector. */
+    static const float eye_s[4] = {1, 0, 0, 0};
