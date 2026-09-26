@@ -1162,3 +1162,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                 if (count >= 4) {
                     glTexGeni(GL_Q, GL_TEXTURE_GEN_MODE, GL_EYE_LINEAR);
                     glTexGenfv(GL_Q, GL_EYE_PLANE, eye_q);
+                    glEnable(GL_TEXTURE_GEN_Q);
