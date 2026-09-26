@@ -1137,3 +1137,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
         }
         DWORD raw = old_mode ? 0 : tex_index[i];
         DWORD gen = raw & 0xffff0000u;
+        if (gen) {
