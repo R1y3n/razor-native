@@ -1204,3 +1204,4 @@ static void disable_arrays(const fvf_info *fi)
     for (int i = 0; i < 8; i++) {
         glClientActiveTexture(GL_TEXTURE0 + i);
         glActiveTexture(GL_TEXTURE0 + i);
+        glDisableClientState(GL_TEXTURE_COORD_ARRAY);
