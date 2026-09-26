@@ -1099,3 +1099,4 @@ static void bind_textures(dev_obj *me)
             }
         }
     }
+    glActiveTexture(GL_TEXTURE0);
