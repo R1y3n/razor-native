@@ -1142,3 +1142,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
             DWORD count = tex_ttf ? (tex_ttf[i] & 7) : 0;
             if (count == 0) count = 2;
             if (gen == 0x20000u) {
+                /* EYE_LINEAR planes are transformed by inverse modelview at
