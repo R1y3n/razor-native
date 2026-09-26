@@ -1168,3 +1168,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
             } else if (gen == 0x10000u || gen == 0x30000u) {
                 GLenum mode = gen == 0x10000u ? GL_NORMAL_MAP : GL_REFLECTION_MAP;
                 glTexGeni(GL_S, GL_TEXTURE_GEN_MODE, mode);
+                glTexGeni(GL_T, GL_TEXTURE_GEN_MODE, mode);
