@@ -1105,3 +1105,4 @@ static void bind_textures(dev_obj *me)
 static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info *fi,
                          const DWORD tex_index[8], const DWORD tex_ttf[8],
                          const int tex_active[8])
+{
