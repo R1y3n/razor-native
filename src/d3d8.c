@@ -1185,3 +1185,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
             continue;
         }
         int idx = old_mode ? i : (int)(raw & 7);
+        if (idx < fi->ntex) {
