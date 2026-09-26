@@ -1165,3 +1165,5 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                     glEnable(GL_TEXTURE_GEN_Q);
                 }
                 glPopMatrix();
+            } else if (gen == 0x10000u || gen == 0x30000u) {
+                GLenum mode = gen == 0x10000u ? GL_NORMAL_MAP : GL_REFLECTION_MAP;
