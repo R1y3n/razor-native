@@ -1133,3 +1133,5 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
         glDisable(GL_TEXTURE_GEN_Q);
         if (!tex_active[i]) {
             glDisableClientState(GL_TEXTURE_COORD_ARRAY);
+            continue;
+        }
