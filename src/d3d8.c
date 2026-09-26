@@ -1122,3 +1122,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
     static const float eye_s[4] = {1, 0, 0, 0};
     static const float eye_t[4] = {0, 1, 0, 0};
     static const float eye_r[4] = {0, 0, 1, 0};
+    static const float eye_q[4] = {0, 0, 0, 1};
