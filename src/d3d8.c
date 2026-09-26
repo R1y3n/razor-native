@@ -1177,3 +1177,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                 /* Unknown gen mode (SPHEREMAP 0x40000 etc): fall back to FVF
                  * texcoords so we don't render with no coordinates. */
                 int idx = (int)(raw & 7);
+                if (idx < fi->ntex) {
