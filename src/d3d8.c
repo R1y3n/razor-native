@@ -1164,3 +1164,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                     glTexGenfv(GL_Q, GL_EYE_PLANE, eye_q);
                     glEnable(GL_TEXTURE_GEN_Q);
                 }
+                glPopMatrix();
