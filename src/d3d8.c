@@ -1135,3 +1135,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
             glDisableClientState(GL_TEXTURE_COORD_ARRAY);
             continue;
         }
+        DWORD raw = old_mode ? 0 : tex_index[i];
