@@ -1116,3 +1116,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
         glEnableClientState(GL_COLOR_ARRAY);
         glColorPointer(4, GL_UNSIGNED_BYTE, stride, base + fi->off_diff);
     }
+    /* D3DTSS_TEXCOORDINDEX can select generated coordinates, not just one of
