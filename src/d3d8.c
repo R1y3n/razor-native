@@ -1194,3 +1194,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
         }
     }
     glActiveTexture(GL_TEXTURE0);
+    glClientActiveTexture(GL_TEXTURE0);
