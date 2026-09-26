@@ -1114,3 +1114,4 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
     }
     if (fi->diffuse) {
         glEnableClientState(GL_COLOR_ARRAY);
+        glColorPointer(4, GL_UNSIGNED_BYTE, stride, base + fi->off_diff);
