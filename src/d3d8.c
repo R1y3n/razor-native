@@ -1128,3 +1128,5 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
         glClientActiveTexture(GL_TEXTURE0 + i);
         glActiveTexture(GL_TEXTURE0 + i);
         glDisable(GL_TEXTURE_GEN_S);
+        glDisable(GL_TEXTURE_GEN_T);
+        glDisable(GL_TEXTURE_GEN_R);
