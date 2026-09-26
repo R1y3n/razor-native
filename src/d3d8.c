@@ -1107,3 +1107,5 @@ static void setup_arrays(const unsigned char *base, DWORD stride, const fvf_info
                          const int tex_active[8])
 {
     glEnableClientState(GL_VERTEX_ARRAY);
+    glVertexPointer(fi->rhw ? 4 : 3, GL_FLOAT, stride, base + fi->off_pos);
+    if (fi->normal) {
