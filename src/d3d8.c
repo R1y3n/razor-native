@@ -1230,3 +1230,4 @@ static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
         tex_index[i] = me->stage_state[i][11];
         tex_ttf[i] = me->stage_state[i][24];
         tex_active[i] = stage_active(me, i);
+    }
