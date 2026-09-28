@@ -1217,3 +1217,5 @@ static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
                                          const void *verts, DWORD stride)
 {
     SHIM_ENTER();
+    if (!me->gl || !verts || !count) {
+        LOG("d3d8", "DrawPrimitiveUP skipped type=%u count=%u gl=%p", type, count, me->gl);
