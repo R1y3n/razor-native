@@ -1258,3 +1258,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     fvf_parse(me->fvf, &fi);
     if (!stride) stride = fi.size;
     static int dbg_draw = 0;
+    if (dbg_draw++ < 2) {
