@@ -1225,3 +1225,4 @@ static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
     fvf_parse(me->fvf, &fi);
     if (!stride) stride = fi.size;
     DWORD tex_index[8], tex_ttf[8];
+    int tex_active[8];
