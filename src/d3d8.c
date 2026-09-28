@@ -1248,3 +1248,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
                                        DWORD nverts, DWORD count, const void *idx,
                                        DWORD idxfmt, const void *verts, DWORD stride)
 {
+    SHIM_ENTER();
