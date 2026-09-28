@@ -1222,3 +1222,4 @@ static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
         SHIM_LEAVE(); return 0;
     }
     fvf_info fi;
+    fvf_parse(me->fvf, &fi);
