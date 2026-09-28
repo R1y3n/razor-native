@@ -1238,3 +1238,5 @@ static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
     int force_always = me->vp_logo && fi.normal && !getenv("RAZOR_SHIM_LOGO_DEPTH_OFF");
     if (force_always) glDepthFunc(GL_ALWAYS);
     glDrawArrays(gl_primitive(type), 0, primitive_vertices(type, count));
+    if (force_always) glDepthFunc(gl_compare(me->render_states[23]));
+    disable_arrays(&fi);
