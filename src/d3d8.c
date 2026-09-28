@@ -1259,3 +1259,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     if (!stride) stride = fi.size;
     static int dbg_draw = 0;
     if (dbg_draw++ < 2) {
+        const unsigned char *v = (const unsigned char *)verts;
+        LOG("d3d8", "DRAW fvf=%#x size=%d stride=%u nverts=%u count=%u type=%u idxfmt=%u",
