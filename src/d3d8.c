@@ -1251,3 +1251,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     SHIM_ENTER();
     (void)minidx; (void)nverts;
     if (!me->gl || !verts || !idx || !count) {
+        LOG("d3d8", "DrawIndexedPrimitiveUP skipped type=%u count=%u gl=%p", type, count, me->gl);
