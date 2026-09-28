@@ -1244,3 +1244,5 @@ static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
         type, count, me->fvf, stride);
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
+                                       DWORD nverts, DWORD count, const void *idx,
