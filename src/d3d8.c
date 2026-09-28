@@ -1221,3 +1221,4 @@ static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
         LOG("d3d8", "DrawPrimitiveUP skipped type=%u count=%u gl=%p", type, count, me->gl);
         SHIM_LEAVE(); return 0;
     }
+    fvf_info fi;
