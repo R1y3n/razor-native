@@ -1240,3 +1240,4 @@ static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
     glDrawArrays(gl_primitive(type), 0, primitive_vertices(type, count));
     if (force_always) glDepthFunc(gl_compare(me->render_states[23]));
     disable_arrays(&fi);
+    LOG("d3d8", "DrawPrimitiveUP type=%u count=%u fvf=%#x stride=%u",
