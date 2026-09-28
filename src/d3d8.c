@@ -1236,3 +1236,4 @@ static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
     apply_lighting(me, &fi);
     setup_arrays((const unsigned char *)verts, stride, &fi, tex_index, tex_ttf, tex_active);
     int force_always = me->vp_logo && fi.normal && !getenv("RAZOR_SHIM_LOGO_DEPTH_OFF");
+    if (force_always) glDepthFunc(GL_ALWAYS);
