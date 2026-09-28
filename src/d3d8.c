@@ -1232,3 +1232,4 @@ static LONG WINAPI dev_draw_primitive_up(dev_obj *me, DWORD type, DWORD count,
         tex_active[i] = stage_active(me, i);
     }
     apply_matrices(me, fi.rhw);
+    bind_textures(me);
