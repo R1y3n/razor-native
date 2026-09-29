@@ -1270,3 +1270,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
         if (idx) {
             const unsigned short *ix = (const unsigned short *)idx;
             LOG("d3d8", "  idx0=%u idx1=%u idx2=%u", ix[0], ix[1], ix[2]);
+        }
+    }
