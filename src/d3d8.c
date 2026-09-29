@@ -1279,3 +1279,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
             me->cur_texture[0]);
     int logo_dbg = fi.normal && !fi.rhw && getenv("RAZOR_SHIM_LOGO_LOG");
     if (logo_dbg) {
+        tex_obj *lt = (tex_obj *)me->cur_texture[0];
