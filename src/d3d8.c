@@ -1286,3 +1286,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
             me->render_states[14], me->render_states[23], me->render_states[22],
             me->render_states[27], me->render_states[137], me->render_states[139],
             me->stage_state[0][1], me->stage_state[0][2], me->stage_state[0][11],
+            me->stage_state[0][24]);
+        for (int i = 0; i < 4; i++)
