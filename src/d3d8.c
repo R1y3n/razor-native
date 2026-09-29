@@ -1280,3 +1280,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     int logo_dbg = fi.normal && !fi.rhw && getenv("RAZOR_SHIM_LOGO_LOG");
     if (logo_dbg) {
         tex_obj *lt = (tex_obj *)me->cur_texture[0];
+        LOG("d3d8", "LOGO draw count=%u stride=%u tex0=%p tex=%ux%u fmt=%u gl=%u rs Z=%u ZW=%u ZF=%u CULL=%u BLEND=%u LIT=%u AMB=%#x stage colorop=%u arg1=%u texidx=%u tf=%u",
+            count, stride, me->cur_texture[0], lt ? lt->width : 0, lt ? lt->height : 0,
