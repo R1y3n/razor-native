@@ -1268,3 +1268,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
                 fi.rhw ? ",rhw" : "", fi.diffuse ? *(DWORD *)(v + i * stride + fi.off_diff) : 0);
         }
         if (idx) {
+            const unsigned short *ix = (const unsigned short *)idx;
