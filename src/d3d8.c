@@ -1262,3 +1262,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
         const unsigned char *v = (const unsigned char *)verts;
         LOG("d3d8", "DRAW fvf=%#x size=%d stride=%u nverts=%u count=%u type=%u idxfmt=%u",
             me->fvf, fi.size, stride, nverts, count, type, idxfmt);
+        for (int i = 0; i < 3 && i < (int)nverts; i++) {
