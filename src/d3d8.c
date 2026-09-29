@@ -1265,3 +1265,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
         for (int i = 0; i < 3 && i < (int)nverts; i++) {
             const float *p = (const float *)(v + i * stride + fi.off_pos);
             LOG("d3d8", "  v%d pos=(%f,%f,%f%s) diff=%#x", i, p[0], p[1], p[2],
+                fi.rhw ? ",rhw" : "", fi.diffuse ? *(DWORD *)(v + i * stride + fi.off_diff) : 0);
+        }
