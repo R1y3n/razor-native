@@ -1272,3 +1272,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
             LOG("d3d8", "  idx0=%u idx1=%u idx2=%u", ix[0], ix[1], ix[2]);
         }
     }
+    if (getenv("RAZOR_SHIM_DRAW_LOG"))
