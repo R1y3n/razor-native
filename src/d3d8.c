@@ -1274,3 +1274,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     }
     if (getenv("RAZOR_SHIM_DRAW_LOG"))
         LOG("d3d8", "DRAWSEQ fvf=%#x count=%u Z=%u ZW=%u ZF=%u CULL=%u BLEND=%u tex0=%p",
+            me->fvf, count, me->render_states[7], me->render_states[14],
