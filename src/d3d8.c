@@ -1288,3 +1288,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
             me->stage_state[0][1], me->stage_state[0][2], me->stage_state[0][11],
             me->stage_state[0][24]);
         for (int i = 0; i < 4; i++)
+            LOG("d3d8", "LOGO m%d %f %f %f %f", i, me->world[i*4], me->world[i*4+1],
