@@ -1299,3 +1299,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
                 p[0], p[1], p[2], nn[0], nn[1], nn[2], tc[0], tc[1]);
         }
     }
+    DWORD tex_index[8], tex_ttf[8];
