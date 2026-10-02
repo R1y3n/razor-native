@@ -1317,3 +1317,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
         glDisable(GL_TEXTURE_2D);
         glColor4f(1, 1, 1, 1);
     }
+    int force_always = me->vp_logo && fi.normal && !getenv("RAZOR_SHIM_LOGO_DEPTH_OFF");
+    if (force_always) glDepthFunc(GL_ALWAYS);
