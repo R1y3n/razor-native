@@ -1316,3 +1316,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     if (logo_dbg && getenv("RAZOR_SHIM_LOGO_FLAT")) {
         glDisable(GL_TEXTURE_2D);
         glColor4f(1, 1, 1, 1);
+    }
