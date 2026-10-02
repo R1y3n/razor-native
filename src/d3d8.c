@@ -1307,3 +1307,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
         tex_active[i] = stage_active(me, i);
     }
     apply_matrices(me, fi.rhw);
+    bind_textures(me);
+    apply_lighting(me, &fi);
