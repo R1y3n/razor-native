@@ -1312,3 +1312,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     setup_arrays((const unsigned char *)verts, stride, &fi, tex_index, tex_ttf, tex_active);
     GLenum itype = idxfmt == 102 ? GL_UNSIGNED_INT : GL_UNSIGNED_SHORT;
     if (logo_dbg && getenv("RAZOR_SHIM_LOGO_ALWAYS")) glDepthFunc(GL_ALWAYS);
+    if (logo_dbg && getenv("RAZOR_SHIM_LOGO_NOZ")) glDisable(GL_DEPTH_TEST);
+    if (logo_dbg && getenv("RAZOR_SHIM_LOGO_FLAT")) {
