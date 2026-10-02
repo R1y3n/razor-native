@@ -1306,3 +1306,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
         tex_ttf[i] = me->stage_state[i][24];
         tex_active[i] = stage_active(me, i);
     }
+    apply_matrices(me, fi.rhw);
