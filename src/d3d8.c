@@ -1294,3 +1294,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
         for (int i = 0; i < 3 && i < (int)nverts; i++) {
             const float *p = (const float *)(v + i * stride + fi.off_pos);
             const float *nn = (const float *)(v + i * stride + fi.off_norm);
+            const float *tc = (const float *)(v + i * stride + fi.off_tex[0]);
