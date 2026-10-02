@@ -1309,3 +1309,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     apply_matrices(me, fi.rhw);
     bind_textures(me);
     apply_lighting(me, &fi);
+    setup_arrays((const unsigned char *)verts, stride, &fi, tex_index, tex_ttf, tex_active);
