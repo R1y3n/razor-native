@@ -1319,3 +1319,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     }
     int force_always = me->vp_logo && fi.normal && !getenv("RAZOR_SHIM_LOGO_DEPTH_OFF");
     if (force_always) glDepthFunc(GL_ALWAYS);
+    glDrawElements(gl_primitive(type), primitive_vertices(type, count),
