@@ -1321,3 +1321,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     if (force_always) glDepthFunc(GL_ALWAYS);
     glDrawElements(gl_primitive(type), primitive_vertices(type, count),
                    itype, idx);
+    if (force_always) glDepthFunc(gl_compare(me->render_states[23]));
