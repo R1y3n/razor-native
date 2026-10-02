@@ -1304,3 +1304,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     for (int i = 0; i < 8; i++) {
         tex_index[i] = me->stage_state[i][11];
         tex_ttf[i] = me->stage_state[i][24];
+        tex_active[i] = stage_active(me, i);
