@@ -1295,3 +1295,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
             const float *p = (const float *)(v + i * stride + fi.off_pos);
             const float *nn = (const float *)(v + i * stride + fi.off_norm);
             const float *tc = (const float *)(v + i * stride + fi.off_tex[0]);
+            LOG("d3d8", "LOGO v%d pos=%f,%f,%f n=%f,%f,%f uv=%f,%f", i,
