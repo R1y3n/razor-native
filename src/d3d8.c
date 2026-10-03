@@ -1345,3 +1345,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
             LOG("d3d8", "LOGO vp=%d,%d,%d,%d scissor=%d,%d,%d,%d on=%d range=%f,%f z=%f rgba=%u,%u,%u,%u",
                 vp[0], vp[1], vp[2], vp[3], sc[0], sc[1], sc[2], sc[3], sc_on,
                 dr[0], dr[1], zpx, cpx[0], cpx[1], cpx[2], cpx[3]);
+        }
