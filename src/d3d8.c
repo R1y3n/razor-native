@@ -1330,3 +1330,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
         glGetIntegerv(GL_DEPTH_WRITEMASK, &dmask);
         glGetBooleanv(GL_DEPTH_TEST, (GLboolean *)&denab);
         glGetFloatv(GL_DEPTH_CLEAR_VALUE, &dclear);
+        LOG("d3d8", "LOGO glerr=%#x GL depth func=%#x bits=%d test=%d mask=%d clear=%f",
