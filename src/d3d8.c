@@ -1374,3 +1374,4 @@ static LONG WINAPI dev_set_render_target(dev_obj *me, void *target, void *z)
 static void *dev_vtable[DEV8_VTABLE_SIZE];
 
 static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWND hwnd,
+                                     DWORD behavior, void *pp, void **out)
