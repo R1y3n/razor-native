@@ -1395,3 +1395,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
      * Razor's sun light was ignored and only the baked texture/emissive
      * shading remained.  The default material also has a white ambient
      * component. */
+    dev->render_states[137] = TRUE; /* D3DRS_LIGHTING */
