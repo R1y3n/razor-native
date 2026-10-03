@@ -1333,3 +1333,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
         LOG("d3d8", "LOGO glerr=%#x GL depth func=%#x bits=%d test=%d mask=%d clear=%f",
             glGetError(), dfunc, dbits, denab, dmask, dclear);
         if (getenv("RAZOR_SHIM_LOGO_DEPTH")) {
+            int vp[4] = {0}, sc[4] = {0}, sc_on = 0;
+            float dr[2] = {-1, -1}, zpx = -2;
