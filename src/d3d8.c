@@ -1353,3 +1353,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     LOG("d3d8", "DrawIndexedPrimitiveUP type=%u count=%u fvf=%#x stride=%u idx=%u",
         type, count, me->fvf, stride, idxfmt);
     SHIM_LEAVE(); return 0;
+}
