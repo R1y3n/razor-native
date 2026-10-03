@@ -1324,3 +1324,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     if (force_always) glDepthFunc(gl_compare(me->render_states[23]));
     if (logo_dbg) {
         int dfunc = 0, dbits = 0, denab = 0, dmask = 0;
+        float dclear = -1;
