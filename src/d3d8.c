@@ -1393,3 +1393,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     for (int i = 1; i < 8; i++) dev->stage_state[i][1] = D3DTOP_DISABLE_D8;
     /* D3D8 leaves fixed-function lighting enabled by default.  Without this
      * Razor's sun light was ignored and only the baked texture/emissive
+     * shading remained.  The default material also has a white ambient
