@@ -1404,3 +1404,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     dev->vtbl = malloc(sizeof(void *) * DEV8_VTABLE_SIZE);
     memcpy(dev->vtbl, dev_vtable, sizeof(void *) * DEV8_VTABLE_SIZE);
     dev->ref = 1;
+    dev->d3d = me;
