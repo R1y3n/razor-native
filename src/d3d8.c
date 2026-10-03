@@ -1385,3 +1385,5 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     mat_identity(dev->proj);
     for (int i = 0; i < 8; i++) mat_identity(dev->texmat[i]);
     /* D3D8 defaults: stage 0 selects the texture; stages 1-7 are disabled. */
+    dev->stage_state[0][1] = D3DTOP_SELECTARG1_D8;
+    dev->stage_state[0][2] = D3DTA_TEXTURE_D8;
