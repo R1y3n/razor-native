@@ -1337,3 +1337,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
             float dr[2] = {-1, -1}, zpx = -2;
             glGetIntegerv(GL_VIEWPORT, vp);
             glGetIntegerv(GL_SCISSOR_BOX, sc);
+            glGetBooleanv(GL_SCISSOR_TEST, (GLboolean *)&sc_on);
