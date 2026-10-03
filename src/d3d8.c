@@ -1377,3 +1377,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
                                      DWORD behavior, void *pp, void **out)
 {
     SHIM_ENTER();
+    extern void *user32_get_sdl_window(HWND hwnd);
