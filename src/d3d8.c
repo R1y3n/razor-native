@@ -1325,3 +1325,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     if (logo_dbg) {
         int dfunc = 0, dbits = 0, denab = 0, dmask = 0;
         float dclear = -1;
+        glGetIntegerv(GL_DEPTH_FUNC, &dfunc);
