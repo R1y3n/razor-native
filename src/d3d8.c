@@ -1372,3 +1372,4 @@ static LONG WINAPI dev_set_render_target(dev_obj *me, void *target, void *z)
 }
 
 static void *dev_vtable[DEV8_VTABLE_SIZE];
+
