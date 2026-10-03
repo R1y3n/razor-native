@@ -1409,3 +1409,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     if (pp) {
         dev->width = ((DWORD *)pp)[0];
         dev->height = ((DWORD *)pp)[1];
+    }
