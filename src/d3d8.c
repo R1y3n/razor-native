@@ -1398,3 +1398,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     dev->render_states[137] = TRUE; /* D3DRS_LIGHTING */
     color_from_dword(0x00000000, dev->ambient);
     color_from_dword(0xffffffff, dev->mat_diffuse);
+    color_from_dword(0xffffffff, dev->mat_ambient);
