@@ -1367,3 +1367,4 @@ static LONG WINAPI dev_get_depth_stencil(dev_obj *me, void **out)
     SHIM_ENTER(); if (out) *out = NULL; SHIM_LEAVE(); return 0;
 }
 static LONG WINAPI dev_set_render_target(dev_obj *me, void *target, void *z)
+{
