@@ -1349,3 +1349,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
     }
     if (logo_dbg && getenv("RAZOR_SHIM_LOGO_NOZ")) glEnable(GL_DEPTH_TEST);
     if (logo_dbg && getenv("RAZOR_SHIM_LOGO_ALWAYS")) glDepthFunc(GL_LEQUAL);
+    disable_arrays(&fi);
+    LOG("d3d8", "DrawIndexedPrimitiveUP type=%u count=%u fvf=%#x stride=%u idx=%u",
