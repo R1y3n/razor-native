@@ -1338,3 +1338,5 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
             glGetIntegerv(GL_VIEWPORT, vp);
             glGetIntegerv(GL_SCISSOR_BOX, sc);
             glGetBooleanv(GL_SCISSOR_TEST, (GLboolean *)&sc_on);
+            glGetFloatv(GL_DEPTH_RANGE, dr);
+            glReadPixels(100, 200, 1, 1, GL_DEPTH_COMPONENT, GL_FLOAT, &zpx);
