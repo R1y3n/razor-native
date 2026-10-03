@@ -1388,3 +1388,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     dev->stage_state[0][1] = D3DTOP_SELECTARG1_D8;
     dev->stage_state[0][2] = D3DTA_TEXTURE_D8;
     dev->stage_state[0][3] = D3DTA_CURRENT_D8;
+    dev->stage_state[0][4] = D3DTOP_SELECTARG1_D8;
