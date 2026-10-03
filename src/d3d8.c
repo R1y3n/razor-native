@@ -1380,3 +1380,5 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     extern void *user32_get_sdl_window(HWND hwnd);
     g_com_kind = "device";
     dev_obj *dev = calloc(1, sizeof(*dev));
+    mat_identity(dev->world);
+    mat_identity(dev->view);
