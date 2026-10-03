@@ -1347,3 +1347,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
                 dr[0], dr[1], zpx, cpx[0], cpx[1], cpx[2], cpx[3]);
         }
     }
+    if (logo_dbg && getenv("RAZOR_SHIM_LOGO_NOZ")) glEnable(GL_DEPTH_TEST);
