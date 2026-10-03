@@ -1341,3 +1341,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
             glGetFloatv(GL_DEPTH_RANGE, dr);
             glReadPixels(100, 200, 1, 1, GL_DEPTH_COMPONENT, GL_FLOAT, &zpx);
             unsigned char cpx[4] = {0};
+            glReadPixels(100, 200, 1, 1, GL_RGBA, GL_UNSIGNED_BYTE, cpx);
