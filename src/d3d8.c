@@ -1400,3 +1400,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     color_from_dword(0xffffffff, dev->mat_diffuse);
     color_from_dword(0xffffffff, dev->mat_ambient);
     color_from_dword(0x00000000, dev->mat_specular);
+    color_from_dword(0x00000000, dev->mat_emissive);
