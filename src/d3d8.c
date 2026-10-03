@@ -1357,3 +1357,4 @@ static LONG WINAPI dev_draw_indexed_up(dev_obj *me, DWORD type, DWORD minidx,
 static LONG WINAPI dev_get_front_buffer(dev_obj *me, void *surface)
 {
     SHIM_ENTER(); SHIM_LEAVE(); return 0;
+}
