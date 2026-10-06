@@ -1433,3 +1433,5 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     LOG("d3d8", "CreateDevice hwnd=%p gl=%p", hwnd, dev->gl);
     SHIM_LEAVE();
     return 0;
+}
+
