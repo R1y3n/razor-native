@@ -1421,3 +1421,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
         glViewport(0, 0, dev->width, dev->height);
         glEnable(GL_DEPTH_TEST);
         glTexEnvf(GL_TEXTURE_ENV, GL_TEXTURE_ENV_MODE, GL_MODULATE);
+        glClearColor(0, 0, 0, 1);
