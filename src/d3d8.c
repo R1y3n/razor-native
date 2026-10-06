@@ -1419,3 +1419,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     if (!dev->gl) LOG("d3d8", "SDL_GL_CreateContext failed: %s", SDL_GetError());
     else {
         glViewport(0, 0, dev->width, dev->height);
+        glEnable(GL_DEPTH_TEST);
