@@ -1437,3 +1437,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
 
 /* ---------------- entry point ---------------- */
 static void *WINAPI Direct3DCreate8(DWORD sdk)
+{
