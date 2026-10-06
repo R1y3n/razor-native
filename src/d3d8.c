@@ -1426,3 +1426,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
             fprintf(stderr, "[d3d8] GL_RENDERER=%s GL_VERSION=%s\n",
                     (const char *)glGetString(GL_RENDERER),
                     (const char *)glGetString(GL_VERSION));
+            fflush(stderr);
