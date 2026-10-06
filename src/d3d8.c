@@ -1416,3 +1416,4 @@ static LONG WINAPI d3d_create_device(d3d_obj *me, DWORD adapter, DWORD type, HWN
     SDL_GL_SetAttribute(SDL_GL_DOUBLEBUFFER, 1);
     SDL_GL_SetAttribute(SDL_GL_DEPTH_SIZE, 24);
     if (dev->window) dev->gl = SDL_GL_CreateContext(dev->window);
+    if (!dev->gl) LOG("d3d8", "SDL_GL_CreateContext failed: %s", SDL_GetError());
