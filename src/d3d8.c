@@ -1500,3 +1500,4 @@ void d3d8_init(void)
     memset(tex_vtable, 0, sizeof(tex_vtable));
     tex_vtable[0] = (void *)tex_query;
     tex_vtable[1] = (void *)tex_addref;
+    tex_vtable[2] = (void *)tex_release;
