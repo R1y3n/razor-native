@@ -1521,3 +1521,4 @@ void d3d8_init(void)
     memset(surf_vtable, 0, sizeof(surf_vtable));
     surf_vtable[0] = (void *)surf_query;
     surf_vtable[1] = (void *)surf_addref;
+    surf_vtable[2] = (void *)surf_release;
