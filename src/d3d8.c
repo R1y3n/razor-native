@@ -1513,3 +1513,4 @@ void d3d8_init(void)
     tex_vtable[12] = (void *)tex_stub0;  /* GetLOD */
     tex_vtable[13] = (void *)tex_get_level_count;
     tex_vtable[14] = (void *)tex_get_level_desc;
+    tex_vtable[15] = (void *)tex_get_surface_level;
