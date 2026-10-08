@@ -1443,3 +1443,5 @@ static void *WINAPI Direct3DCreate8(DWORD sdk)
     me->vtbl = d3d_vtable;
     me->ref = 1;
     LOG("d3d8", "Direct3DCreate8(sdk=%u)", sdk);
+    SHIM_LEAVE();
+    return me;
