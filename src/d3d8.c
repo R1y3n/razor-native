@@ -1466,3 +1466,4 @@ void d3d8_init(void)
 
     memcpy(dev_vtable, dev8_vtbl, sizeof(dev_vtable));
     dev_vtable[0] = (void *)dev_query_interface;
+    dev_vtable[1] = (void *)dev_addref;
