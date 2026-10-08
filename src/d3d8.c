@@ -1515,3 +1515,4 @@ void d3d8_init(void)
     tex_vtable[14] = (void *)tex_get_level_desc;
     tex_vtable[15] = (void *)tex_get_surface_level;
     tex_vtable[16] = (void *)tex_lock_rect;
+    tex_vtable[17] = (void *)tex_unlock_rect;
