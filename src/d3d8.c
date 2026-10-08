@@ -1464,3 +1464,5 @@ void d3d8_init(void)
     d3d_vtable[14] = (void *)d3d_get_adapter_monitor;
     d3d_vtable[15] = (void *)d3d_create_device;
 
+    memcpy(dev_vtable, dev8_vtbl, sizeof(dev_vtable));
+    dev_vtable[0] = (void *)dev_query_interface;
