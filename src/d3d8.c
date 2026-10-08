@@ -1484,3 +1484,4 @@ void d3d8_init(void)
     dev_vtable[36] = (void *)dev_clear;
     dev_vtable[37] = (void *)dev_set_transform;
     dev_vtable[40] = (void *)dev_set_viewport;
+    dev_vtable[42] = (void *)dev_set_material;
