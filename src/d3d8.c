@@ -1504,3 +1504,4 @@ void d3d8_init(void)
     tex_vtable[3] = (void *)tex_get_device;
     tex_vtable[4] = (void *)tex_stub4;
     tex_vtable[5] = (void *)tex_stub3;
+    tex_vtable[6] = (void *)tex_stub1;
