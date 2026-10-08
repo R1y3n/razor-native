@@ -1461,3 +1461,4 @@ void d3d8_init(void)
     d3d_vtable[9] = (void *)d3d_check_device;
     d3d_vtable[10] = (void *)d3d_check_format;
     d3d_vtable[13] = (void *)d3d_get_device_caps;
+    d3d_vtable[14] = (void *)d3d_get_adapter_monitor;
