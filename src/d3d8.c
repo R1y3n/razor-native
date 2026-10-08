@@ -1519,3 +1519,4 @@ void d3d8_init(void)
     tex_vtable[18] = (void *)tex_stub1;  /* AddDirtyRect */
 
     memset(surf_vtable, 0, sizeof(surf_vtable));
+    surf_vtable[0] = (void *)surf_query;
