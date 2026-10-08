@@ -1477,3 +1477,4 @@ void d3d8_init(void)
     dev_vtable[27] = (void *)dev_create_image_surface;
     dev_vtable[30] = (void *)dev_get_front_buffer;
     dev_vtable[31] = (void *)dev_set_render_target;
+    dev_vtable[32] = (void *)dev_get_render_target;
