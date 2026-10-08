@@ -1445,3 +1445,4 @@ static void *WINAPI Direct3DCreate8(DWORD sdk)
     LOG("d3d8", "Direct3DCreate8(sdk=%u)", sdk);
     SHIM_LEAVE();
     return me;
+}
