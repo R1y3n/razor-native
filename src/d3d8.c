@@ -1452,3 +1452,4 @@ void d3d8_init(void)
     memcpy(d3d_vtable, d3d8_vtbl, sizeof(d3d_vtable));
     d3d_vtable[0] = (void *)d3d_query_interface;
     d3d_vtable[1] = (void *)d3d_addref;
+    d3d_vtable[2] = (void *)d3d_release;
