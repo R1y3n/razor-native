@@ -1446,3 +1446,4 @@ static void *WINAPI Direct3DCreate8(DWORD sdk)
     SHIM_LEAVE();
     return me;
 }
+
