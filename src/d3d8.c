@@ -1442,3 +1442,4 @@ static void *WINAPI Direct3DCreate8(DWORD sdk)
     d3d_obj *me = calloc(1, sizeof(*me));
     me->vtbl = d3d_vtable;
     me->ref = 1;
+    LOG("d3d8", "Direct3DCreate8(sdk=%u)", sdk);
