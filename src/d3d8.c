@@ -1509,3 +1509,4 @@ void d3d8_init(void)
     tex_vtable[8] = (void *)tex_stub0;
     tex_vtable[9] = (void *)tex_stub0;
     tex_vtable[10] = (void *)tex_stub0;
+    tex_vtable[11] = (void *)tex_stub1;  /* SetLOD */
