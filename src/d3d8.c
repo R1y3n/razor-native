@@ -1447,3 +1447,4 @@ static void *WINAPI Direct3DCreate8(DWORD sdk)
     return me;
 }
 
+void d3d8_init(void)
