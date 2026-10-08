@@ -1490,3 +1490,5 @@ void d3d8_init(void)
     dev_vtable[50] = (void *)dev_set_render_state;
     dev_vtable[60] = (void *)dev_get_texture;
     dev_vtable[61] = (void *)dev_set_texture;
+    dev_vtable[62] = (void *)dev_get_texture_stage_state;
+    dev_vtable[63] = (void *)dev_set_texture_stage_state;
