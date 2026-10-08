@@ -1494,3 +1494,4 @@ void d3d8_init(void)
     dev_vtable[63] = (void *)dev_set_texture_stage_state;
     dev_vtable[64] = (void *)dev_validate_device;
     dev_vtable[72] = (void *)dev_draw_primitive_up;
+    dev_vtable[73] = (void *)dev_draw_indexed_up;
