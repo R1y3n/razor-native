@@ -1456,3 +1456,4 @@ void d3d8_init(void)
     d3d_vtable[4] = (void *)d3d_get_adapter_count;
     d3d_vtable[5] = (void *)d3d_get_adapter_identifier;
     d3d_vtable[6] = (void *)d3d_get_adapter_mode_count;
+    d3d_vtable[7] = (void *)d3d_enum_adapter_modes;
