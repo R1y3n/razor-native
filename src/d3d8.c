@@ -1482,3 +1482,4 @@ void d3d8_init(void)
     dev_vtable[34] = (void *)dev_begin_scene;
     dev_vtable[35] = (void *)dev_end_scene;
     dev_vtable[36] = (void *)dev_clear;
+    dev_vtable[37] = (void *)dev_set_transform;
