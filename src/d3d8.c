@@ -1496,3 +1496,5 @@ void d3d8_init(void)
     dev_vtable[72] = (void *)dev_draw_primitive_up;
     dev_vtable[73] = (void *)dev_draw_indexed_up;
     dev_vtable[76] = (void *)dev_set_vertex_shader;
+
+    memset(tex_vtable, 0, sizeof(tex_vtable));
