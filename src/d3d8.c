@@ -1453,3 +1453,4 @@ void d3d8_init(void)
     d3d_vtable[0] = (void *)d3d_query_interface;
     d3d_vtable[1] = (void *)d3d_addref;
     d3d_vtable[2] = (void *)d3d_release;
+    d3d_vtable[4] = (void *)d3d_get_adapter_count;
