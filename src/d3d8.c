@@ -1448,3 +1448,5 @@ static void *WINAPI Direct3DCreate8(DWORD sdk)
 }
 
 void d3d8_init(void)
+{
+    memcpy(d3d_vtable, d3d8_vtbl, sizeof(d3d_vtable));
