@@ -1441,3 +1441,4 @@ static void *WINAPI Direct3DCreate8(DWORD sdk)
     SHIM_ENTER();
     d3d_obj *me = calloc(1, sizeof(*me));
     me->vtbl = d3d_vtable;
+    me->ref = 1;
