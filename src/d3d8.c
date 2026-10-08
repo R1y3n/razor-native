@@ -1488,3 +1488,4 @@ void d3d8_init(void)
     dev_vtable[44] = (void *)dev_set_light;
     dev_vtable[46] = (void *)dev_light_enable;
     dev_vtable[50] = (void *)dev_set_render_state;
+    dev_vtable[60] = (void *)dev_get_texture;
