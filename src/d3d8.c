@@ -1495,3 +1495,4 @@ void d3d8_init(void)
     dev_vtable[64] = (void *)dev_validate_device;
     dev_vtable[72] = (void *)dev_draw_primitive_up;
     dev_vtable[73] = (void *)dev_draw_indexed_up;
+    dev_vtable[76] = (void *)dev_set_vertex_shader;
