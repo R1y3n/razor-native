@@ -1468,3 +1468,4 @@ void d3d8_init(void)
     dev_vtable[0] = (void *)dev_query_interface;
     dev_vtable[1] = (void *)dev_addref;
     dev_vtable[2] = (void *)dev_release;
+    dev_vtable[4] = (void *)dev_get_available_texture_mem;
