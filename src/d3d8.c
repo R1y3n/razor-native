@@ -1498,3 +1498,4 @@ void d3d8_init(void)
     dev_vtable[76] = (void *)dev_set_vertex_shader;
 
     memset(tex_vtable, 0, sizeof(tex_vtable));
+    tex_vtable[0] = (void *)tex_query;
