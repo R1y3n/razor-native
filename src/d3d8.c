@@ -1479,3 +1479,4 @@ void d3d8_init(void)
     dev_vtable[31] = (void *)dev_set_render_target;
     dev_vtable[32] = (void *)dev_get_render_target;
     dev_vtable[33] = (void *)dev_get_depth_stencil;
+    dev_vtable[34] = (void *)dev_begin_scene;
