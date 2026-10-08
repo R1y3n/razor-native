@@ -1474,3 +1474,4 @@ void d3d8_init(void)
     dev_vtable[14] = (void *)dev_reset;
     dev_vtable[15] = (void *)dev_present;
     dev_vtable[20] = (void *)dev_create_texture;
+    dev_vtable[27] = (void *)dev_create_image_surface;
