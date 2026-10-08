@@ -1471,3 +1471,4 @@ void d3d8_init(void)
     dev_vtable[4] = (void *)dev_get_available_texture_mem;
     dev_vtable[7] = (void *)dev_get_device_caps;
     dev_vtable[8] = (void *)dev_get_display_mode;
+    dev_vtable[14] = (void *)dev_reset;
