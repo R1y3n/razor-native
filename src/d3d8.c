@@ -1517,3 +1517,5 @@ void d3d8_init(void)
     tex_vtable[16] = (void *)tex_lock_rect;
     tex_vtable[17] = (void *)tex_unlock_rect;
     tex_vtable[18] = (void *)tex_stub1;  /* AddDirtyRect */
+
+    memset(surf_vtable, 0, sizeof(surf_vtable));
