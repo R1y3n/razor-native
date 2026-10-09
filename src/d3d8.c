@@ -1526,3 +1526,4 @@ void d3d8_init(void)
     surf_vtable[4] = (void *)tex_stub4;
     surf_vtable[5] = (void *)tex_stub3;
     surf_vtable[6] = (void *)tex_stub1;
+    surf_vtable[7] = (void *)tex_stub2;
