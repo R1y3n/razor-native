@@ -34,3 +34,5 @@ static LONG WINAPI di_set_coop(di_obj *me, HWND hwnd, DWORD flags)
         SDL_Window *window = (SDL_Window *)user32_get_sdl_window(hwnd);
         if (window) SDL_SetWindowMouseGrab(window, SDL_TRUE);
         SDL_ShowCursor(SDL_ENABLE);
+    }
+    SHIM_LEAVE(); return 0;
