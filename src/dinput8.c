@@ -43,3 +43,4 @@ static LONG WINAPI di_poll(di_obj *me) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
 static LONG WINAPI di_set_property(di_obj *me, void *guid, DWORD what, void *data)
 {
     SHIM_ENTER();
+    if (getenv("RAZOR_SHIM_INPUT_LOG"))
