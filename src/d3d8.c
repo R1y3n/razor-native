@@ -1532,3 +1532,4 @@ void d3d8_init(void)
     surf_vtable[10] = (void *)surf_unlock_rect;
 
     registry_add("D3D8.dll", "Direct3DCreate8", (shim_fn_t)Direct3DCreate8);
+}
