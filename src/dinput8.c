@@ -36,3 +36,4 @@ static LONG WINAPI di_set_coop(di_obj *me, HWND hwnd, DWORD flags)
         SDL_ShowCursor(SDL_ENABLE);
     }
     SHIM_LEAVE(); return 0;
+}
