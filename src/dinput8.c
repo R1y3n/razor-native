@@ -49,3 +49,4 @@ static LONG WINAPI di_set_property(di_obj *me, void *guid, DWORD what, void *dat
             (unsigned)(uintptr_t)data);
     SHIM_LEAVE(); return 0;
 }
+/* DIDEVICEOBJECTDATA is 20 bytes on 32-bit Windows.  The game consumes
