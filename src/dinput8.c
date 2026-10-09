@@ -10,3 +10,4 @@ static LONG WINAPI di_stub(void *me) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
 static LONG WINAPI di_query(di_obj *me, void *iid, void **out)
 {
     SHIM_ENTER(); if (out) *out = me; SHIM_LEAVE(); return 0;
+}
