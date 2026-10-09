@@ -31,3 +31,4 @@ static LONG WINAPI di_set_coop(di_obj *me, HWND hwnd, DWORD flags)
      * in the same units Wine reports. */
     if (me->is_mouse && !getenv("RAZOR_SHIM_MOUSE_GRAB_OFF")) {
         extern void *user32_get_sdl_window(HWND hwnd);
+        SDL_Window *window = (SDL_Window *)user32_get_sdl_window(hwnd);
