@@ -3,3 +3,5 @@
 #include "shim.h"
 #include <SDL2/SDL.h>
 #include <string.h>
+
+typedef struct { void **vtbl; int ref; int is_mouse; int is_keyboard; } di_obj;
