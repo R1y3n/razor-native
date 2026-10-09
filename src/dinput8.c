@@ -13,3 +13,5 @@ static LONG WINAPI di_query(di_obj *me, void *iid, void **out)
 }
 static DWORD WINAPI di_addref(di_obj *me) { return ++me->ref; }
 static DWORD WINAPI di_release(di_obj *me) { return --me->ref; }
+static LONG WINAPI di_set_data_format(di_obj *me, const void *fmt)
+{
