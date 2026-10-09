@@ -50,3 +50,5 @@ static LONG WINAPI di_set_property(di_obj *me, void *guid, DWORD what, void *dat
     SHIM_LEAVE(); return 0;
 }
 /* DIDEVICEOBJECTDATA is 20 bytes on 32-bit Windows.  The game consumes
+ * buffered press/release events through GetDeviceData; GetDeviceState alone
+ * only updates its held-key flags. */
