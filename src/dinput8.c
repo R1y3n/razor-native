@@ -24,3 +24,5 @@ static LONG WINAPI di_set_coop(di_obj *me, HWND hwnd, DWORD flags)
         LOG("dinput8", "SetCooperativeLevel mouse=%d flags=%#x", me->is_mouse, flags);
     /* Wine keeps the Windows cursor visible and confines it to the game
      * window while DInput receives XMotionEvent deltas (accelerated screen
+     * pixels).  SDL relative mode instead uses XI2 raw device counts, which
+     * on a touchpad are much larger than Wine's pixel deltas, so the game
