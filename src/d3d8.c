@@ -1530,3 +1530,4 @@ void d3d8_init(void)
     surf_vtable[8] = (void *)surf_get_desc;
     surf_vtable[9] = (void *)surf_lock_rect;
     surf_vtable[10] = (void *)surf_unlock_rect;
+
