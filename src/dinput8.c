@@ -29,3 +29,5 @@ static LONG WINAPI di_set_coop(di_obj *me, HWND hwnd, DWORD flags)
      * cursor flies across the menu.  Grab the pointer in absolute mode:
      * the cursor stays visible, cannot leave the window, and xrel/yrel stay
      * in the same units Wine reports. */
+    if (me->is_mouse && !getenv("RAZOR_SHIM_MOUSE_GRAB_OFF")) {
+        extern void *user32_get_sdl_window(HWND hwnd);
