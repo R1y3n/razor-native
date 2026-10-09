@@ -19,3 +19,5 @@ static LONG WINAPI di_set_data_format(di_obj *me, const void *fmt)
 }
 static LONG WINAPI di_set_coop(di_obj *me, HWND hwnd, DWORD flags)
 {
+    SHIM_ENTER();
+    if (getenv("RAZOR_SHIM_INPUT_LOG"))
