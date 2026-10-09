@@ -44,3 +44,4 @@ static LONG WINAPI di_set_property(di_obj *me, void *guid, DWORD what, void *dat
 {
     SHIM_ENTER();
     if (getenv("RAZOR_SHIM_INPUT_LOG"))
+        LOG("dinput8", "SetProperty mouse=%d a2=%#x a3=%#x a4=%#x",
