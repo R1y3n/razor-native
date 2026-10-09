@@ -1527,3 +1527,5 @@ void d3d8_init(void)
     surf_vtable[5] = (void *)tex_stub3;
     surf_vtable[6] = (void *)tex_stub1;
     surf_vtable[7] = (void *)tex_stub2;
+    surf_vtable[8] = (void *)surf_get_desc;
+    surf_vtable[9] = (void *)surf_lock_rect;
