@@ -22,3 +22,4 @@ static LONG WINAPI di_set_coop(di_obj *me, HWND hwnd, DWORD flags)
     SHIM_ENTER();
     if (getenv("RAZOR_SHIM_INPUT_LOG"))
         LOG("dinput8", "SetCooperativeLevel mouse=%d flags=%#x", me->is_mouse, flags);
+    /* Wine keeps the Windows cursor visible and confines it to the game
