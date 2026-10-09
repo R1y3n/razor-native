@@ -12,3 +12,4 @@ static LONG WINAPI di_query(di_obj *me, void *iid, void **out)
     SHIM_ENTER(); if (out) *out = me; SHIM_LEAVE(); return 0;
 }
 static DWORD WINAPI di_addref(di_obj *me) { return ++me->ref; }
+static DWORD WINAPI di_release(di_obj *me) { return --me->ref; }
