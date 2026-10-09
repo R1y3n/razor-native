@@ -48,3 +48,4 @@ static LONG WINAPI di_set_property(di_obj *me, void *guid, DWORD what, void *dat
             me->is_mouse, (unsigned)(uintptr_t)guid, (unsigned)(uintptr_t)what,
             (unsigned)(uintptr_t)data);
     SHIM_LEAVE(); return 0;
+}
