@@ -53,3 +53,4 @@ static LONG WINAPI di_set_property(di_obj *me, void *guid, DWORD what, void *dat
  * buffered press/release events through GetDeviceData; GetDeviceState alone
  * only updates its held-key flags. */
 typedef struct {
+    DWORD dwOfs;
