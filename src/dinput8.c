@@ -17,3 +17,4 @@ static LONG WINAPI di_set_data_format(di_obj *me, const void *fmt)
 {
     SHIM_ENTER(); SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI di_set_coop(di_obj *me, HWND hwnd, DWORD flags)
