@@ -15,3 +15,4 @@ static DWORD WINAPI di_addref(di_obj *me) { return ++me->ref; }
 static DWORD WINAPI di_release(di_obj *me) { return --me->ref; }
 static LONG WINAPI di_set_data_format(di_obj *me, const void *fmt)
 {
+    SHIM_ENTER(); SHIM_LEAVE(); return 0;
