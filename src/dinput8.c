@@ -38,3 +38,4 @@ static LONG WINAPI di_set_coop(di_obj *me, HWND hwnd, DWORD flags)
     SHIM_LEAVE(); return 0;
 }
 static LONG WINAPI di_acquire(di_obj *me) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
+static LONG WINAPI di_unacquire(di_obj *me) { SHIM_ENTER(); SHIM_LEAVE(); return 0; }
