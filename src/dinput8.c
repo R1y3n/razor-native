@@ -47,3 +47,4 @@ static LONG WINAPI di_set_property(di_obj *me, void *guid, DWORD what, void *dat
         LOG("dinput8", "SetProperty mouse=%d a2=%#x a3=%#x a4=%#x",
             me->is_mouse, (unsigned)(uintptr_t)guid, (unsigned)(uintptr_t)what,
             (unsigned)(uintptr_t)data);
+    SHIM_LEAVE(); return 0;
