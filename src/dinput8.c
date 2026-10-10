@@ -85,3 +85,4 @@ static void di_queue_event(di_event *q, int *count, int cap, DWORD ofs, DWORD da
 /* Called from the SDL event pump in user32.c. */
 void dinput8_push_key(unsigned scancode, int down)
 {
+    unsigned char dik = dik_code((SDL_Scancode)scancode);
