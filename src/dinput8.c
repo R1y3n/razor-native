@@ -117,3 +117,4 @@ void dinput8_push_mouse_button(int button, int down)
 
 /* SDL scancode -> DirectInput DIK_* scan code (for the common subset). */
 /* SDL mouse button state is unreliable with XTest synthetic events; track
+ * it from the events user32_pump_events() already receives. */
