@@ -55,3 +55,5 @@ static LONG WINAPI di_set_property(di_obj *me, void *guid, DWORD what, void *dat
 typedef struct {
     DWORD dwOfs;
     DWORD dwData;
+    DWORD dwTimeStamp;
+    DWORD dwSequence;
