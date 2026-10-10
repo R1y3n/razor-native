@@ -111,3 +111,4 @@ void dinput8_push_mouse_abs(int x, int y)
 
 void dinput8_push_mouse_button(int button, int down)
 {
+    DWORD ofs = 0x0c + (button >= 1 && button <= 3 ? button - 1 : 0);
