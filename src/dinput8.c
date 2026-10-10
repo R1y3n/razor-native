@@ -122,3 +122,4 @@ unsigned int dinput8_mouse_buttons = 0;
 int dinput8_mouse_dx = 0, dinput8_mouse_dy = 0;
 
 /* SDL letter scancodes are ordered alphabetically; DIK_* codes follow the
+ * physical QWERTY layout (A,S,D,... then Z,X,C,...).  Use the real physical
