@@ -121,3 +121,4 @@ void dinput8_push_mouse_button(int button, int down)
 unsigned int dinput8_mouse_buttons = 0;
 int dinput8_mouse_dx = 0, dinput8_mouse_dy = 0;
 
+/* SDL letter scancodes are ordered alphabetically; DIK_* codes follow the
