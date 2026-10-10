@@ -71,3 +71,5 @@ static unsigned char dik_code(SDL_Scancode sc);
 static void di_queue_event(di_event *q, int *count, int cap, DWORD ofs, DWORD data)
 {
     if (*count >= cap) {
+        memmove(q, q + 1, sizeof(*q) * (cap - 1));
+        *count = cap - 1;
