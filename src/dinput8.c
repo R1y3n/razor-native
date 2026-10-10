@@ -86,3 +86,4 @@ static void di_queue_event(di_event *q, int *count, int cap, DWORD ofs, DWORD da
 void dinput8_push_key(unsigned scancode, int down)
 {
     unsigned char dik = dik_code((SDL_Scancode)scancode);
+    if (!dik) return;
