@@ -66,3 +66,5 @@ static di_event di_key_events[DI_KEY_EVENTS], di_mouse_events[DI_MOUSE_EVENTS];
 static int di_key_event_count = 0, di_mouse_event_count = 0;
 static DWORD di_event_seq = 1;
 
+static unsigned char dik_code(SDL_Scancode sc);
+
