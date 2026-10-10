@@ -103,3 +103,5 @@ void dinput8_push_mouse_axis(int dx, int dy)
 }
 
 /* In absolute axis mode the game treats DIMOFS_X/Y as screen coordinates. */
+void dinput8_push_mouse_abs(int x, int y)
+{
