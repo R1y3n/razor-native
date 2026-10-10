@@ -97,3 +97,5 @@ int dinput8_mouse_absolute = 0;
 void dinput8_push_mouse_axis(int dx, int dy)
 {
     if (getenv("RAZOR_SHIM_MOUSE_LOG"))
+        LOG("dinput8", "queue axis dx=%d dy=%d depth=%d", dx, dy, di_mouse_event_count);
+    if (dx) di_queue_event(di_mouse_events, &di_mouse_event_count, DI_MOUSE_EVENTS, 0, (DWORD)dx);
