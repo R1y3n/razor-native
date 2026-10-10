@@ -96,3 +96,4 @@ int dinput8_mouse_absolute = 0;
 
 void dinput8_push_mouse_axis(int dx, int dy)
 {
+    if (getenv("RAZOR_SHIM_MOUSE_LOG"))
