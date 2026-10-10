@@ -120,3 +120,4 @@ void dinput8_push_mouse_button(int button, int down)
  * it from the events user32_pump_events() already receives. */
 unsigned int dinput8_mouse_buttons = 0;
 int dinput8_mouse_dx = 0, dinput8_mouse_dy = 0;
+
