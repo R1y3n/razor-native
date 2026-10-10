@@ -87,3 +87,5 @@ void dinput8_push_key(unsigned scancode, int down)
 {
     unsigned char dik = dik_code((SDL_Scancode)scancode);
     if (!dik) return;
+    if (getenv("RAZOR_SHIM_KEYMAP_LOG"))
+        LOG("dinput8", "key sc=%u -> DIK %#x down=%d", scancode, dik, down);
