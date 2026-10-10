@@ -79,3 +79,4 @@ static void di_queue_event(di_event *q, int *count, int cap, DWORD ofs, DWORD da
     q[*count].dwTimeStamp = SDL_GetTicks();
     q[*count].dwSequence = di_event_seq++;
     q[*count].uAppData = 0;
+    (*count)++;
