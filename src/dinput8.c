@@ -92,3 +92,5 @@ void dinput8_push_key(unsigned scancode, int down)
     di_queue_event(di_key_events, &di_key_event_count, DI_KEY_EVENTS, dik, down ? 0x80 : 0);
 }
 
+int dinput8_mouse_absolute = 0;
+
