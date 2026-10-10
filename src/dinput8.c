@@ -75,3 +75,4 @@ static void di_queue_event(di_event *q, int *count, int cap, DWORD ofs, DWORD da
         *count = cap - 1;
     }
     q[*count].dwOfs = ofs;
+    q[*count].dwData = data;
