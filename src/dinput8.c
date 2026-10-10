@@ -59,3 +59,4 @@ typedef struct {
     DWORD dwSequence;
     DWORD uAppData;
 } di_event;
+
