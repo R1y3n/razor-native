@@ -124,3 +124,5 @@ int dinput8_mouse_dx = 0, dinput8_mouse_dy = 0;
 /* SDL letter scancodes are ordered alphabetically; DIK_* codes follow the
  * physical QWERTY layout (A,S,D,... then Z,X,C,...).  Use the real physical
  * positions so gameplay reads the same flags a Win32 DirectInput client gets. */
+static const unsigned char dik_letters[26] = {
+    0x1e, 0x30, 0x2e, 0x20, 0x12, 0x21, 0x22, 0x23, 0x17, 0x24, 0x25, 0x26,
