@@ -131,3 +131,4 @@ static const unsigned char dik_letters[26] = {
 };
 
 static unsigned char dik_code(SDL_Scancode sc)
+{
