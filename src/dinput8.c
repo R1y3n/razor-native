@@ -132,3 +132,4 @@ static const unsigned char dik_letters[26] = {
 
 static unsigned char dik_code(SDL_Scancode sc)
 {
+    if (sc >= SDL_SCANCODE_A && sc <= SDL_SCANCODE_Z)
