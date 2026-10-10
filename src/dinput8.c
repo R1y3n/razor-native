@@ -89,3 +89,4 @@ void dinput8_push_key(unsigned scancode, int down)
     if (!dik) return;
     if (getenv("RAZOR_SHIM_KEYMAP_LOG"))
         LOG("dinput8", "key sc=%u -> DIK %#x down=%d", scancode, dik, down);
+    di_queue_event(di_key_events, &di_key_event_count, DI_KEY_EVENTS, dik, down ? 0x80 : 0);
