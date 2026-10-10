@@ -61,3 +61,5 @@ typedef struct {
 } di_event;
 
 #define DI_KEY_EVENTS 64
+#define DI_MOUSE_EVENTS 64
+static di_event di_key_events[DI_KEY_EVENTS], di_mouse_events[DI_MOUSE_EVENTS];
