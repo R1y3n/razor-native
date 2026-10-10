@@ -57,3 +57,4 @@ typedef struct {
     DWORD dwData;
     DWORD dwTimeStamp;
     DWORD dwSequence;
+    DWORD uAppData;
