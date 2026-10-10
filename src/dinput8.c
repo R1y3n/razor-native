@@ -102,3 +102,4 @@ void dinput8_push_mouse_axis(int dx, int dy)
     if (dy) di_queue_event(di_mouse_events, &di_mouse_event_count, DI_MOUSE_EVENTS, 4, (DWORD)dy);
 }
 
+/* In absolute axis mode the game treats DIMOFS_X/Y as screen coordinates. */
