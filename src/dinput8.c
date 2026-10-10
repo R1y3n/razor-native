@@ -115,3 +115,4 @@ void dinput8_push_mouse_button(int button, int down)
     di_queue_event(di_mouse_events, &di_mouse_event_count, DI_MOUSE_EVENTS, ofs, down ? 0x80 : 0);
 }
 
+/* SDL scancode -> DirectInput DIK_* scan code (for the common subset). */
