@@ -110,3 +110,4 @@ void dinput8_push_mouse_abs(int x, int y)
 }
 
 void dinput8_push_mouse_button(int button, int down)
+{
