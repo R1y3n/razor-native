@@ -108,3 +108,5 @@ void dinput8_push_mouse_abs(int x, int y)
     di_queue_event(di_mouse_events, &di_mouse_event_count, DI_MOUSE_EVENTS, 0, (DWORD)x);
     di_queue_event(di_mouse_events, &di_mouse_event_count, DI_MOUSE_EVENTS, 4, (DWORD)y);
 }
+
+void dinput8_push_mouse_button(int button, int down)
