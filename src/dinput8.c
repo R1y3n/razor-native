@@ -136,3 +136,4 @@ static unsigned char dik_code(SDL_Scancode sc)
         return dik_letters[sc - SDL_SCANCODE_A];
     if (sc >= SDL_SCANCODE_1 && sc <= SDL_SCANCODE_9) return 0x02 + (sc - SDL_SCANCODE_1);
     if (sc == SDL_SCANCODE_0) return 0x0b;
+    switch (sc) {
