@@ -60,3 +60,4 @@ typedef struct {
     DWORD uAppData;
 } di_event;
 
+#define DI_KEY_EVENTS 64
