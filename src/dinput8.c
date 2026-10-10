@@ -81,3 +81,4 @@ static void di_queue_event(di_event *q, int *count, int cap, DWORD ofs, DWORD da
     q[*count].uAppData = 0;
     (*count)++;
 }
+
