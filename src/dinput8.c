@@ -206,3 +206,4 @@ void dinput8_patch_keymap(void)
         if (ch) tab[dik] = (unsigned char)ch;
     }
     if (getenv("RAZOR_SHIM_KEYMAP_LOG"))
+        LOG("dinput8", "patched keymap: sc20 DIK %#x -> '%c', sc5 DIK %#x -> '%c', sc6 DIK %#x -> '%c', sc26 DIK %#x -> '%c', sc29 DIK %#x -> '%c'",
