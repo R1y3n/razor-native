@@ -143,3 +143,4 @@ static unsigned char dik_code(SDL_Scancode sc)
         case SDL_SCANCODE_TAB: return 0x0f;
         case SDL_SCANCODE_SPACE: return 0x39;
         case SDL_SCANCODE_MINUS: return 0x0c;
+        case SDL_SCANCODE_EQUALS: return 0x0d;
