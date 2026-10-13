@@ -165,3 +165,4 @@ static unsigned char dik_code(SDL_Scancode sc)
         case SDL_SCANCODE_LEFT: return 0xcb;
         case SDL_SCANCODE_RIGHT: return 0xcd;
         default: break;
+    }
