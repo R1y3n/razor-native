@@ -196,3 +196,4 @@ static char sym_ascii(SDL_Keycode sym)
 void dinput8_patch_keymap(void)
 {
     unsigned char *tab = RAZOR_KEYMAP_TABLE;
+    for (int sc = 1; sc < SDL_NUM_SCANCODES; sc++) {
