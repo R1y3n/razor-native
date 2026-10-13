@@ -181,3 +181,5 @@ static unsigned char dik_code(SDL_Scancode sc)
 static char sym_ascii(SDL_Keycode sym)
 {
     if (sym >= 'a' && sym <= 'z') return (char)sym;
+    if (sym >= 'A' && sym <= 'Z') return (char)(sym + ('a' - 'A'));
+    switch (sym) {
