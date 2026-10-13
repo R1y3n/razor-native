@@ -227,3 +227,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
         Uint32 buttons = SDL_GetRelativeMouseState(&dx, &dy) | abs_buttons | dinput8_mouse_buttons;
         dx = dinput8_mouse_dx; dy = dinput8_mouse_dy;
         dinput8_mouse_dx = dinput8_mouse_dy = 0;
+        static int dbg_mouse = 0;
