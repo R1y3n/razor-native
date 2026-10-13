@@ -184,3 +184,4 @@ static char sym_ascii(SDL_Keycode sym)
     if (sym >= 'A' && sym <= 'Z') return (char)(sym + ('a' - 'A'));
     switch (sym) {
         case SDLK_RETURN: case SDLK_KP_ENTER: return '\r';
+        case SDLK_BACKSPACE: return '\b';
