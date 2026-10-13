@@ -158,3 +158,4 @@ static unsigned char dik_code(SDL_Scancode sc)
         case SDL_SCANCODE_RSHIFT: return 0x36;
         case SDL_SCANCODE_LCTRL: return 0x1d;
         case SDL_SCANCODE_RCTRL: return 0x9d;
+        case SDL_SCANCODE_LALT: return 0x38;
