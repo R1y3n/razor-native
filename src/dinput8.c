@@ -212,3 +212,4 @@ void dinput8_patch_keymap(void)
             dik_code(SDL_SCANCODE_C), (char)tab[dik_code(SDL_SCANCODE_C)],
             dik_code(SDL_SCANCODE_W), (char)tab[dik_code(SDL_SCANCODE_W)],
             dik_code(SDL_SCANCODE_Z), (char)tab[dik_code(SDL_SCANCODE_Z)]);
+}
