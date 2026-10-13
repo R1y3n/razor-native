@@ -150,3 +150,5 @@ static unsigned char dik_code(SDL_Scancode sc)
         case SDL_SCANCODE_SEMICOLON: return 0x27;
         case SDL_SCANCODE_APOSTROPHE: return 0x28;
         case SDL_SCANCODE_GRAVE: return 0x29;
+        case SDL_SCANCODE_COMMA: return 0x33;
+        case SDL_SCANCODE_PERIOD: return 0x34;
