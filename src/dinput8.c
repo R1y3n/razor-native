@@ -178,3 +178,4 @@ static unsigned char dik_code(SDL_Scancode sc)
  * Gameplay reads DIK offsets directly and is unaffected. */
 #define RAZOR_KEYMAP_TABLE ((unsigned char *)0x7eab20)
 
+static char sym_ascii(SDL_Keycode sym)
