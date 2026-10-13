@@ -200,3 +200,4 @@ void dinput8_patch_keymap(void)
         unsigned char dik = dik_code((SDL_Scancode)sc);
         SDL_Keycode sym;
         char ch;
+        if (!dik || dik >= 256) continue;
