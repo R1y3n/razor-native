@@ -170,3 +170,4 @@ static unsigned char dik_code(SDL_Scancode sc)
     if (sc >= SDL_SCANCODE_KP_1 && sc <= SDL_SCANCODE_KP_9) return 0x4f + (sc - SDL_SCANCODE_KP_1);
     if (sc == SDL_SCANCODE_KP_0) return 0x52;
     return 0;
+}
