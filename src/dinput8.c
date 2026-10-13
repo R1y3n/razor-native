@@ -190,3 +190,4 @@ static char sym_ascii(SDL_Keycode sym)
         default: break;
     }
     if (sym > 0 && sym < 128) return (char)sym;
+    return 0;
