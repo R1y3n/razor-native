@@ -171,3 +171,5 @@ static unsigned char dik_code(SDL_Scancode sc)
     if (sc == SDL_SCANCODE_KP_0) return 0x52;
     return 0;
 }
+
+/* Razor converts DIK offsets to characters through a fixed US keyboard table
