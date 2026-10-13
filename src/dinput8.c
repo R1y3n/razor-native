@@ -189,3 +189,4 @@ static char sym_ascii(SDL_Keycode sym)
         case SDLK_SPACE: return ' ';
         default: break;
     }
+    if (sym > 0 && sym < 128) return (char)sym;
