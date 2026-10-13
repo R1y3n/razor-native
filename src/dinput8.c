@@ -213,3 +213,5 @@ void dinput8_patch_keymap(void)
             dik_code(SDL_SCANCODE_W), (char)tab[dik_code(SDL_SCANCODE_W)],
             dik_code(SDL_SCANCODE_Z), (char)tab[dik_code(SDL_SCANCODE_Z)]);
 }
+
+static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
