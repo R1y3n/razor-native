@@ -173,3 +173,4 @@ static unsigned char dik_code(SDL_Scancode sc)
 }
 
 /* Razor converts DIK offsets to characters through a fixed US keyboard table
+ * in its writable .data section.  The shim sends physical SDL scancodes as
