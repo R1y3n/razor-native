@@ -204,3 +204,4 @@ void dinput8_patch_keymap(void)
         sym = SDL_GetKeyFromScancode((SDL_Scancode)sc);
         ch = sym_ascii(sym);
         if (ch) tab[dik] = (unsigned char)ch;
+    }
