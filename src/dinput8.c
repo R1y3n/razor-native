@@ -201,3 +201,4 @@ void dinput8_patch_keymap(void)
         SDL_Keycode sym;
         char ch;
         if (!dik || dik >= 256) continue;
+        sym = SDL_GetKeyFromScancode((SDL_Scancode)sc);
