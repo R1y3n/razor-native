@@ -166,3 +166,5 @@ static unsigned char dik_code(SDL_Scancode sc)
         case SDL_SCANCODE_RIGHT: return 0xcd;
         default: break;
     }
+    if (sc >= SDL_SCANCODE_F1 && sc <= SDL_SCANCODE_F12) return 0x3b + (sc - SDL_SCANCODE_F1);
+    if (sc >= SDL_SCANCODE_KP_1 && sc <= SDL_SCANCODE_KP_9) return 0x4f + (sc - SDL_SCANCODE_KP_1);
