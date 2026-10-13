@@ -199,3 +199,4 @@ void dinput8_patch_keymap(void)
     for (int sc = 1; sc < SDL_NUM_SCANCODES; sc++) {
         unsigned char dik = dik_code((SDL_Scancode)sc);
         SDL_Keycode sym;
+        char ch;
