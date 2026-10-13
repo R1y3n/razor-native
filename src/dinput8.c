@@ -153,3 +153,4 @@ static unsigned char dik_code(SDL_Scancode sc)
         case SDL_SCANCODE_COMMA: return 0x33;
         case SDL_SCANCODE_PERIOD: return 0x34;
         case SDL_SCANCODE_SLASH: return 0x35;
+        case SDL_SCANCODE_CAPSLOCK: return 0x3a;
