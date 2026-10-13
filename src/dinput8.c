@@ -176,3 +176,5 @@ static unsigned char dik_code(SDL_Scancode sc)
  * in its writable .data section.  The shim sends physical SDL scancodes as
  * DIK offsets, so patch that table to the live host layout once at startup.
  * Gameplay reads DIK offsets directly and is unaffected. */
+#define RAZOR_KEYMAP_TABLE ((unsigned char *)0x7eab20)
+
