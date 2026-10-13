@@ -207,3 +207,4 @@ void dinput8_patch_keymap(void)
     }
     if (getenv("RAZOR_SHIM_KEYMAP_LOG"))
         LOG("dinput8", "patched keymap: sc20 DIK %#x -> '%c', sc5 DIK %#x -> '%c', sc6 DIK %#x -> '%c', sc26 DIK %#x -> '%c', sc29 DIK %#x -> '%c'",
+            dik_code(SDL_SCANCODE_Q), (char)tab[dik_code(SDL_SCANCODE_Q)],
