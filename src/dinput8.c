@@ -205,3 +205,4 @@ void dinput8_patch_keymap(void)
         ch = sym_ascii(sym);
         if (ch) tab[dik] = (unsigned char)ch;
     }
+    if (getenv("RAZOR_SHIM_KEYMAP_LOG"))
