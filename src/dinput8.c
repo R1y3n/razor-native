@@ -192,3 +192,5 @@ static char sym_ascii(SDL_Keycode sym)
     if (sym > 0 && sym < 128) return (char)sym;
     return 0;
 }
+
+void dinput8_patch_keymap(void)
