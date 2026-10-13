@@ -220,3 +220,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
     static int dbg_calls = 0;
     if (getenv("RAZOR_SHIM_INPUT_LOG") && ++dbg_calls <= 30)
         LOG("dinput8", "GetDeviceState calls=%d size=%u mouse=%d caller=%p", dbg_calls, size, me->is_mouse, __builtin_return_address(0));
+    if (me->is_mouse) {
