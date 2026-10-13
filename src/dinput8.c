@@ -187,3 +187,5 @@ static char sym_ascii(SDL_Keycode sym)
         case SDLK_BACKSPACE: return '\b';
         case SDLK_TAB: return '\t';
         case SDLK_SPACE: return ' ';
+        default: break;
+    }
