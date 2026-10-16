@@ -231,3 +231,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
         if (getenv("RAZOR_SHIM_MOUSE_LOG") && dbg_mouse++ < 1000)
             LOG("dinput8", "GetDeviceState mouse t=%u dx=%d dy=%d buttons=%#x abs=%#x pos=%d,%d size=%u caller=%p",
                 SDL_GetTicks(), dx, dy, buttons, abs_buttons, mx, my, size, __builtin_return_address(0));
+        unsigned char *p = data;
