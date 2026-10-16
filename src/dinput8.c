@@ -275,3 +275,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
     di_event *src = NULL;
     int *count = NULL;
     if (me->is_mouse) { src = di_mouse_events; count = &di_mouse_event_count; }
+    else if (me->is_keyboard) { src = di_key_events; count = &di_key_event_count; }
