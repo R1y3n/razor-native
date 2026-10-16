@@ -301,3 +301,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
             last = now; calls = events = 0;
         }
     }
+    if (getenv("RAZOR_SHIM_INPUT_LOG") && n) {
