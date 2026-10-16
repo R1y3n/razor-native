@@ -255,3 +255,5 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
             int found = 0;
             for (DWORD i = 0; i < n; i++) if (out[i]) {
                 if (!found) { LOG("dinput8", "keys:"); found = 1; dbg_input++; }
+                LOG("dinput8", "  %#x", i);
+            }
