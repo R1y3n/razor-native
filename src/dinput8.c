@@ -246,3 +246,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
         unsigned char *out = data;
         DWORD n = size < 256 ? size : 256;
         memset(out, 0, n);
+        for (int sc = 1; sc < SDL_NUM_SCANCODES; sc++) {
