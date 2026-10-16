@@ -280,3 +280,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
      * count in *got (the game asks for 32).  Using size/sizeof here drained
      * only one event per frame, so touchpad motion queued up and the cursor
      * lagged/jerked. */
+    DWORD cap = got ? *got : 0;
