@@ -305,3 +305,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
         static int dbg_data = 0;
         LOG("dinput8", "GetDeviceData mouse=%d size=%u got=%u first_ofs=%u data=%u caller=%p",
             me->is_mouse, size, n, n ? ((di_event *)data)[0].dwOfs : 0,
+            n ? ((di_event *)data)[0].dwData : 0, __builtin_return_address(0));
