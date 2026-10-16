@@ -320,3 +320,4 @@ static LONG WINAPI di_create_device(di_obj *me, const void *guid, void **out, vo
     /* GUID_SysKeyboard has first DWORD 0x6F1D2B61; GUID_SysMouse 0x6F1D2B60. */
     DWORD g = guid ? *(const DWORD *)guid : 0;
     di_obj *dev = calloc(1, sizeof(*dev));
+    dev->vtbl = di_dev_vtable; dev->ref = 1;
