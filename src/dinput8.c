@@ -285,3 +285,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
     if (src && count && data) {
         while (n < cap && *count > 0) {
             memcpy((char *)data + n * sizeof(di_event), &src[0], sizeof(di_event));
+            memmove(src, src + 1, sizeof(di_event) * (*count - 1));
