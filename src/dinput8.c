@@ -262,3 +262,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
                 for (int sc = 1; sc < SDL_NUM_SCANCODES; sc++) if (keys[sc]) raw++;
                 if (raw) { LOG("dinput8", "raw SDL keys=%d (no DIK mapping)", raw); dbg_input++; }
             }
+        }
