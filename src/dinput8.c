@@ -278,3 +278,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
     else if (me->is_keyboard) { src = di_key_events; count = &di_key_event_count; }
     /* DInput passes cbObjectData in `size` (20) and the requested event
      * count in *got (the game asks for 32).  Using size/sizeof here drained
+     * only one event per frame, so touchpad motion queued up and the cursor
