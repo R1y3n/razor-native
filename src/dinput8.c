@@ -283,3 +283,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
     DWORD cap = got ? *got : 0;
     if (cap > DI_MOUSE_EVENTS) cap = DI_MOUSE_EVENTS;
     if (src && count && data) {
+        while (n < cap && *count > 0) {
