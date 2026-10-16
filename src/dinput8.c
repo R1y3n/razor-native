@@ -288,3 +288,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
             memmove(src, src + 1, sizeof(di_event) * (*count - 1));
             (*count)--;
             n++;
+        }
