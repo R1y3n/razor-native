@@ -295,3 +295,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
         static DWORD last = 0;
         static int calls = 0, events = 0;
         DWORD now = SDL_GetTicks();
+        calls++; events += n;
