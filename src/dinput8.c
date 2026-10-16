@@ -241,3 +241,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
                 p[14] = (buttons & SDL_BUTTON(2)) ? 0x80 : 0;
             }
         }
+    } else {
