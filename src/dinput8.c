@@ -292,3 +292,5 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
     }
     if (got) *got = n;
     if (getenv("RAZOR_SHIM_FPS_LOG")) {
+        static DWORD last = 0;
+        static int calls = 0, events = 0;
