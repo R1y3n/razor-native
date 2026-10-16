@@ -281,3 +281,5 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
      * only one event per frame, so touchpad motion queued up and the cursor
      * lagged/jerked. */
     DWORD cap = got ? *got : 0;
+    if (cap > DI_MOUSE_EVENTS) cap = DI_MOUSE_EVENTS;
+    if (src && count && data) {
