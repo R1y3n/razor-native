@@ -249,3 +249,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
         for (int sc = 1; sc < SDL_NUM_SCANCODES; sc++) {
             unsigned char dik = dik_code((SDL_Scancode)sc);
             if (dik && dik < n && keys[sc]) out[dik] = 0x80;
+        }
