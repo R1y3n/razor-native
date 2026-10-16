@@ -310,3 +310,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
     }
     SHIM_LEAVE(); return 0;
 }
+
