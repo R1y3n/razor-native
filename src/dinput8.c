@@ -299,3 +299,4 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
         if (now - last >= 1000) {
             LOG("dinput8", "FPS data_calls=%d events=%d elapsed=%u", calls, events, now - last);
             last = now; calls = events = 0;
+        }
