@@ -243,3 +243,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
         }
     } else {
         const Uint8 *keys = SDL_GetKeyboardState(NULL);
+        unsigned char *out = data;
