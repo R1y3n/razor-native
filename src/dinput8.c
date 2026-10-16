@@ -302,3 +302,5 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
         }
     }
     if (getenv("RAZOR_SHIM_INPUT_LOG") && n) {
+        static int dbg_data = 0;
+        LOG("dinput8", "GetDeviceData mouse=%d size=%u got=%u first_ofs=%u data=%u caller=%p",
