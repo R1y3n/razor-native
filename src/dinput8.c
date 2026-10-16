@@ -307,3 +307,5 @@ static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD 
             me->is_mouse, size, n, n ? ((di_event *)data)[0].dwOfs : 0,
             n ? ((di_event *)data)[0].dwData : 0, __builtin_return_address(0));
         (void)dbg_data;
+    }
+    SHIM_LEAVE(); return 0;
