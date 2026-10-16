@@ -268,3 +268,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
 }
 
 /* The game polls buffered press/release/axis events with GetDeviceData. */
+static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD *got)
