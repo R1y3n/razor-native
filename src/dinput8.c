@@ -271,3 +271,5 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
 static LONG WINAPI di_get_device_data(di_obj *me, DWORD size, void *data, DWORD *got)
 {
     SHIM_ENTER();
+    DWORD n = 0;
+    di_event *src = NULL;
