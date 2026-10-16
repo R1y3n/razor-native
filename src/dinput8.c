@@ -316,3 +316,4 @@ static void *di_vtable[16];
 
 static LONG WINAPI di_create_device(di_obj *me, const void *guid, void **out, void *outer)
 {
+    SHIM_ENTER();
