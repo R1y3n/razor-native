@@ -325,3 +325,4 @@ static LONG WINAPI di_create_device(di_obj *me, const void *guid, void **out, vo
     dev->is_keyboard = (g == 0x6F1D2B61);
     if (out) *out = dev;
     LOG("dinput8", "CreateDevice(%08x) mouse=%d", g, dev->is_mouse);
+    SHIM_LEAVE(); return 0;
