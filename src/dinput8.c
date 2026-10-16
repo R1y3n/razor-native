@@ -259,3 +259,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
             }
             if (!found) {
                 int raw = 0;
+                for (int sc = 1; sc < SDL_NUM_SCANCODES; sc++) if (keys[sc]) raw++;
