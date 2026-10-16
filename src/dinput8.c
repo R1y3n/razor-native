@@ -252,3 +252,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
         }
         static int dbg_input = 0;
         if (getenv("RAZOR_SHIM_INPUT_LOG") && dbg_input < 20) {
+            int found = 0;
