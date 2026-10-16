@@ -258,3 +258,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
                 LOG("dinput8", "  %#x", i);
             }
             if (!found) {
+                int raw = 0;
