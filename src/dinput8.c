@@ -233,3 +233,4 @@ static LONG WINAPI di_get_device_state(di_obj *me, DWORD size, void *data)
                 SDL_GetTicks(), dx, dy, buttons, abs_buttons, mx, my, size, __builtin_return_address(0));
         unsigned char *p = data;
         if (size >= 8) {
+            *(int *)p = dx; *(int *)(p + 4) = dy;
