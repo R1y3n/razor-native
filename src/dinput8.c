@@ -336,3 +336,4 @@ static LONG WINAPI DirectInput8Create(HINSTANCE inst, DWORD version, const void 
     me->vtbl = di_vtable; me->ref = 1;
     if (out) *out = me;
     LOG("dinput8", "DirectInput8Create(version=%u)", version);
+    SHIM_LEAVE(); return 0;
