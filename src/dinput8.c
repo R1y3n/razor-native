@@ -353,3 +353,4 @@ void dinput8_init(void)
     di_dev_vtable[1] = (void *)di_addref;
     di_dev_vtable[2] = (void *)di_release;
     di_dev_vtable[6] = (void *)di_set_property;
+    di_dev_vtable[7] = (void *)di_acquire;
