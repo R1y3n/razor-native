@@ -346,3 +346,4 @@ void dinput8_init(void)
     di_vtable[0] = (void *)di_query;
     di_vtable[1] = (void *)di_addref;
     di_vtable[2] = (void *)di_release;
+    di_vtable[3] = (void *)di_create_device;
