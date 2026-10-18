@@ -362,3 +362,4 @@ void dinput8_init(void)
     di_dev_vtable[25] = (void *)di_poll;
 
     registry_add("DINPUT8.dll", "DirectInput8Create", (shim_fn_t)DirectInput8Create);
+}
