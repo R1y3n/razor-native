@@ -333,3 +333,4 @@ static LONG WINAPI DirectInput8Create(HINSTANCE inst, DWORD version, const void 
 {
     SHIM_ENTER();
     di_obj *me = calloc(1, sizeof(*me));
+    me->vtbl = di_vtable; me->ref = 1;
