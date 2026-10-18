@@ -339,3 +339,5 @@ static LONG WINAPI DirectInput8Create(HINSTANCE inst, DWORD version, const void 
     SHIM_LEAVE(); return 0;
 }
 
+void dinput8_init(void)
+{
