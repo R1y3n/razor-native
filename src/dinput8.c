@@ -341,3 +341,4 @@ static LONG WINAPI DirectInput8Create(HINSTANCE inst, DWORD version, const void 
 
 void dinput8_init(void)
 {
+    dinput8_mouse_absolute = getenv("RAZOR_SHIM_MOUSE_ABS") ? 1 : 0;
