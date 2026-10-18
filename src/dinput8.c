@@ -355,3 +355,5 @@ void dinput8_init(void)
     di_dev_vtable[6] = (void *)di_set_property;
     di_dev_vtable[7] = (void *)di_acquire;
     di_dev_vtable[8] = (void *)di_unacquire;
+    di_dev_vtable[9] = (void *)di_get_device_state;
+    di_dev_vtable[10] = (void *)di_get_device_data;
