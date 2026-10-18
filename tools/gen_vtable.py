@@ -11,3 +11,5 @@ def methods(interface):
     pat = re.compile(r'STDMETHOD(?:_\([^)]*\)|\((\w+)\))\((.*?)\)\s*PURE;', re.S)
     out = []
     for m in pat.finditer(sec):
+        name = m.group(1)
+        if not name:
