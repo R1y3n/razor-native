@@ -2,3 +2,4 @@
 """Generate COM vtable stub declarations from MinGW's D3D8 header."""
 import re, sys
 H = '/usr/i686-w64-mingw32/include/d3d8.h'
+src = open(H).read()
