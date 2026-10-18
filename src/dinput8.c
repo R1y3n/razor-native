@@ -359,3 +359,4 @@ void dinput8_init(void)
     di_dev_vtable[10] = (void *)di_get_device_data;
     di_dev_vtable[11] = (void *)di_set_data_format;
     di_dev_vtable[13] = (void *)di_set_coop;
+    di_dev_vtable[25] = (void *)di_poll;
