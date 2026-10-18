@@ -7,3 +7,4 @@ src = open(H).read()
 def methods(interface):
     start = src.index('#define INTERFACE %s\n' % interface)
     end = src.index('#undef INTERFACE', start)
+    sec = src[start:end]
