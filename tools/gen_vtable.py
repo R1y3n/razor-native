@@ -13,3 +13,4 @@ def methods(interface):
     for m in pat.finditer(sec):
         name = m.group(1)
         if not name:
+            name = re.search(r'STDMETHOD_\([^,]+,\s*(\w+)', sec[m.start():m.start()+90]).group(1)
