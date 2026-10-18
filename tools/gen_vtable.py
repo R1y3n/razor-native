@@ -9,3 +9,4 @@ def methods(interface):
     end = src.index('#undef INTERFACE', start)
     sec = src[start:end]
     pat = re.compile(r'STDMETHOD(?:_\([^)]*\)|\((\w+)\))\((.*?)\)\s*PURE;', re.S)
+    out = []
