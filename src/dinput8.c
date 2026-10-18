@@ -327,3 +327,4 @@ static LONG WINAPI di_create_device(di_obj *me, const void *guid, void **out, vo
     LOG("dinput8", "CreateDevice(%08x) mouse=%d", g, dev->is_mouse);
     SHIM_LEAVE(); return 0;
 }
+
