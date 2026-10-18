@@ -331,3 +331,4 @@ static LONG WINAPI di_create_device(di_obj *me, const void *guid, void **out, vo
 static LONG WINAPI DirectInput8Create(HINSTANCE inst, DWORD version, const void *iid,
                                       void **out, void *outer)
 {
+    SHIM_ENTER();
