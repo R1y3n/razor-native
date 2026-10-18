@@ -332,3 +332,4 @@ static LONG WINAPI DirectInput8Create(HINSTANCE inst, DWORD version, const void 
                                       void **out, void *outer)
 {
     SHIM_ENTER();
+    di_obj *me = calloc(1, sizeof(*me));
