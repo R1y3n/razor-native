@@ -18,3 +18,4 @@ def methods(interface):
         nargs = 0 if not args else args.count(',') + 1
         out.append((name, nargs))
     return out
+
