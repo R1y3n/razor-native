@@ -5,3 +5,5 @@ H = '/usr/i686-w64-mingw32/include/d3d8.h'
 src = open(H).read()
 
 def methods(interface):
+    start = src.index('#define INTERFACE %s\n' % interface)
+    end = src.index('#undef INTERFACE', start)
