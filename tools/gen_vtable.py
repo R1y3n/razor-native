@@ -15,3 +15,4 @@ def methods(interface):
         if not name:
             name = re.search(r'STDMETHOD_\([^,]+,\s*(\w+)', sec[m.start():m.start()+90]).group(1)
         args = re.sub(r'^\s*THIS_?\s*', '', m.group(2), flags=re.S).strip()
+        nargs = 0 if not args else args.count(',') + 1
