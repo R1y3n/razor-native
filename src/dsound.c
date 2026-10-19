@@ -45,3 +45,4 @@ struct ds_obj {
     uint32_t flags;
     int playing, looping;
     int volume;             /* DirectSound 0..-10000, hundredths of a dB */
+    int pan;                /* -10000..10000 */
