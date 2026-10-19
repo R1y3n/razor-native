@@ -1,0 +1,2 @@
+/* DirectSound shim.
+ *
