@@ -71,3 +71,4 @@ static int ds_verbose = -1;
 static unsigned long ds_log_seq = 0;
 static int ds_log_on(void)
 {
+    if (ds_verbose < 0) ds_verbose = getenv("RAZOR_SHIM_DSOUND_LOG") != NULL;
