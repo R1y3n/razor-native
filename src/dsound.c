@@ -22,3 +22,4 @@ typedef struct wfx {
     uint16_t block_align, bits, extra;
 } wfx;
 
+struct ds_obj {
