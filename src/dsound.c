@@ -28,3 +28,4 @@ struct ds_obj {
     ds_kind kind;
     ds_obj *owner;
 
+    /* device state */
