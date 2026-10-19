@@ -37,3 +37,4 @@ struct ds_obj {
 
     /* buffer state */
     wfx fmt;
+    uint8_t *data;
