@@ -50,3 +50,4 @@ struct ds_obj {
     double noise_atten;     /* extra trim for full-scale white-noise SFX */
     uint32_t frequency;
 
+    /* DirectSound 3D state supplied through IDirectSound3DBuffer slot 12.
