@@ -6,3 +6,4 @@
  * x86 code expects the real DirectX 8 vtable layouts, so every method here has
  * the exact stdcall arity (including the implicit `this` pointer).
  */
+#include "shim.h"
