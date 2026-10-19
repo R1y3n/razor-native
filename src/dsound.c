@@ -48,3 +48,4 @@ struct ds_obj {
     int pan;                /* -10000..10000 */
     double gain;            /* linear amplitude for volume */
     double noise_atten;     /* extra trim for full-scale white-noise SFX */
+    uint32_t frequency;
