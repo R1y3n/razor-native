@@ -24,3 +24,4 @@ for iface, prefix in [('IDirect3D8', 'd3d8'), ('IDirect3DDevice8', 'dev8')]:
     ms = methods(iface)
     print('#define %s_VTABLE_SIZE %d' % (prefix.upper(), len(ms)))
     print('static const char *%s_names[%d] = {' % (prefix, len(ms)))
+    print('    ' + ', '.join('"%s"' % n for n, _ in ms))
