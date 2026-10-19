@@ -4,3 +4,5 @@
  * arguments).  Its enumeration callback calls CoCreateInstance on
  * CLSID_DirectSound8 and drives the returned COM interfaces.  The original
  * x86 code expects the real DirectX 8 vtable layouts, so every method here has
+ * the exact stdcall arity (including the implicit `this` pointer).
+ */
