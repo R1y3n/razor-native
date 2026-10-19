@@ -19,3 +19,5 @@ typedef struct ds_obj ds_obj;
 typedef struct wfx {
     uint16_t tag, channels;
     uint32_t rate, bytes_per_sec;
+    uint16_t block_align, bits, extra;
+} wfx;
