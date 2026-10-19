@@ -30,3 +30,5 @@ struct ds_obj {
 
     /* device state */
     SDL_AudioDeviceID audio;
+    uint32_t out_rate;
+    pthread_mutex_t lock;
