@@ -25,3 +25,5 @@ typedef struct wfx {
 struct ds_obj {
     void **vtbl;
     int ref;
+    ds_kind kind;
+    ds_obj *owner;
