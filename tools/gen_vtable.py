@@ -30,3 +30,4 @@ for iface, prefix in [('IDirect3D8', 'd3d8'), ('IDirect3DDevice8', 'dev8')]:
     print('    ' + ', '.join(str(c) for _, c in ms))
     print('};')
 
+print('/* Stdcall-safe logging stubs: the argument count must match the ABI. */')
