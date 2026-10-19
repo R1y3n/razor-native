@@ -35,3 +35,4 @@ print('static LONG com_generic_stub(int idx, int nargs, ...);')
 for iface, prefix in [('IDirect3D8', 'd3d8'), ('IDirect3DDevice8', 'dev8')]:
     for i, (name, nargs) in enumerate(methods(iface)):
         # COM methods are stdcall with an explicit `this` pointer pushed by the
+        # caller, in addition to the documented method arguments.
