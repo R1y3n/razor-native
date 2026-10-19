@@ -59,3 +59,4 @@ struct ds_obj {
     int d3d_valid;
 
     int dumped;
+    ds_obj *next;
