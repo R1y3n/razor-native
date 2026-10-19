@@ -39,3 +39,4 @@ for iface, prefix in [('IDirect3D8', 'd3d8'), ('IDirect3DDevice8', 'dev8')]:
         params = ', '.join(['void *me'] + ['LONG a%d' % k for k in range(1, nargs + 1)])
         call = ', '.join('a%d' % k for k in range(1, nargs + 1))
         if call: call = ', ' + call
+        print('static LONG WINAPI %s_stub_%d(%s) { (void)me; return com_generic_stub(%d, %d%s); }'
