@@ -35,3 +35,5 @@ struct ds_obj {
     ds_obj *buffers;
     int primary;
 
+    /* buffer state */
+    wfx fmt;
