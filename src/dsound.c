@@ -7,3 +7,4 @@
  * the exact stdcall arity (including the implicit `this` pointer).
  */
 #include "shim.h"
+#include <SDL2/SDL.h>
