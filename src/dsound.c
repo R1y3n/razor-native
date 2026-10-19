@@ -43,3 +43,4 @@ struct ds_obj {
     uint32_t play_frac;
     uint32_t write_pos;
     uint32_t flags;
+    int playing, looping;
