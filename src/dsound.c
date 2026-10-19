@@ -63,3 +63,4 @@ struct ds_obj {
 };
 
 /* Listener state (IDirectSound3DListener).  The game updates it every frame. */
+static float lsn_pos[3] = { 0.0f, 0.0f, 0.0f };
