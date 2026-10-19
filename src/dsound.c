@@ -67,3 +67,5 @@ static float lsn_pos[3] = { 0.0f, 0.0f, 0.0f };
 static float lsn_front[3] = { 0.0f, 0.0f, 1.0f };
 static float lsn_top[3] = { 0.0f, 1.0f, 0.0f };
 
+static int ds_verbose = -1;
+static unsigned long ds_log_seq = 0;
