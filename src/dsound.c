@@ -40,3 +40,5 @@ struct ds_obj {
     uint8_t *data;
     uint32_t size;
     uint32_t play_pos;
+    uint32_t play_frac;
+    uint32_t write_pos;
