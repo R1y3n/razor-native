@@ -58,3 +58,4 @@ struct ds_obj {
     uint32_t d3d_mode;
     int d3d_valid;
 
+    int dumped;
