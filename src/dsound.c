@@ -74,3 +74,4 @@ static int ds_log_on(void)
     if (ds_verbose < 0) ds_verbose = getenv("RAZOR_SHIM_DSOUND_LOG") != NULL;
     return ds_verbose;
 }
+/* Timestamps/sequence numbers make it possible to correlate a repeated
