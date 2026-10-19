@@ -46,3 +46,5 @@ struct ds_obj {
     int playing, looping;
     int volume;             /* DirectSound 0..-10000, hundredths of a dB */
     int pan;                /* -10000..10000 */
+    double gain;            /* linear amplitude for volume */
+    double noise_atten;     /* extra trim for full-scale white-noise SFX */
