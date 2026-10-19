@@ -45,3 +45,4 @@ for iface, prefix in [('IDirect3D8', 'd3d8'), ('IDirect3DDevice8', 'dev8')]:
 for iface, prefix in [('IDirect3D8', 'd3d8'), ('IDirect3DDevice8', 'dev8')]:
     ms = methods(iface)
     print('static void *%s_vtbl[%d] = {' % (prefix, len(ms)))
+    print('    ' + ', '.join('(void *)%s_stub_%d' % (prefix, i) for i in range(len(ms))))
