@@ -75,3 +75,4 @@ static int ds_log_on(void)
     return ds_verbose;
 }
 /* Timestamps/sequence numbers make it possible to correlate a repeated
+ * "chhhh" with the exact buffer/Play/SetVolume/3D calls that produced it. */
