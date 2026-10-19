@@ -42,3 +42,5 @@ for iface, prefix in [('IDirect3D8', 'd3d8'), ('IDirect3DDevice8', 'dev8')]:
         print('static LONG WINAPI %s_stub_%d(%s) { (void)me; return com_generic_stub(%d, %d%s); }'
               % (prefix, i, params, i, nargs, call))
 
+for iface, prefix in [('IDirect3D8', 'd3d8'), ('IDirect3DDevice8', 'dev8')]:
+    ms = methods(iface)
