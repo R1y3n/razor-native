@@ -39,3 +39,4 @@ struct ds_obj {
     wfx fmt;
     uint8_t *data;
     uint32_t size;
+    uint32_t play_pos;
