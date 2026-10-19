@@ -60,3 +60,4 @@ struct ds_obj {
 
     int dumped;
     ds_obj *next;
+};
