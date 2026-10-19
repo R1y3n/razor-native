@@ -56,3 +56,5 @@ struct ds_obj {
     float d3d_pos[3], d3d_vel[3];
     float d3d_min, d3d_max;
     uint32_t d3d_mode;
+    int d3d_valid;
+
