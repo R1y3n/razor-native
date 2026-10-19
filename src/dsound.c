@@ -24,3 +24,4 @@ typedef struct wfx {
 
 struct ds_obj {
     void **vtbl;
+    int ref;
