@@ -21,3 +21,4 @@ typedef struct wfx {
     uint32_t rate, bytes_per_sec;
     uint16_t block_align, bits, extra;
 } wfx;
+
