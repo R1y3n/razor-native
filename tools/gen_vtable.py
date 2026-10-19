@@ -28,3 +28,4 @@ for iface, prefix in [('IDirect3D8', 'd3d8'), ('IDirect3DDevice8', 'dev8')]:
     print('};')
     print('static const unsigned char %s_args[%d] = {' % (prefix, len(ms)))
     print('    ' + ', '.join(str(c) for _, c in ms))
+    print('};')
