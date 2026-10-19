@@ -61,3 +61,5 @@ struct ds_obj {
     int dumped;
     ds_obj *next;
 };
+
+/* Listener state (IDirectSound3DListener).  The game updates it every frame. */
