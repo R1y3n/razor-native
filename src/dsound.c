@@ -76,3 +76,4 @@ static int ds_log_on(void)
 }
 /* Timestamps/sequence numbers make it possible to correlate a repeated
  * "chhhh" with the exact buffer/Play/SetVolume/3D calls that produced it. */
+#define DSLOG(fmt, ...) do { if (ds_log_on()) { \
