@@ -29,3 +29,4 @@ struct ds_obj {
     ds_obj *owner;
 
     /* device state */
+    SDL_AudioDeviceID audio;
