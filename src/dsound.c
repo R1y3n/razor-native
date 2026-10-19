@@ -33,3 +33,4 @@ struct ds_obj {
     uint32_t out_rate;
     pthread_mutex_t lock;
     ds_obj *buffers;
+    int primary;
