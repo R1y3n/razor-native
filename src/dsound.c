@@ -53,3 +53,4 @@ struct ds_obj {
     /* DirectSound 3D state supplied through IDirectSound3DBuffer slot 12.
      * Razor never calls SetPan; Windows uses this state for distance
      * attenuation and stereo placement. */
+    float d3d_pos[3], d3d_vel[3];
