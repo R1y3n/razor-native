@@ -54,3 +54,4 @@ struct ds_obj {
      * Razor never calls SetPan; Windows uses this state for distance
      * attenuation and stereo placement. */
     float d3d_pos[3], d3d_vel[3];
+    float d3d_min, d3d_max;
