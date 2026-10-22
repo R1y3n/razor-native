@@ -181,3 +181,4 @@ static LONG WINAPI fname(void *me, LONG val, LONG apply)                       \
           (unsigned)val, (unsigned)apply);                                     \
     return 0;                                                                  \
 }
+#define TRACE_VEC_APPLY_FN(fname, label)                                      \
