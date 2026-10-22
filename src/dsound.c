@@ -203,3 +203,5 @@ static LONG WINAPI fname(void *me, LONG a1, LONG a2, LONG a3, LONG a4,         \
           (unsigned)a1, (unsigned)a2, (unsigned)a3,                            \
           (unsigned)a4, (unsigned)a5, (unsigned)a6, (unsigned)apply);          \
     return 0;                                                                  \
+}
+
