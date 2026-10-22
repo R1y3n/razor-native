@@ -87,3 +87,4 @@ static int ds_log_on(void)
 
 /* ---------------- GUIDs used by the game ---------------- */
 
+static const unsigned char clsid_ds8[16] = {
