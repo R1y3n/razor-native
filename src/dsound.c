@@ -82,3 +82,5 @@ static int ds_log_on(void)
     shim_log("dsound", "%lu.%06lu #%lu " fmt, \
              (unsigned long)_dts.tv_sec, \
              (unsigned long)(_dts.tv_nsec / 1000UL), _dseq, \
+             ##__VA_ARGS__); \
+} } while (0)
