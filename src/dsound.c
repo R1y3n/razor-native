@@ -138,3 +138,4 @@ static const unsigned char iid_ks[16] = {
 static int guid_is(const void *g, const unsigned char *want)
 {
     return g && !memcmp(g, want, 16);
+}
