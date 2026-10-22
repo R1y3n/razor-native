@@ -172,3 +172,5 @@ static LONG WINAPI fname(void *me, LONG val, LONG apply)                       \
     float f; TRACE_F2(f, val);                                                 \
     DSLOG("%s(%p owner=%p, %#x/%g, apply=%u)", label, me, TRACE_PTR(me),        \
           (unsigned)val, f, (unsigned)apply);                                  \
+    return 0;                                                                  \
+}
