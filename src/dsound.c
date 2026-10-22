@@ -145,3 +145,5 @@ static int guid_is(const void *g, const unsigned char *want)
 static LONG WINAPI stub0(void *me)
 { (void)me; return 0; }
 static LONG WINAPI stub1(void *me, LONG a1)
+{ (void)me; (void)a1; return 0; }
+static LONG WINAPI stub2(void *me, LONG a1, LONG a2)
