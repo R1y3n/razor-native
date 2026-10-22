@@ -213,3 +213,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
 {
     ds_obj *owner = TRACE_PTR(me);
     if (ptr && owner) {
+        const unsigned char *d = (const unsigned char *)(uintptr_t)ptr;
