@@ -163,3 +163,4 @@ static LONG WINAPI stub6(void *me, LONG a1, LONG a2, LONG a3, LONG a4,
  * Windows DirectSound uses to turn these raw noise buffers into real effects.
  * Every setter's final argument is dwApply (a DWORD), not a float. */
 #define TRACE_OWNER(me) (((ds_obj *)(me)) && ((ds_obj *)(me))->owner)
+#define TRACE_PTR(me) (TRACE_OWNER(me) ? ((ds_obj *)(me))->owner : NULL)
