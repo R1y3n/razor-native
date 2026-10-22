@@ -165,3 +165,4 @@ static LONG WINAPI stub6(void *me, LONG a1, LONG a2, LONG a3, LONG a4,
 #define TRACE_OWNER(me) (((ds_obj *)(me)) && ((ds_obj *)(me))->owner)
 #define TRACE_PTR(me) (TRACE_OWNER(me) ? ((ds_obj *)(me))->owner : NULL)
 #define TRACE_F2(f, bits) do { float _tf; memcpy(&_tf, &(bits), 4); f = _tf; } while (0)
+
