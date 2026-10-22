@@ -161,3 +161,5 @@ static LONG WINAPI stub6(void *me, LONG a1, LONG a2, LONG a3, LONG a4,
 /* Instrument the 3D/listener setters.  Until we know which ones Razor actually
  * calls, treating them all as silent no-ops hides the one piece of state that
  * Windows DirectSound uses to turn these raw noise buffers into real effects.
+ * Every setter's final argument is dwApply (a DWORD), not a float. */
+#define TRACE_OWNER(me) (((ds_obj *)(me)) && ((ds_obj *)(me))->owner)
