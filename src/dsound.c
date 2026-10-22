@@ -135,3 +135,5 @@ static const unsigned char iid_ks[16] = {
     0xa9,0xaa,0x00,0xaa,0x00,0x61,0xbe,0x93
 };
 
+static int guid_is(const void *g, const unsigned char *want)
+{
