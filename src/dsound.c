@@ -177,3 +177,5 @@ static LONG WINAPI fname(void *me, LONG val, LONG apply)                       \
 #define TRACE_DW_APPLY_FN(fname, label)                                       \
 static LONG WINAPI fname(void *me, LONG val, LONG apply)                       \
 {                                                                              \
+    DSLOG("%s(%p owner=%p, %#x, apply=%u)", label, me, TRACE_PTR(me),           \
+          (unsigned)val, (unsigned)apply);                                     \
