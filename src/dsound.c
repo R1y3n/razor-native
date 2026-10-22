@@ -217,3 +217,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
         DWORD size = 0, mode = 0;
         float f[14] = { 0 };
         memcpy(&size, d, 4);
+        if (size < 28 || size > 256) return 0;
