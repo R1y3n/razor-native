@@ -190,3 +190,4 @@ static LONG WINAPI fname(void *me, LONG x, LONG y, LONG z, LONG apply)         \
           (unsigned)apply);                                                    \
     return 0;                                                                  \
 }
+#define TRACE_ORIENT_FN(fname, label)                                         \
