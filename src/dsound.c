@@ -156,3 +156,5 @@ static LONG WINAPI stub6(void *me, LONG a1, LONG a2, LONG a3, LONG a4,
                          LONG a5, LONG a6)
 {
     (void)me; (void)a1; (void)a2; (void)a3; (void)a4; (void)a5; (void)a6;
+    return 0;
+}
