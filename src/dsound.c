@@ -151,3 +151,5 @@ static LONG WINAPI stub2(void *me, LONG a1, LONG a2)
 static LONG WINAPI stub3(void *me, LONG a1, LONG a2, LONG a3)
 { (void)me; (void)a1; (void)a2; (void)a3; return 0; }
 static LONG WINAPI stub4(void *me, LONG a1, LONG a2, LONG a3, LONG a4)
+{ (void)me; (void)a1; (void)a2; (void)a3; (void)a4; return 0; }
+static LONG WINAPI stub6(void *me, LONG a1, LONG a2, LONG a3, LONG a4,
