@@ -216,3 +216,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
         const unsigned char *d = (const unsigned char *)(uintptr_t)ptr;
         DWORD size = 0, mode = 0;
         float f[14] = { 0 };
+        memcpy(&size, d, 4);
