@@ -128,3 +128,4 @@ static const unsigned char iid_iunknown[16] = {
     0xc0,0x00,0x00,0x00,0x00,0x00,0x00,0x46
 };
 /* IID_IKsPropertySet {31efac30-515c-11d0-a9aa-00aa0061be93}.  Razor uses it
+ * to probe EAX on every secondary buffer; Wine exposes it on DirectSound
