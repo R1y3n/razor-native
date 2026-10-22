@@ -189,3 +189,4 @@ static LONG WINAPI fname(void *me, LONG x, LONG y, LONG z, LONG apply)         \
           TRACE_PTR(me), fx, fy, fz, (unsigned)x, (unsigned)y, (unsigned)z,     \
           (unsigned)apply);                                                    \
     return 0;                                                                  \
+}
