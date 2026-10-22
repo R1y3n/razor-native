@@ -159,3 +159,4 @@ static LONG WINAPI stub6(void *me, LONG a1, LONG a2, LONG a3, LONG a4,
     return 0;
 }
 /* Instrument the 3D/listener setters.  Until we know which ones Razor actually
+ * calls, treating them all as silent no-ops hides the one piece of state that
