@@ -169,3 +169,4 @@ static LONG WINAPI stub6(void *me, LONG a1, LONG a2, LONG a3, LONG a4,
 #define TRACE_VAL_APPLY_FN(fname, label)                                      \
 static LONG WINAPI fname(void *me, LONG val, LONG apply)                       \
 {                                                                              \
+    float f; TRACE_F2(f, val);                                                 \
