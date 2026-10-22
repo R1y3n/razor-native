@@ -212,3 +212,4 @@ static LONG WINAPI fname(void *me, LONG a1, LONG a2, LONG a3, LONG a4,         \
 static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
 {
     ds_obj *owner = TRACE_PTR(me);
+    if (ptr && owner) {
