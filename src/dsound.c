@@ -84,3 +84,4 @@ static int ds_log_on(void)
              (unsigned long)(_dts.tv_nsec / 1000UL), _dseq, \
              ##__VA_ARGS__); \
 } } while (0)
+
