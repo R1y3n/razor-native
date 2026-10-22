@@ -85,3 +85,4 @@ static int ds_log_on(void)
              ##__VA_ARGS__); \
 } } while (0)
 
+/* ---------------- GUIDs used by the game ---------------- */
