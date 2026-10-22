@@ -195,3 +195,4 @@ static LONG WINAPI fname(void *me, LONG a1, LONG a2, LONG a3, LONG a4,         \
                          LONG a5, LONG a6, LONG apply)                         \
 {                                                                              \
     float f[6];                                                                \
+    TRACE_F2(f[0], a1); TRACE_F2(f[1], a2); TRACE_F2(f[2], a3);                 \
