@@ -206,3 +206,4 @@ static LONG WINAPI fname(void *me, LONG a1, LONG a2, LONG a3, LONG a4,         \
 }
 
 /* Razor expects the DirectX 5 IDirectSound3DBuffer layout, where slot 12 is
+ * SetAllParameters(ptr, apply).  Its DS3DBUFFER is:
