@@ -184,3 +184,4 @@ static LONG WINAPI fname(void *me, LONG val, LONG apply)                       \
 #define TRACE_VEC_APPLY_FN(fname, label)                                      \
 static LONG WINAPI fname(void *me, LONG x, LONG y, LONG z, LONG apply)         \
 {                                                                              \
+    float fx, fy, fz; TRACE_F2(fx, x); TRACE_F2(fy, y); TRACE_F2(fz, z);       \
