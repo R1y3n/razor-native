@@ -81,3 +81,4 @@ static int ds_log_on(void)
     unsigned long _dseq = __sync_fetch_and_add(&ds_log_seq, 1UL); \
     shim_log("dsound", "%lu.%06lu #%lu " fmt, \
              (unsigned long)_dts.tv_sec, \
+             (unsigned long)(_dts.tv_nsec / 1000UL), _dseq, \
