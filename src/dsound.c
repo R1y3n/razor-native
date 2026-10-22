@@ -142,3 +142,4 @@ static int guid_is(const void *g, const unsigned char *want)
 
 /* ---------------- exact-arity no-op stubs ---------------- */
 
+static LONG WINAPI stub0(void *me)
