@@ -170,3 +170,4 @@ static LONG WINAPI stub6(void *me, LONG a1, LONG a2, LONG a3, LONG a4,
 static LONG WINAPI fname(void *me, LONG val, LONG apply)                       \
 {                                                                              \
     float f; TRACE_F2(f, val);                                                 \
+    DSLOG("%s(%p owner=%p, %#x/%g, apply=%u)", label, me, TRACE_PTR(me),        \
