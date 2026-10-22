@@ -79,3 +79,4 @@ static int ds_log_on(void)
 #define DSLOG(fmt, ...) do { if (ds_log_on()) { \
     struct timespec _dts; clock_gettime(CLOCK_MONOTONIC, &_dts); \
     unsigned long _dseq = __sync_fetch_and_add(&ds_log_seq, 1UL); \
+    shim_log("dsound", "%lu.%06lu #%lu " fmt, \
