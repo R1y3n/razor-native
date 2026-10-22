@@ -139,3 +139,4 @@ static int guid_is(const void *g, const unsigned char *want)
 {
     return g && !memcmp(g, want, 16);
 }
+
