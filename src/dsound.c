@@ -130,3 +130,5 @@ static const unsigned char iid_iunknown[16] = {
 /* IID_IKsPropertySet {31efac30-515c-11d0-a9aa-00aa0061be93}.  Razor uses it
  * to probe EAX on every secondary buffer; Wine exposes it on DirectSound
  * buffers, and the game refuses the device when QueryInterface fails. */
+static const unsigned char iid_ks[16] = {
+    0x30,0xac,0xef,0x31,0x5c,0x51,0xd0,0x11,
