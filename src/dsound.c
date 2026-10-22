@@ -198,3 +198,5 @@ static LONG WINAPI fname(void *me, LONG a1, LONG a2, LONG a3, LONG a4,         \
     TRACE_F2(f[0], a1); TRACE_F2(f[1], a2); TRACE_F2(f[2], a3);                 \
     TRACE_F2(f[3], a4); TRACE_F2(f[4], a5); TRACE_F2(f[5], a6);                 \
     DSLOG("%s(%p owner=%p, (%g,%g,%g)-(%g,%g,%g) raw=%#x,%#x,%#x,%#x,%#x,%#x,"  \
+          " apply=%u)", label, me, TRACE_PTR(me),                              \
+          f[0], f[1], f[2], f[3], f[4], f[5],                                   \
