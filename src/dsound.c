@@ -247,3 +247,4 @@ static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
           me, TRACE_PTR(me), (void *)(uintptr_t)ptr, (unsigned)apply);
     if (ptr) {
         const unsigned char *d = (const unsigned char *)(uintptr_t)ptr;
+        DWORD size;
