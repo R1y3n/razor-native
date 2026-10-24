@@ -256,3 +256,5 @@ static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
             lsn_front[i] = f[6 + i];
             lsn_top[i] = f[9 + i];
         }
+        DSLOG("Listener.SetAllParameters.data size=%u pos=(%g,%g,%g)"
+              " vel=(%g,%g,%g) front=(%g,%g,%g) top=(%g,%g,%g)"
