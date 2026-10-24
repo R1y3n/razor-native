@@ -255,3 +255,4 @@ static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
             lsn_pos[i] = f[i];
             lsn_front[i] = f[6 + i];
             lsn_top[i] = f[9 + i];
+        }
