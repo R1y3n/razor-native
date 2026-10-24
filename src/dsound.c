@@ -253,3 +253,4 @@ static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
         memcpy(&size, d, 4);
         for (int i = 0; i < 3; i++) {
             lsn_pos[i] = f[i];
+            lsn_front[i] = f[6 + i];
