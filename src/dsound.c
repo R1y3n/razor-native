@@ -240,3 +240,5 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
 }
 
 /* DS3DLISTENER: dwSize, position[3], velocity[3], front[3], top[3],
+ * distance factor, rolloff factor, doppler factor. */
+static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
