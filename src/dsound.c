@@ -223,3 +223,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
         for (int i = 0; i < 3; i++) {
             owner->d3d_pos[i] = f[i];
             owner->d3d_vel[i] = f[3 + i];
+        }
