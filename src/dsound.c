@@ -218,3 +218,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
         float f[14] = { 0 };
         memcpy(&size, d, 4);
         if (size < 28 || size > 256) return 0;
+        for (int i = 0; i < 14; i++) memcpy(&f[i], d + 4 + i * 4, 4);
