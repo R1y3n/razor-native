@@ -244,3 +244,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
 static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
 {
     DSLOG("Listener.SetAllParameters(%p owner=%p, struct=%p, apply=%u)",
+          me, TRACE_PTR(me), (void *)(uintptr_t)ptr, (unsigned)apply);
