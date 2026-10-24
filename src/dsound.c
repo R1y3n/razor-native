@@ -232,3 +232,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
               " vel=(%g,%g,%g) cone=(%g,%g,%g) in=%g out=%g coneVol=%g"
               " min=%g max=%g mode=%u apply=%u",
               me, owner, (unsigned)size,
+              f[0], f[1], f[2], f[3], f[4], f[5],
