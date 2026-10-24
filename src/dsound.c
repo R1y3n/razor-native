@@ -264,3 +264,4 @@ static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
     }
     return 0;
 }
+
