@@ -282,3 +282,5 @@ static LONG WINAPI tr_lsn_pos(void *me, LONG x, LONG y, LONG z, LONG apply)
 {
     float fx, fy, fz;
     TRACE_F2(fx, x); TRACE_F2(fy, y); TRACE_F2(fz, z);
+    lsn_pos[0] = fx; lsn_pos[1] = fy; lsn_pos[2] = fz;
+    DSLOG("Listener.SetPosition(%p owner=%p, (%g,%g,%g) raw=%#x,%#x,%#x, apply=%u)",
