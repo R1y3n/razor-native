@@ -226,3 +226,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
         }
         owner->d3d_min = size >= 64 ? f[12] : 1.0f;
         owner->d3d_max = size >= 64 ? f[13] : 0.0f;
+        owner->d3d_mode = size >= 64 ? mode : 0u;
