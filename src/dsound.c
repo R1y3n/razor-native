@@ -250,3 +250,5 @@ static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
         DWORD size;
         float f[14];
         for (int i = 0; i < 14; i++) memcpy(&f[i], d + 4 + i * 4, 4);
+        memcpy(&size, d, 4);
+        for (int i = 0; i < 3; i++) {
