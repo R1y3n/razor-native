@@ -221,3 +221,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
         for (int i = 0; i < 14; i++) memcpy(&f[i], d + 4 + i * 4, 4);
         memcpy(&mode, d + 60, 4);
         for (int i = 0; i < 3; i++) {
+            owner->d3d_pos[i] = f[i];
