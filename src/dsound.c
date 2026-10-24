@@ -266,3 +266,5 @@ static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
 }
 
 TRACE_VAL_APPLY_FN(tr_buf_dist,    "3D.SetDistanceFactor")
+TRACE_VAL_APPLY_FN(tr_buf_max,     "3D.SetMaxDistance")
+TRACE_DW_APPLY_FN(tr_buf_mode,     "3D.SetMode")
