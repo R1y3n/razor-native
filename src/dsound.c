@@ -281,3 +281,4 @@ TRACE_ORIENT_FN(tr_buf_orient,     "3D.SetOrientation")
 static LONG WINAPI tr_lsn_pos(void *me, LONG x, LONG y, LONG z, LONG apply)
 {
     float fx, fy, fz;
+    TRACE_F2(fx, x); TRACE_F2(fy, y); TRACE_F2(fz, z);
