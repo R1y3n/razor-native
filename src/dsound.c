@@ -265,3 +265,4 @@ static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
     return 0;
 }
 
+TRACE_VAL_APPLY_FN(tr_buf_dist,    "3D.SetDistanceFactor")
