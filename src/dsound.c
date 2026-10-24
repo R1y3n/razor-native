@@ -259,3 +259,4 @@ static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
         DSLOG("Listener.SetAllParameters.data size=%u pos=(%g,%g,%g)"
               " vel=(%g,%g,%g) front=(%g,%g,%g) top=(%g,%g,%g)"
               " dist=%g roll=%g dop=%g",
+              (unsigned)size, f[0], f[1], f[2], f[3], f[4], f[5],
