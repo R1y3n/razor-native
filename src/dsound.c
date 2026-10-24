@@ -238,3 +238,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
     }
     return 0;
 }
+
