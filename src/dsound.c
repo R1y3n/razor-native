@@ -243,3 +243,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
  * distance factor, rolloff factor, doppler factor. */
 static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
 {
+    DSLOG("Listener.SetAllParameters(%p owner=%p, struct=%p, apply=%u)",
