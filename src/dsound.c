@@ -277,3 +277,5 @@ TRACE_VEC_APPLY_FN(tr_buf_vel,     "3D.SetVelocity")
 TRACE_VEC_APPLY_FN(tr_lsn_vel,     "Listener.SetVelocity")
 TRACE_ORIENT_FN(tr_buf_orient,     "3D.SetOrientation")
 
+/* The listener setters carry the numbers the mixer needs for 3D placement. */
+static LONG WINAPI tr_lsn_pos(void *me, LONG x, LONG y, LONG z, LONG apply)
