@@ -276,3 +276,4 @@ TRACE_VEC_APPLY_FN(tr_buf_pos,     "3D.SetPosition")
 TRACE_VEC_APPLY_FN(tr_buf_vel,     "3D.SetVelocity")
 TRACE_VEC_APPLY_FN(tr_lsn_vel,     "Listener.SetVelocity")
 TRACE_ORIENT_FN(tr_buf_orient,     "3D.SetOrientation")
+
