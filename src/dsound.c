@@ -263,3 +263,4 @@ static LONG WINAPI tr_lsn_set_all(void *me, LONG ptr, LONG apply)
               f[6], f[7], f[8], f[9], f[10], f[11], f[12], f[13]);
     }
     return 0;
+}
