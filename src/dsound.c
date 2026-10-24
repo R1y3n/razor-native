@@ -228,3 +228,4 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
         owner->d3d_max = size >= 64 ? f[13] : 0.0f;
         owner->d3d_mode = size >= 64 ? mode : 0u;
         owner->d3d_valid = size >= 28;
+        DSLOG("3D.SetAllParameters(%p owner=%p size=%u) pos=(%g,%g,%g)"
