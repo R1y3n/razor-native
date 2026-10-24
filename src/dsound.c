@@ -224,3 +224,5 @@ static LONG WINAPI tr_buf_set_all(void *me, LONG ptr, LONG apply)
             owner->d3d_pos[i] = f[i];
             owner->d3d_vel[i] = f[3 + i];
         }
+        owner->d3d_min = size >= 64 ? f[12] : 1.0f;
+        owner->d3d_max = size >= 64 ? f[13] : 0.0f;
