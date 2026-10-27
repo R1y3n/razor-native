@@ -308,3 +308,5 @@ static LONG WINAPI tr_lsn_orient(void *me, LONG a1, LONG a2, LONG a3,
 
 /* ---------------- audio mixing ---------------- */
 
+static int16_t read_sample(const ds_obj *b, uint32_t byte_pos)
+{
