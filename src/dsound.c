@@ -313,3 +313,5 @@ static int16_t read_sample(const ds_obj *b, uint32_t byte_pos)
     if (!b->data || byte_pos + 1 >= b->size) return 0;
     int bits = b->fmt.bits;
     if (bits == 0) bits = (b->fmt.block_align == b->fmt.channels) ? 8 : 16;
+    if (bits == 8)
+        return (int16_t)(((int)b->data[byte_pos] - 128) << 8);
