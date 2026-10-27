@@ -290,3 +290,4 @@ static LONG WINAPI tr_lsn_pos(void *me, LONG x, LONG y, LONG z, LONG apply)
 }
 static LONG WINAPI tr_lsn_orient(void *me, LONG a1, LONG a2, LONG a3,
                                  LONG a4, LONG a5, LONG a6, LONG apply)
+{
