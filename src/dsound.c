@@ -319,3 +319,5 @@ static int16_t read_sample(const ds_obj *b, uint32_t byte_pos)
     return (int16_t)v;
 }
 
+/* Band-limited resampling.  Plain linear interpolation of 22050 Hz noise
+ * effects still leaves strong images around 11-22 kHz, which is heard as a
