@@ -318,3 +318,4 @@ static int16_t read_sample(const ds_obj *b, uint32_t byte_pos)
     int v = (int16_t)(b->data[byte_pos] | (b->data[byte_pos + 1] << 8));
     return (int16_t)v;
 }
+
