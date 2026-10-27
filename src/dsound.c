@@ -298,3 +298,5 @@ static LONG WINAPI tr_lsn_orient(void *me, LONG a1, LONG a2, LONG a3,
         lsn_front[i] = f[i];
         lsn_top[i] = f[3 + i];
     }
+    DSLOG("Listener.SetOrientation(%p owner=%p, (%g,%g,%g)-(%g,%g,%g)"
+          " raw=%#x,%#x,%#x,%#x,%#x,%#x, apply=%u)",
