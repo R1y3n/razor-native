@@ -302,3 +302,4 @@ static LONG WINAPI tr_lsn_orient(void *me, LONG a1, LONG a2, LONG a3,
           " raw=%#x,%#x,%#x,%#x,%#x,%#x, apply=%u)",
           me, TRACE_PTR(me), f[0], f[1], f[2], f[3], f[4], f[5],
           (unsigned)a1, (unsigned)a2, (unsigned)a3,
+          (unsigned)a4, (unsigned)a5, (unsigned)a6, (unsigned)apply);
