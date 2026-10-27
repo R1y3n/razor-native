@@ -287,3 +287,5 @@ static LONG WINAPI tr_lsn_pos(void *me, LONG x, LONG y, LONG z, LONG apply)
           me, TRACE_PTR(me), fx, fy, fz, (unsigned)x, (unsigned)y, (unsigned)z,
           (unsigned)apply);
     return 0;
+}
+static LONG WINAPI tr_lsn_orient(void *me, LONG a1, LONG a2, LONG a3,
