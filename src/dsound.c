@@ -294,3 +294,4 @@ static LONG WINAPI tr_lsn_orient(void *me, LONG a1, LONG a2, LONG a3,
     float f[6];
     TRACE_F2(f[0], a1); TRACE_F2(f[1], a2); TRACE_F2(f[2], a3);
     TRACE_F2(f[3], a4); TRACE_F2(f[4], a5); TRACE_F2(f[5], a6);
+    for (int i = 0; i < 3; i++) {
