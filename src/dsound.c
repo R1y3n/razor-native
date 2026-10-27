@@ -322,3 +322,4 @@ static int16_t read_sample(const ds_obj *b, uint32_t byte_pos)
 /* Band-limited resampling.  Plain linear interpolation of 22050 Hz noise
  * effects still leaves strong images around 11-22 kHz, which is heard as a
  * loud high-pitched interference layer.  A short Lanczos kernel low-passes
+ * those images while keeping in-band audio intact. */
