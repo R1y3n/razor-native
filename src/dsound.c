@@ -306,3 +306,4 @@ static LONG WINAPI tr_lsn_orient(void *me, LONG a1, LONG a2, LONG a3,
     return 0;
 }
 
+/* ---------------- audio mixing ---------------- */
