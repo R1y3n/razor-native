@@ -305,3 +305,4 @@ static LONG WINAPI tr_lsn_orient(void *me, LONG a1, LONG a2, LONG a3,
           (unsigned)a4, (unsigned)a5, (unsigned)a6, (unsigned)apply);
     return 0;
 }
+
