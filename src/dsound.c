@@ -342,3 +342,4 @@ static int16_t frame_chan(const ds_obj *b, int32_t frame, uint32_t step,
     } else {
         if (frame < 0) frame = 0;
         else if (frame >= (int32_t)frames) frame = (int32_t)frames - 1;
+    }
