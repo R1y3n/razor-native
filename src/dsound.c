@@ -390,3 +390,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
     static FILE *dumpf;
     if (!dev || !out) return;
 
+    if (dump < 0) {
