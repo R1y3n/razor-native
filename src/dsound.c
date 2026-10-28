@@ -391,3 +391,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
     if (!dev || !out) return;
 
     if (dump < 0) {
+        dump = getenv("RAZOR_SHIM_DSOUND_DUMP") != NULL;
