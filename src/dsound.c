@@ -416,3 +416,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             uint32_t aligned_size = b->size - (b->size % step);
             if (!aligned_size) aligned_size = b->size;
             uint32_t freq = b->frequency ? b->frequency : (b->fmt.rate ? b->fmt.rate : 44100);
+            if (!logged_playing) {
