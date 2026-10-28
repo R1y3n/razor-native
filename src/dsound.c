@@ -408,3 +408,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             }
             int bits = b->fmt.bits;
             if (bits == 0) bits = (b->fmt.block_align <= b->fmt.channels) ? 8 : 16;
+            uint32_t bytes = (bits == 8) ? 1u : 2u;
+            uint32_t channels = b->fmt.channels ? b->fmt.channels : 1;
