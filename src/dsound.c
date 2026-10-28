@@ -397,3 +397,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
     if (dump && dumpf) fwrite(stream, 1, len, dumpf);
 
     pthread_mutex_lock(&dev->lock);
+    for (int f = 0; f < frames; f++) {
+        double l = 0.0, r = 0.0;
