@@ -433,3 +433,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
              * noise.  Even after image rejection, their 4-8 kHz energy still
              * dominates the mix and is heard as a continuous "chhhh/radio"
              * layer over those effects.  Roll them off gently while leaving
+             * 44100 Hz music/speech and the quiet 11025 Hz assets untouched.
