@@ -380,3 +380,4 @@ static int16_t output_sample(double x)
     return (int16_t)(int)y;
 }
 
+static void mix_audio(void *userdata, Uint8 *stream, int len)
