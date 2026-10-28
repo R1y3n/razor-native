@@ -350,3 +350,5 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
                              uint32_t chan_off, uint32_t frac, uint32_t frames,
                              double cutoff)
 {
+    if (!frames || !step) return 0;
+    double center = (double)(pos / step) + (double)frac / 65536.0;
