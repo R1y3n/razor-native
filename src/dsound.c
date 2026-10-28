@@ -365,3 +365,4 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
     double v = fabs(wsum) > 1e-9 ? acc / wsum
                : (double)frame_chan(b, base, step, chan_off, frames);
     if (v > 32767.0) v = 32767.0;
+    else if (v < -32768.0) v = -32768.0;
