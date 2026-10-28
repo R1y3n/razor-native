@@ -345,3 +345,5 @@ static int16_t frame_chan(const ds_obj *b, int32_t frame, uint32_t step,
     }
     return read_sample(b, (uint32_t)frame * step + chan_off);
 }
+
+static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
