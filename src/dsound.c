@@ -354,3 +354,4 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
     double center = (double)(pos / step) + (double)frac / 65536.0;
     int base = (int)floor(center);
     double acc = 0.0, wsum = 0.0;
+    for (int k = -RES_TAPS + 1; k <= RES_TAPS; k++) {
