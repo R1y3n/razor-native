@@ -439,3 +439,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             if (b->fmt.rate && b->fmt.rate <= 11025)
                 cutoff = 0.45;
             else if (b->fmt.rate && b->fmt.rate <= 22050)
+                cutoff = 0.35;
+            else if (b->fmt.rate && freq < b->fmt.rate)
