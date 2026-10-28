@@ -375,3 +375,4 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
 static int16_t output_sample(double x)
 {
     double y = x * 0.8;
+    if (y > 32767.0) y = 32767.0;
