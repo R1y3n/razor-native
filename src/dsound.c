@@ -444,3 +444,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                 cutoff *= (double)freq / (double)b->fmt.rate;
             int mono = channels == 1;
             int16_t s = resample_chan(b, pos, step, 0, frac, src_frames, cutoff);
+            int16_t s2 = mono ? s : resample_chan(b, pos, step, bytes, frac,
