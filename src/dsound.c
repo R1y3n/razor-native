@@ -436,3 +436,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
              * 44100 Hz music/speech and the quiet 11025 Hz assets untouched.
              * Restore the accepted 0.35 setting; 0.24 was too dark. */
             double cutoff = 0.475;
+            if (b->fmt.rate && b->fmt.rate <= 11025)
