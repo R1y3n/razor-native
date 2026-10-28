@@ -428,3 +428,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                 else { b->playing = 0; b->play_pos = b->size; continue; }
             }
             uint32_t frac = b->play_frac & 0xffffu;
+            uint32_t src_frames = aligned_size / step;
