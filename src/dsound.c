@@ -369,3 +369,4 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
     return (int16_t)(int)v;
 }
 
+/* Linear master trim.  A smooth tanh limiter adds its own high-frequency
