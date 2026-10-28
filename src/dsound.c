@@ -373,3 +373,4 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
  * distortion on loud noise effects, so keep the sum linear and only clamp at
  * the actual s16 limit. */
 static int16_t output_sample(double x)
+{
