@@ -405,3 +405,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                 static int logged_bad = 0;
                 if (!logged_bad++) DSLOG("skip non-PCM buffer tag=%u bits=%u ch=%u rate=%u", b->fmt.tag, b->fmt.bits, b->fmt.channels, b->fmt.rate);
                 continue;
+            }
