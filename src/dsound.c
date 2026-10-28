@@ -394,3 +394,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
         dump = getenv("RAZOR_SHIM_DSOUND_DUMP") != NULL;
         if (dump) dumpf = fopen("/tmp/razor-ds-out.raw", "wb");
     }
+    if (dump && dumpf) fwrite(stream, 1, len, dumpf);
