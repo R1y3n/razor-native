@@ -336,3 +336,4 @@ static int16_t frame_chan(const ds_obj *b, int32_t frame, uint32_t step,
                           uint32_t chan_off, uint32_t frames)
 {
     if (!frames) return 0;
+    if (b->looping) {
