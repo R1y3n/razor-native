@@ -413,3 +413,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             uint32_t step = b->fmt.block_align ? b->fmt.block_align : channels * bytes;
             if (!step) step = channels * bytes;
             if (!step) step = 2;
+            uint32_t aligned_size = b->size - (b->size % step);
+            if (!aligned_size) aligned_size = b->size;
