@@ -423,3 +423,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                       b->play_pos, read_sample(b, b->play_pos));
             }
             uint32_t pos = b->play_pos;
+            if (pos >= aligned_size) {
