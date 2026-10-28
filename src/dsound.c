@@ -401,3 +401,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
         double l = 0.0, r = 0.0;
         for (ds_obj *b = dev->buffers; b; b = b->next) {
             if (b->primary || !b->playing || !b->data || b->size < 2) continue;
+            if (b->fmt.tag != 1 && b->fmt.tag != 0) {
