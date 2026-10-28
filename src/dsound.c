@@ -434,3 +434,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
              * dominates the mix and is heard as a continuous "chhhh/radio"
              * layer over those effects.  Roll them off gently while leaving
              * 44100 Hz music/speech and the quiet 11025 Hz assets untouched.
+             * Restore the accepted 0.35 setting; 0.24 was too dark. */
+            double cutoff = 0.475;
