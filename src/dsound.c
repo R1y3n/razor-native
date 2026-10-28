@@ -359,3 +359,4 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
         double d = center - (double)f;
         double t = 2.0 * cutoff * d;
         double w = sinc_k(t) * sinc_k(t / (double)RES_TAPS);
+        acc += (double)frame_chan(b, f, step, chan_off, frames) * w;
