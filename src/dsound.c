@@ -370,3 +370,4 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
 }
 
 /* Linear master trim.  A smooth tanh limiter adds its own high-frequency
+ * distortion on loud noise effects, so keep the sum linear and only clamp at
