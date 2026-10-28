@@ -445,3 +445,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             int mono = channels == 1;
             int16_t s = resample_chan(b, pos, step, 0, frac, src_frames, cutoff);
             int16_t s2 = mono ? s : resample_chan(b, pos, step, bytes, frac,
+                                                 src_frames, cutoff);
+
