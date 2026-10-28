@@ -329,3 +329,5 @@ static int16_t read_sample(const ds_obj *b, uint32_t byte_pos)
 static double sinc_k(double x)
 {
     if (fabs(x) < 1e-9) return 1.0;
+    return sin(x * PI) / (x * PI);
+}
