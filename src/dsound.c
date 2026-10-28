@@ -378,3 +378,4 @@ static int16_t output_sample(double x)
     if (y > 32767.0) y = 32767.0;
     else if (y < -32768.0) y = -32768.0;
     return (int16_t)(int)y;
+}
