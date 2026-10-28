@@ -382,3 +382,5 @@ static int16_t output_sample(double x)
 
 static void mix_audio(void *userdata, Uint8 *stream, int len)
 {
+    ds_obj *dev = userdata;
+    int16_t *out = (int16_t *)stream;
