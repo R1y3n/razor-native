@@ -429,3 +429,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             }
             uint32_t frac = b->play_frac & 0xffffu;
             uint32_t src_frames = aligned_size / step;
+            /* The 22050 Hz bullet/footstep SFX in Razor are full-scale white
+             * noise.  Even after image rejection, their 4-8 kHz energy still
