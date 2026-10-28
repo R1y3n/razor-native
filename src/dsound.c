@@ -420,3 +420,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                 logged_playing = 1;
                 DSLOG("mix_audio: playing buffer size=%u rate=%u freq=%u ch=%u bits=%u pos=%u sample=%d",
                       b->size, b->fmt.rate, freq, b->fmt.channels, b->fmt.bits,
+                      b->play_pos, read_sample(b, b->play_pos));
