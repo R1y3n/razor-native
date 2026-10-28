@@ -374,3 +374,4 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
  * the actual s16 limit. */
 static int16_t output_sample(double x)
 {
+    double y = x * 0.8;
