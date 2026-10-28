@@ -344,3 +344,4 @@ static int16_t frame_chan(const ds_obj *b, int32_t frame, uint32_t step,
         else if (frame >= (int32_t)frames) frame = (int32_t)frames - 1;
     }
     return read_sample(b, (uint32_t)frame * step + chan_off);
+}
