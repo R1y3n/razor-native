@@ -368,3 +368,4 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
     else if (v < -32768.0) v = -32768.0;
     return (int16_t)(int)v;
 }
+
