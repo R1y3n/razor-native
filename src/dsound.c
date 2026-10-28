@@ -400,3 +400,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
     for (int f = 0; f < frames; f++) {
         double l = 0.0, r = 0.0;
         for (ds_obj *b = dev->buffers; b; b = b->next) {
+            if (b->primary || !b->playing || !b->data || b->size < 2) continue;
