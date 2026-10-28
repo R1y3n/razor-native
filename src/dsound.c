@@ -331,3 +331,4 @@ static double sinc_k(double x)
     if (fabs(x) < 1e-9) return 1.0;
     return sin(x * PI) / (x * PI);
 }
+
