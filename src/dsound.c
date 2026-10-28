@@ -327,3 +327,4 @@ static int16_t read_sample(const ds_obj *b, uint32_t byte_pos)
 #define PI 3.14159265358979323846
 
 static double sinc_k(double x)
+{
