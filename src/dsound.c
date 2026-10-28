@@ -437,3 +437,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
              * Restore the accepted 0.35 setting; 0.24 was too dark. */
             double cutoff = 0.475;
             if (b->fmt.rate && b->fmt.rate <= 11025)
+                cutoff = 0.45;
