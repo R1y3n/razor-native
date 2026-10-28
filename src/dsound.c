@@ -442,3 +442,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                 cutoff = 0.35;
             else if (b->fmt.rate && freq < b->fmt.rate)
                 cutoff *= (double)freq / (double)b->fmt.rate;
+            int mono = channels == 1;
