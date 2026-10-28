@@ -323,3 +323,4 @@ static int16_t read_sample(const ds_obj *b, uint32_t byte_pos)
  * effects still leaves strong images around 11-22 kHz, which is heard as a
  * loud high-pitched interference layer.  A short Lanczos kernel low-passes
  * those images while keeping in-band audio intact. */
+#define RES_TAPS 4
