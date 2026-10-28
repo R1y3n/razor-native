@@ -332,3 +332,4 @@ static double sinc_k(double x)
     return sin(x * PI) / (x * PI);
 }
 
+static int16_t frame_chan(const ds_obj *b, int32_t frame, uint32_t step,
