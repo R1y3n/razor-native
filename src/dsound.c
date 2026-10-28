@@ -353,3 +353,4 @@ static int16_t resample_chan(const ds_obj *b, uint32_t pos, uint32_t step,
     if (!frames || !step) return 0;
     double center = (double)(pos / step) + (double)frac / 65536.0;
     int base = (int)floor(center);
+    double acc = 0.0, wsum = 0.0;
