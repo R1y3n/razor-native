@@ -418,3 +418,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             uint32_t freq = b->frequency ? b->frequency : (b->fmt.rate ? b->fmt.rate : 44100);
             if (!logged_playing) {
                 logged_playing = 1;
+                DSLOG("mix_audio: playing buffer size=%u rate=%u freq=%u ch=%u bits=%u pos=%u sample=%d",
+                      b->size, b->fmt.rate, freq, b->fmt.channels, b->fmt.bits,
