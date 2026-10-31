@@ -449,3 +449,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
 
             /* DirectSound volumes are hundredths of a decibel.  Treating them
              * as linear attenuation made quiet SFX tens of times too loud;
+             * the summed buffers then clipped into high-pitched static. */
