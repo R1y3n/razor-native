@@ -516,3 +516,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                     else { b->playing = 0; pos = b->size; }
                 }
             }
+            b->play_pos = pos;
