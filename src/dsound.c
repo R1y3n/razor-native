@@ -485,3 +485,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                         pan3d = (sx * rx + sy * ry + sz * rz) / (dist * rlen);
                         if (pan3d < -1.0) pan3d = -1.0;
                         else if (pan3d > 1.0) pan3d = 1.0;
+                    }
