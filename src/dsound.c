@@ -481,3 +481,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                     double rz = (double)lsn_front[0] * lsn_top[1] -
                                 (double)lsn_front[1] * lsn_top[0];
                     double rlen = sqrt(rx * rx + ry * ry + rz * rz);
+                    if (rlen > 1e-6) {
+                        pan3d = (sx * rx + sy * ry + sz * rz) / (dist * rlen);
