@@ -507,3 +507,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             uint32_t inc = (uint32_t)((uint64_t)freq * 65536u / 44100u);
             if (inc == 0) inc = 1;
             uint32_t phase = b->play_frac + inc;
+            b->play_frac = phase & 0xffffu;
