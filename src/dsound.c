@@ -457,3 +457,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
              * effects; ignoring the state left every footstep and bullet at
              * full center volume, which is heard as a loud "chhhh/radio"
              * layer.  The game already folds config gain into SetVolume, so
+             * this is only the distance/spatial part DirectSound adds. */
