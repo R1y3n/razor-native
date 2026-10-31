@@ -505,3 +505,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
              * the fractional phase across loop wraps so interpolation stays
              * continuous instead of clicking at the seam. */
             uint32_t inc = (uint32_t)((uint64_t)freq * 65536u / 44100u);
+            if (inc == 0) inc = 1;
