@@ -454,3 +454,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
 
             /* Apply the 3D state the game sends to slot 12 of the buffer's
              * IDirectSound3DBuffer.  Windows attenuates and pans these noise
+             * effects; ignoring the state left every footstep and bullet at
