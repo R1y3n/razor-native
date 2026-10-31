@@ -470,3 +470,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                     double att = min_d / (min_d + (dist - min_d));
                     if (att < 0.0) att = 0.0;
                     else if (att > 1.0) att = 1.0;
+                    g *= att;
