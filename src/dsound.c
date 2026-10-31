@@ -515,3 +515,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                     if (b->looping) pos %= aligned_size;
                     else { b->playing = 0; pos = b->size; }
                 }
+            }
