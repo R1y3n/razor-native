@@ -468,3 +468,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                 double max_d = b->d3d_max;
                 if (dist > min_d && max_d > min_d) {
                     double att = min_d / (min_d + (dist - min_d));
+                    if (att < 0.0) att = 0.0;
