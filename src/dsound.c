@@ -471,3 +471,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                     if (att < 0.0) att = 0.0;
                     else if (att > 1.0) att = 1.0;
                     g *= att;
+                }
+                if (dist > 1e-6) {
