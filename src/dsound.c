@@ -464,3 +464,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                 double sy = b->d3d_pos[1] - lsn_pos[1];
                 double sz = b->d3d_pos[2] - lsn_pos[2];
                 double dist = sqrt(sx * sx + sy * sy + sz * sz);
+                double min_d = b->d3d_min > 0.0f ? b->d3d_min : 1.0;
