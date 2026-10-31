@@ -462,3 +462,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             if (b->d3d_valid && !(b->d3d_mode & 2)) {
                 double sx = b->d3d_pos[0] - lsn_pos[0];
                 double sy = b->d3d_pos[1] - lsn_pos[1];
+                double sz = b->d3d_pos[2] - lsn_pos[2];
