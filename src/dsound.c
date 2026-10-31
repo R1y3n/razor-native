@@ -533,3 +533,4 @@ static void *ds_3dbuf_vtable[];
 static void *ds_ks_vtable[];
 
 static void ds_destroy(ds_obj *me);
+
