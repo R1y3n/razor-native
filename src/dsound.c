@@ -492,3 +492,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             int pan = b->pan;
             if (pan < -10000) pan = -10000;
             if (pan > 10000) pan = 10000;
+            double lv = g, rv = g;
+            if (pan < 0) rv = g * (10000.0 + pan) / 10000.0;
