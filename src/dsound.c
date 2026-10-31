@@ -475,3 +475,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                 if (dist > 1e-6) {
                     /* right = front x top */
                     double rx = (double)lsn_front[1] * lsn_top[2] -
+                                (double)lsn_front[2] * lsn_top[1];
