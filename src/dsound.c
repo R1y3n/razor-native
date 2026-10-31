@@ -510,3 +510,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             b->play_frac = phase & 0xffffu;
             uint32_t adv = phase >> 16;
             if (adv > 0) {
+                pos += adv * step;
