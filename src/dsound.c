@@ -520,3 +520,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
         }
         out[f * 2] = output_sample(l);
         out[f * 2 + 1] = output_sample(r);
+    }
