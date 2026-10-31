@@ -499,3 +499,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             rv *= sqrt(0.5 * (1.0 + pan3d));
 
             l += (double)s * lv;
+            r += (double)s2 * rv;
