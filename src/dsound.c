@@ -527,3 +527,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
 /* ---------------- COM helpers ---------------- */
 
 static void *ds_vtable[];
+static void *dsbuf_vtable[];
