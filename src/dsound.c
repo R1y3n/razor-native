@@ -473,3 +473,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                     g *= att;
                 }
                 if (dist > 1e-6) {
+                    /* right = front x top */
