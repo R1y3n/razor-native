@@ -500,3 +500,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
 
             l += (double)s * lv;
             r += (double)s2 * rv;
+
