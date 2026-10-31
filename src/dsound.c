@@ -497,3 +497,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             else if (pan > 0) lv = g * (10000.0 - pan) / 10000.0;
             lv *= sqrt(0.5 * (1.0 - pan3d));
             rv *= sqrt(0.5 * (1.0 + pan3d));
+
+            l += (double)s * lv;
