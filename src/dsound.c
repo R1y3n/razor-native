@@ -447,3 +447,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             int16_t s2 = mono ? s : resample_chan(b, pos, step, bytes, frac,
                                                  src_frames, cutoff);
 
+            /* DirectSound volumes are hundredths of a decibel.  Treating them
