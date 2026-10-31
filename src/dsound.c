@@ -479,3 +479,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                     double ry = (double)lsn_front[2] * lsn_top[0] -
                                 (double)lsn_front[0] * lsn_top[2];
                     double rz = (double)lsn_front[0] * lsn_top[1] -
+                                (double)lsn_front[1] * lsn_top[0];
