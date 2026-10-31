@@ -501,3 +501,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
             l += (double)s * lv;
             r += (double)s2 * rv;
 
+            /* Advance by freq/44100 buffer frames (16.16 fixed point).  Keep
