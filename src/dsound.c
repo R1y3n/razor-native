@@ -523,3 +523,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
     }
     pthread_mutex_unlock(&dev->lock);
 }
+
+/* ---------------- COM helpers ---------------- */
