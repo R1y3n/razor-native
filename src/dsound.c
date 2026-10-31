@@ -448,3 +448,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
                                                  src_frames, cutoff);
 
             /* DirectSound volumes are hundredths of a decibel.  Treating them
+             * as linear attenuation made quiet SFX tens of times too loud;
