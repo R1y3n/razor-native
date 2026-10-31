@@ -459,3 +459,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
              * layer.  The game already folds config gain into SetVolume, so
              * this is only the distance/spatial part DirectSound adds. */
             double pan3d = 0.0;
+            if (b->d3d_valid && !(b->d3d_mode & 2)) {
