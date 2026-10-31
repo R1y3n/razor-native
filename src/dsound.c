@@ -522,3 +522,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
         out[f * 2 + 1] = output_sample(r);
     }
     pthread_mutex_unlock(&dev->lock);
+}
