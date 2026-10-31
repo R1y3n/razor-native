@@ -460,3 +460,5 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
              * this is only the distance/spatial part DirectSound adds. */
             double pan3d = 0.0;
             if (b->d3d_valid && !(b->d3d_mode & 2)) {
+                double sx = b->d3d_pos[0] - lsn_pos[0];
+                double sy = b->d3d_pos[1] - lsn_pos[1];
