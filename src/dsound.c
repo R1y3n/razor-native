@@ -458,3 +458,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
              * full center volume, which is heard as a loud "chhhh/radio"
              * layer.  The game already folds config gain into SetVolume, so
              * this is only the distance/spatial part DirectSound adds. */
+            double pan3d = 0.0;
