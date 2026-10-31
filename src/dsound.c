@@ -452,3 +452,4 @@ static void mix_audio(void *userdata, Uint8 *stream, int len)
              * the summed buffers then clipped into high-pitched static. */
             double g = b->gain * b->noise_atten;
 
+            /* Apply the 3D state the game sends to slot 12 of the buffer's
