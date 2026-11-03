@@ -574,3 +574,4 @@ static LONG WINAPI ds_query(ds_obj *me, void *iid, void **out)
     if (r) {
         r->ref++;
         if (out) *out = r;
+        DSLOG("QueryInterface(%p,%p) -> %p", me, iid, r);
