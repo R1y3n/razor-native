@@ -599,3 +599,4 @@ static DWORD WINAPI ds_release(ds_obj *me)
     if (r <= 0) ds_destroy(me);
     SHIM_LEAVE(); return r < 0 ? 0 : (DWORD)r;
 }
+
