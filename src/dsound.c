@@ -600,3 +600,4 @@ static DWORD WINAPI ds_release(ds_obj *me)
     SHIM_LEAVE(); return r < 0 ? 0 : (DWORD)r;
 }
 
+/* COM destruction matters for audio: a secondary buffer that the game has
