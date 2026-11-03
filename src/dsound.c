@@ -550,3 +550,5 @@ static ds_obj *ds_make_aux(ds_obj *owner, ds_kind kind, void **vtbl)
 
 static LONG WINAPI ds_query(ds_obj *me, void *iid, void **out)
 {
+    SHIM_ENTER();
+    ds_obj *r = NULL;
