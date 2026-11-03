@@ -611,3 +611,4 @@ static void ds_destroy(ds_obj *me)
     if (me->kind == DSK_BUF) {
         me->playing = 0;
         if (me->owner) {
+            ds_obj *dev = me->owner;
