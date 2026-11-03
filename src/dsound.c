@@ -601,3 +601,4 @@ static DWORD WINAPI ds_release(ds_obj *me)
 }
 
 /* COM destruction matters for audio: a secondary buffer that the game has
+ * released must stop immediately.  If it stays in dev->buffers with playing=1
