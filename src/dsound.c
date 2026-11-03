@@ -541,3 +541,4 @@ static ds_obj *ds_make_aux(ds_obj *owner, ds_kind kind, void **vtbl)
     o->vtbl = vtbl;
     /* ds_query() below performs the one QueryInterface AddRef.  Keep the
      * owning buffer alive for as long as this interface exists. */
+    o->ref = 0;
