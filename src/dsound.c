@@ -622,3 +622,4 @@ static void ds_destroy(ds_obj *me)
         me->data = NULL;
     } else if (me->owner) {
         /* Auxiliary interfaces hold one reference on their owner. */
+        if (--me->owner->ref <= 0) ds_destroy(me->owner);
