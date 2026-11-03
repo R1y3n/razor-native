@@ -631,3 +631,4 @@ static void ds_destroy(ds_obj *me)
             me->audio = 0;
         }
         /* No COM references remain; any leftovers are pure leaks from the
+         * game and must not keep making noise. */
