@@ -548,3 +548,4 @@ static ds_obj *ds_make_aux(ds_obj *owner, ds_kind kind, void **vtbl)
     return o;
 }
 
+static LONG WINAPI ds_query(ds_obj *me, void *iid, void **out)
