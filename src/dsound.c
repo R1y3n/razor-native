@@ -596,3 +596,4 @@ static DWORD WINAPI ds_release(ds_obj *me)
     SHIM_ENTER();
     int r = --me->ref;
     DSLOG("Release(%p) kind=%d -> %d", me, (int)me->kind, r);
+    if (r <= 0) ds_destroy(me);
