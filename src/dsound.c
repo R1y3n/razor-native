@@ -583,3 +583,4 @@ static LONG WINAPI ds_query(ds_obj *me, void *iid, void **out)
     return (LONG)0x80004002L;
 }
 
+static DWORD WINAPI ds_addref(ds_obj *me)
