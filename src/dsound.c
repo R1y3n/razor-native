@@ -610,3 +610,4 @@ static void ds_destroy(ds_obj *me)
     DSLOG("Destroy(%p) kind=%d playing=%d", me, (int)me->kind, me->playing);
     if (me->kind == DSK_BUF) {
         me->playing = 0;
+        if (me->owner) {
