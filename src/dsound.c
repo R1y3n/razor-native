@@ -634,3 +634,5 @@ static void ds_destroy(ds_obj *me)
          * game and must not keep making noise. */
         ds_obj *b = me->buffers;
         while (b) {
+            ds_obj *next = b->next;
+            b->playing = 0;
