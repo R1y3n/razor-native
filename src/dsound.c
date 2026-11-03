@@ -586,3 +586,5 @@ static LONG WINAPI ds_query(ds_obj *me, void *iid, void **out)
 static DWORD WINAPI ds_addref(ds_obj *me)
 {
     SHIM_ENTER();
+    DWORD r = ++me->ref;
+    DSLOG("AddRef(%p) -> %u", me, r);
