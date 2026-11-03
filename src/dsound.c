@@ -590,3 +590,4 @@ static DWORD WINAPI ds_addref(ds_obj *me)
     DSLOG("AddRef(%p) -> %u", me, r);
     SHIM_LEAVE(); return r;
 }
+
