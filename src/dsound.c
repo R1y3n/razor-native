@@ -607,3 +607,5 @@ static DWORD WINAPI ds_release(ds_obj *me)
 static void ds_destroy(ds_obj *me)
 {
     if (!me) return;
+    DSLOG("Destroy(%p) kind=%d playing=%d", me, (int)me->kind, me->playing);
+    if (me->kind == DSK_BUF) {
