@@ -544,3 +544,5 @@ static ds_obj *ds_make_aux(ds_obj *owner, ds_kind kind, void **vtbl)
     o->ref = 0;
     o->kind = kind;
     o->owner = owner;
+    if (owner) owner->ref++;
+    return o;
