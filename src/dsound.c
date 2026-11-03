@@ -627,3 +627,4 @@ static void ds_destroy(ds_obj *me)
 
     if (me->kind == DSK_DEV) {
         if (me->audio) {
+            SDL_CloseAudioDevice(me->audio);
