@@ -570,3 +570,4 @@ static LONG WINAPI ds_query(ds_obj *me, void *iid, void **out)
                (me->kind == DSK_3DBUF && guid_is(iid, iid_3dbuf)) ||
                (me->kind == DSK_KS && guid_is(iid, iid_ks))) {
         r = me;
+    }
