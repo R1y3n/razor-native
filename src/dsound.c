@@ -547,3 +547,4 @@ static ds_obj *ds_make_aux(ds_obj *owner, ds_kind kind, void **vtbl)
     if (owner) owner->ref++;
     return o;
 }
+
