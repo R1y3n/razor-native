@@ -592,3 +592,5 @@ static DWORD WINAPI ds_addref(ds_obj *me)
 }
 
 static DWORD WINAPI ds_release(ds_obj *me)
+{
+    SHIM_ENTER();
