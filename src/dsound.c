@@ -569,3 +569,4 @@ static LONG WINAPI ds_query(ds_obj *me, void *iid, void **out)
     } else if ((me->kind == DSK_LISTENER && guid_is(iid, iid_listener)) ||
                (me->kind == DSK_3DBUF && guid_is(iid, iid_3dbuf)) ||
                (me->kind == DSK_KS && guid_is(iid, iid_ks))) {
+        r = me;
