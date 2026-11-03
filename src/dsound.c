@@ -618,3 +618,5 @@ static void ds_destroy(ds_obj *me)
             if (*pp == me) *pp = me->next;
             pthread_mutex_unlock(&dev->lock);
         }
+        free(me->data);
+        me->data = NULL;
