@@ -604,3 +604,4 @@ static DWORD WINAPI ds_release(ds_obj *me)
  * released must stop immediately.  If it stays in dev->buffers with playing=1
  * it keeps mixing its sample forever, which piles up ghost copies of every
  * short noise effect. */
+static void ds_destroy(ds_obj *me)
