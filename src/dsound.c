@@ -630,3 +630,4 @@ static void ds_destroy(ds_obj *me)
             SDL_CloseAudioDevice(me->audio);
             me->audio = 0;
         }
+        /* No COM references remain; any leftovers are pure leaks from the
