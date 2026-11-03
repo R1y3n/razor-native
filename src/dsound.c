@@ -534,3 +534,5 @@ static void *ds_ks_vtable[];
 
 static void ds_destroy(ds_obj *me);
 
+static ds_obj *ds_make_aux(ds_obj *owner, ds_kind kind, void **vtbl)
+{
