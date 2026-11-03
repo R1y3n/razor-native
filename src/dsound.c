@@ -580,3 +580,4 @@ static LONG WINAPI ds_query(ds_obj *me, void *iid, void **out)
     }
     DSLOG("QueryInterface(%p,%p) -> E_NOINTERFACE", me, iid);
     SHIM_LEAVE();
+    return (LONG)0x80004002L;
