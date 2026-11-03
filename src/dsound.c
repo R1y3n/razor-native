@@ -633,3 +633,4 @@ static void ds_destroy(ds_obj *me)
         /* No COM references remain; any leftovers are pure leaks from the
          * game and must not keep making noise. */
         ds_obj *b = me->buffers;
+        while (b) {
