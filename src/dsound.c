@@ -554,3 +554,4 @@ static LONG WINAPI ds_query(ds_obj *me, void *iid, void **out)
     ds_obj *r = NULL;
     if (out) *out = NULL;
     if (guid_is(iid, iid_iunknown)) {
+        r = me;
