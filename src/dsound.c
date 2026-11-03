@@ -625,3 +625,4 @@ static void ds_destroy(ds_obj *me)
         if (--me->owner->ref <= 0) ds_destroy(me->owner);
     }
 
+    if (me->kind == DSK_DEV) {
