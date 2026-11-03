@@ -615,3 +615,4 @@ static void ds_destroy(ds_obj *me)
             pthread_mutex_lock(&dev->lock);
             ds_obj **pp = &dev->buffers;
             while (*pp && *pp != me) pp = &(*pp)->next;
+            if (*pp == me) *pp = me->next;
