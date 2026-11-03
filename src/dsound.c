@@ -606,3 +606,4 @@ static DWORD WINAPI ds_release(ds_obj *me)
  * short noise effect. */
 static void ds_destroy(ds_obj *me)
 {
+    if (!me) return;
