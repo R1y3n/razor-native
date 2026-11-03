@@ -557,3 +557,4 @@ static LONG WINAPI ds_query(ds_obj *me, void *iid, void **out)
         r = me;
     } else if (me->kind == DSK_DEV) {
         if (guid_is(iid, iid_ds8) || guid_is(iid, iid_ds1) ||
+            guid_is(iid, iid_eax)) r = me;
