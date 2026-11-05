@@ -664,3 +664,4 @@ static LONG WINAPI ds_get_caps(ds_obj *me, void *caps)
         d[1] = 0x00000F5F;
         d[2] = 1000; d[3] = 100000;
         d[4] = 1;
+        for (int i = 5; i <= 16; i++) d[i] = 16;
