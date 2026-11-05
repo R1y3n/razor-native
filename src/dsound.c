@@ -636,3 +636,4 @@ static void ds_destroy(ds_obj *me)
         while (b) {
             ds_obj *next = b->next;
             b->playing = 0;
+            free(b->data);
