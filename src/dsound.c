@@ -646,3 +646,4 @@ static void ds_destroy(ds_obj *me)
     free(me);
 }
 
+/* ---------------- IDirectSound8 ---------------- */
