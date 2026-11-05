@@ -638,3 +638,4 @@ static void ds_destroy(ds_obj *me)
             b->playing = 0;
             free(b->data);
             free(b);
+            b = next;
