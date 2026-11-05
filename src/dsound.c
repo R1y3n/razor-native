@@ -657,3 +657,4 @@ static LONG WINAPI ds_get_caps(ds_obj *me, void *caps)
     if (caps) {
         DWORD *d = caps;
         memset(d, 0, 96);
+        d[0] = 96;
