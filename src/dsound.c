@@ -654,3 +654,4 @@ static LONG WINAPI ds_get_caps(ds_obj *me, void *caps)
 {
     SHIM_ENTER();
     DSLOG("GetCaps(%p)", me);
+    if (caps) {
