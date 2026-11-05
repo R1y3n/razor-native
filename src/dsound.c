@@ -649,3 +649,5 @@ static void ds_destroy(ds_obj *me)
 /* ---------------- IDirectSound8 ---------------- */
 
 static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *outer);
+
+static LONG WINAPI ds_get_caps(ds_obj *me, void *caps)
