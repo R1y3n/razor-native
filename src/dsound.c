@@ -660,3 +660,5 @@ static LONG WINAPI ds_get_caps(ds_obj *me, void *caps)
         d[0] = 96;
         /* Wine reports 0x00000f5f: primary/secondary mono+stereo, 8+16 bit,
          * continuous rate and certified.  Razor branches on these bits when
+         * choosing the secondary buffer format during the EAX probe. */
+        d[1] = 0x00000F5F;
