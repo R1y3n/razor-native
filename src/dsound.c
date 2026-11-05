@@ -639,3 +639,5 @@ static void ds_destroy(ds_obj *me)
             free(b->data);
             free(b);
             b = next;
+        }
+        me->buffers = NULL;
