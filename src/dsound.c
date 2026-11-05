@@ -662,3 +662,4 @@ static LONG WINAPI ds_get_caps(ds_obj *me, void *caps)
          * continuous rate and certified.  Razor branches on these bits when
          * choosing the secondary buffer format during the EAX probe. */
         d[1] = 0x00000F5F;
+        d[2] = 1000; d[3] = 100000;
