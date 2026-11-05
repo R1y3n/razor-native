@@ -644,3 +644,5 @@ static void ds_destroy(ds_obj *me)
         pthread_mutex_destroy(&me->lock);
     }
     free(me);
+}
+
