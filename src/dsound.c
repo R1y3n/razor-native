@@ -720,3 +720,4 @@ static void *ds_vtable[] = {
     (void *)ds_release,             /* Compact: no-op slot */
     (void *)ds_get_speaker,
     (void *)ds_set_speaker,
+    (void *)ds_initialize,
