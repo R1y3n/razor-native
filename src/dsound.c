@@ -706,3 +706,4 @@ static LONG WINAPI ds_verify(ds_obj *me, DWORD *out)
     SHIM_ENTER();
     DSLOG("VerifyCertification(%p)", me);
     if (out) *out = 1;
+    SHIM_LEAVE(); return 0;
