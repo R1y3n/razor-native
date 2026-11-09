@@ -727,3 +727,4 @@ static void *ds_vtable[] = {
 };
 
 /* ---------------- IDirectSoundBuffer ----------------
+ *
