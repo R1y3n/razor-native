@@ -736,3 +736,4 @@ static void *ds_vtable[] = {
 
 static LONG WINAPI buf_get_caps(ds_obj *me, void *caps)
 {
+    SHIM_ENTER();
