@@ -685,3 +685,4 @@ static LONG WINAPI ds_set_coop(ds_obj *me, void *hwnd, DWORD level)
     DSLOG("SetCooperativeLevel(%p,%#x)", me, level);
     (void)hwnd;
     SHIM_LEAVE(); return 0;
+}
