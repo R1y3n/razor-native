@@ -739,3 +739,5 @@ static LONG WINAPI buf_get_caps(ds_obj *me, void *caps)
     SHIM_ENTER();
     DSLOG("Buffer.GetCaps(%p)", me);
     if (caps) memset(caps, 0, 64);
+    SHIM_LEAVE(); return 0;
+}
