@@ -721,3 +721,4 @@ static void *ds_vtable[] = {
     (void *)ds_get_speaker,
     (void *)ds_set_speaker,
     (void *)ds_initialize,
+    (void *)ds_verify,
