@@ -730,3 +730,4 @@ static void *ds_vtable[] = {
  *
  * IDirectSoundBuffer vtable order (DirectX 8):
  *   GetCaps, GetCurrentPosition, GetFormat, GetVolume, GetPan, GetFrequency,
+ *   GetStatus, Initialize, Lock, Play, SetCurrentPosition, SetFormat,
