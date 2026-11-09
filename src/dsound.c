@@ -681,3 +681,5 @@ static LONG WINAPI ds_duplicate_buffer(ds_obj *me, void *src, void **out)
 }
 static LONG WINAPI ds_set_coop(ds_obj *me, void *hwnd, DWORD level)
 {
+    SHIM_ENTER();
+    DSLOG("SetCooperativeLevel(%p,%#x)", me, level);
