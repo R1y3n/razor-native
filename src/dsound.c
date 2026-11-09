@@ -710,3 +710,4 @@ static LONG WINAPI ds_verify(ds_obj *me, DWORD *out)
 }
 
 static void *ds_vtable[] = {
+    (void *)ds_query,
