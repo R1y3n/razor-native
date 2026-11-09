@@ -725,3 +725,4 @@ static void *ds_vtable[] = {
     /* The EAX probe calls slot 15 (offset 0x3c) with three arguments. */
     (void *)stub0, (void *)stub1, (void *)stub2, (void *)stub3,
 };
+
