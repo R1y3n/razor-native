@@ -686,3 +686,5 @@ static LONG WINAPI ds_set_coop(ds_obj *me, void *hwnd, DWORD level)
     (void)hwnd;
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI ds_get_speaker(ds_obj *me, DWORD *out)
+{
