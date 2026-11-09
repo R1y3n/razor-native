@@ -744,3 +744,5 @@ static LONG WINAPI buf_get_caps(ds_obj *me, void *caps)
 static LONG WINAPI buf_get_pos(ds_obj *me, DWORD *play, DWORD *write)
 {
     SHIM_ENTER();
+    if (play) *play = me->play_pos;
+    if (write) *write = me->write_pos;
