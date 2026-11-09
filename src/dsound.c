@@ -762,3 +762,4 @@ static LONG WINAPI buf_get_volume(ds_obj *me, int *out)
 }
 static LONG WINAPI buf_get_pan(ds_obj *me, int *out)
 {
+    SHIM_ENTER(); if (out) *out = me->pan; SHIM_LEAVE(); return 0;
