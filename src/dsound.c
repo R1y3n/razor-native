@@ -676,3 +676,5 @@ static LONG WINAPI ds_duplicate_buffer(ds_obj *me, void *src, void **out)
     SHIM_ENTER();
     (void)me; (void)src;
     DSLOG("DuplicateSoundBuffer");
+    if (out) *out = NULL;
+    SHIM_LEAVE(); return 0x80004001L;
