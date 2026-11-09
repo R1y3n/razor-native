@@ -713,3 +713,5 @@ static void *ds_vtable[] = {
     (void *)ds_query,
     (void *)ds_addref,
     (void *)ds_release,
+    (void *)ds_create_buffer,
+    (void *)ds_get_caps,
