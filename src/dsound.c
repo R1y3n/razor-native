@@ -757,3 +757,4 @@ static LONG WINAPI buf_get_format(ds_obj *me, void *fmt, DWORD size, DWORD *writ
     SHIM_LEAVE(); return 0;
 }
 static LONG WINAPI buf_get_volume(ds_obj *me, int *out)
+{
