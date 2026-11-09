@@ -699,3 +699,4 @@ static LONG WINAPI ds_set_speaker(ds_obj *me, DWORD config)
 }
 static LONG WINAPI ds_initialize(ds_obj *me, void *guid)
 {
+    SHIM_ENTER(); DSLOG("Initialize(%p,%p)", me, guid); SHIM_LEAVE(); return 0;
