@@ -670,3 +670,5 @@ static LONG WINAPI ds_get_caps(ds_obj *me, void *caps)
         d[19] = 16 * 1024 * 1024;
     }
     SHIM_LEAVE(); return 0;
+}
+static LONG WINAPI ds_duplicate_buffer(ds_obj *me, void *src, void **out)
