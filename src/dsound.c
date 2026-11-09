@@ -709,3 +709,4 @@ static LONG WINAPI ds_verify(ds_obj *me, DWORD *out)
     SHIM_LEAVE(); return 0;
 }
 
+static void *ds_vtable[] = {
