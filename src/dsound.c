@@ -679,3 +679,4 @@ static LONG WINAPI ds_duplicate_buffer(ds_obj *me, void *src, void **out)
     if (out) *out = NULL;
     SHIM_LEAVE(); return 0x80004001L;
 }
+static LONG WINAPI ds_set_coop(ds_obj *me, void *hwnd, DWORD level)
