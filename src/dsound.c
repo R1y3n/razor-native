@@ -673,3 +673,4 @@ static LONG WINAPI ds_get_caps(ds_obj *me, void *caps)
 }
 static LONG WINAPI ds_duplicate_buffer(ds_obj *me, void *src, void **out)
 {
+    SHIM_ENTER();
