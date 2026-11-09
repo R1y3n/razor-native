@@ -716,3 +716,4 @@ static void *ds_vtable[] = {
     (void *)ds_create_buffer,
     (void *)ds_get_caps,
     (void *)ds_duplicate_buffer,
+    (void *)ds_set_coop,
