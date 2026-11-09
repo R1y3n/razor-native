@@ -751,3 +751,4 @@ static LONG WINAPI buf_get_pos(ds_obj *me, DWORD *play, DWORD *write)
 static LONG WINAPI buf_get_format(ds_obj *me, void *fmt, DWORD size, DWORD *written)
 {
     SHIM_ENTER();
+    DSLOG("Buffer.GetFormat(%p,size=%u)", me, size);
