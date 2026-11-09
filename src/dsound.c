@@ -702,3 +702,5 @@ static LONG WINAPI ds_initialize(ds_obj *me, void *guid)
     SHIM_ENTER(); DSLOG("Initialize(%p,%p)", me, guid); SHIM_LEAVE(); return 0;
 }
 static LONG WINAPI ds_verify(ds_obj *me, DWORD *out)
+{
+    SHIM_ENTER();
