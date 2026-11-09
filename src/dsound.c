@@ -726,3 +726,4 @@ static void *ds_vtable[] = {
     (void *)stub0, (void *)stub1, (void *)stub2, (void *)stub3,
 };
 
+/* ---------------- IDirectSoundBuffer ----------------
