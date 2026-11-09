@@ -768,3 +768,4 @@ static LONG WINAPI buf_get_freq(ds_obj *me, DWORD *out)
 {
     SHIM_ENTER(); if (out) *out = me->frequency; SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI buf_get_status(ds_obj *me, DWORD *out)
