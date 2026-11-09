@@ -722,3 +722,4 @@ static void *ds_vtable[] = {
     (void *)ds_set_speaker,
     (void *)ds_initialize,
     (void *)ds_verify,
+    /* The EAX probe calls slot 15 (offset 0x3c) with three arguments. */
