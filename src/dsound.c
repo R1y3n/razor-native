@@ -767,3 +767,4 @@ static LONG WINAPI buf_get_pan(ds_obj *me, int *out)
 static LONG WINAPI buf_get_freq(ds_obj *me, DWORD *out)
 {
     SHIM_ENTER(); if (out) *out = me->frequency; SHIM_LEAVE(); return 0;
+}
