@@ -752,3 +752,4 @@ static LONG WINAPI buf_get_format(ds_obj *me, void *fmt, DWORD size, DWORD *writ
 {
     SHIM_ENTER();
     DSLOG("Buffer.GetFormat(%p,size=%u)", me, size);
+    if (fmt && size >= sizeof(wfx)) memcpy(fmt, &me->fmt, sizeof(wfx));
