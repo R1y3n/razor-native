@@ -748,3 +748,4 @@ static LONG WINAPI buf_get_pos(ds_obj *me, DWORD *play, DWORD *write)
     if (write) *write = me->write_pos;
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI buf_get_format(ds_obj *me, void *fmt, DWORD size, DWORD *written)
