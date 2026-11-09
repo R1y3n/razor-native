@@ -689,3 +689,4 @@ static LONG WINAPI ds_set_coop(ds_obj *me, void *hwnd, DWORD level)
 static LONG WINAPI ds_get_speaker(ds_obj *me, DWORD *out)
 {
     SHIM_ENTER();
+    DSLOG("GetSpeakerConfig(%p)", me);
