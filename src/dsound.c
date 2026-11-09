@@ -704,3 +704,4 @@ static LONG WINAPI ds_initialize(ds_obj *me, void *guid)
 static LONG WINAPI ds_verify(ds_obj *me, DWORD *out)
 {
     SHIM_ENTER();
+    DSLOG("VerifyCertification(%p)", me);
