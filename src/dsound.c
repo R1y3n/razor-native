@@ -741,3 +741,4 @@ static LONG WINAPI buf_get_caps(ds_obj *me, void *caps)
     if (caps) memset(caps, 0, 64);
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI buf_get_pos(ds_obj *me, DWORD *play, DWORD *write)
