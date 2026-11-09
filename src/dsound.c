@@ -734,3 +734,5 @@ static void *ds_vtable[] = {
  *   SetVolume, SetPan, SetFrequency, Stop, Unlock, Reset.
  */
 
+static LONG WINAPI buf_get_caps(ds_obj *me, void *caps)
+{
