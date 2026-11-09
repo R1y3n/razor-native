@@ -692,3 +692,5 @@ static LONG WINAPI ds_get_speaker(ds_obj *me, DWORD *out)
     DSLOG("GetSpeakerConfig(%p)", me);
     if (out) *out = 0;
     SHIM_LEAVE(); return 0;
+}
+static LONG WINAPI ds_set_speaker(ds_obj *me, DWORD config)
