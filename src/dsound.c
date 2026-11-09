@@ -732,3 +732,4 @@ static void *ds_vtable[] = {
  *   GetCaps, GetCurrentPosition, GetFormat, GetVolume, GetPan, GetFrequency,
  *   GetStatus, Initialize, Lock, Play, SetCurrentPosition, SetFormat,
  *   SetVolume, SetPan, SetFrequency, Stop, Unlock, Reset.
+ */
