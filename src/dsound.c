@@ -669,3 +669,4 @@ static LONG WINAPI ds_get_caps(ds_obj *me, void *caps)
         d[18] = 16 * 1024 * 1024;
         d[19] = 16 * 1024 * 1024;
     }
+    SHIM_LEAVE(); return 0;
