@@ -758,3 +758,4 @@ static LONG WINAPI buf_get_format(ds_obj *me, void *fmt, DWORD size, DWORD *writ
 }
 static LONG WINAPI buf_get_volume(ds_obj *me, int *out)
 {
+    SHIM_ENTER(); if (out) *out = me->volume; SHIM_LEAVE(); return 0;
