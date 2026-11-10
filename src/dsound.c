@@ -889,3 +889,4 @@ static LONG WINAPI buf_set_volume(ds_obj *me, LONG vol)
     me->gain = (vol == -10000) ? 0.0 : pow(10.0, (double)vol / 2000.0);
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI buf_set_pan(ds_obj *me, LONG pan)
