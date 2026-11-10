@@ -877,3 +877,4 @@ static LONG WINAPI buf_set_format(ds_obj *me, void *fmt)
     } else {
         DSLOG("Buffer.SetFormat(NULL)");
     }
+    SHIM_LEAVE(); return 0;
