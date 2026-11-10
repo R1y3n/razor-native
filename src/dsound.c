@@ -775,3 +775,4 @@ static LONG WINAPI buf_get_status(ds_obj *me, DWORD *out)
     if (me->playing) s |= 1;
     if (me->looping) s |= 4;
     if (out) *out = s;
+    SHIM_LEAVE(); return 0;
