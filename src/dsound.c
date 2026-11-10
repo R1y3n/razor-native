@@ -786,3 +786,5 @@ static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
 {
     SHIM_ENTER();
     if (flags & 0x2) offset = me->write_pos; /* DSBLOCK_FROMWRITECURSOR */
+    if (flags & 0x1) { offset = 0; bytes = me->size; } /* DSBLOCK_ENTIREBUFFER */
+    DWORD n = bytes ? bytes : (me->size > offset ? me->size - offset : 0);
