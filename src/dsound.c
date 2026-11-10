@@ -874,3 +874,4 @@ static LONG WINAPI buf_set_format(ds_obj *me, void *fmt)
     if (fmt) {
         memcpy(&me->fmt, fmt, sizeof(wfx));
         DSLOG("Buffer.SetFormat tag=%u ch=%u rate=%u bits=%u align=%u", me->fmt.tag, me->fmt.channels, me->fmt.rate, me->fmt.bits, me->fmt.block_align);
+    } else {
