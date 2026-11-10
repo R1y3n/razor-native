@@ -791,3 +791,5 @@ static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
     DSLOG("Buffer.Lock(off=%u,bytes=%u,flags=%#x)", offset, n, flags);
     if (!me->data) { SHIM_LEAVE(); return 0x8007000EL; }
     /* Support wraparound: return two regions if needed. */
+    if (offset >= me->size) offset %= me->size;
+    uint32_t first = me->size - offset;
