@@ -864,3 +864,4 @@ static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD fl
     me->playing = 1;
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI buf_set_pos(ds_obj *me, DWORD pos)
