@@ -856,3 +856,4 @@ static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD fl
         if (f) { fwrite(me->data, 1, me->size, f); fclose(f); }
         DSLOG("SRCDUMP id=%d file=%s buffer=%p tag=%u ch=%u rate=%u bits=%u align=%u size=%u",
               src_id, path, me, me->fmt.tag, me->fmt.channels, me->fmt.rate,
+              me->fmt.bits, me->fmt.block_align, me->size);
