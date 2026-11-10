@@ -816,3 +816,4 @@ static void ds_detect_noise(ds_obj *b)
                                       : (b->fmt.channels ? b->fmt.channels * 2u : 2u);
     if (!step) return;
     uint32_t frames = b->size / step;
+    if (!frames) return;
