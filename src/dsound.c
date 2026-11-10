@@ -862,3 +862,4 @@ static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD fl
     if (!(flags & 1) && me->play_pos >= me->size) { me->play_pos = 0; me->play_frac = 0; }
     me->looping = (flags & 1) != 0;
     me->playing = 1;
+    SHIM_LEAVE(); return 0;
