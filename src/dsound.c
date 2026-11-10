@@ -879,3 +879,4 @@ static LONG WINAPI buf_set_format(ds_obj *me, void *fmt)
     }
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI buf_set_volume(ds_obj *me, LONG vol)
