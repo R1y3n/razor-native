@@ -863,3 +863,4 @@ static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD fl
     me->looping = (flags & 1) != 0;
     me->playing = 1;
     SHIM_LEAVE(); return 0;
+}
