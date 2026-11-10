@@ -817,3 +817,4 @@ static void ds_detect_noise(ds_obj *b)
     if (!step) return;
     uint32_t frames = b->size / step;
     if (!frames) return;
+    uint32_t stride = frames > 4096 ? frames / 4096 : 1;
