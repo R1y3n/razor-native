@@ -810,3 +810,4 @@ static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
 static void ds_detect_noise(ds_obj *b)
 {
     b->noise_atten = 1.0;
+    if (!b->data || b->size < 512 || !b->fmt.rate || b->fmt.rate > 22050)
