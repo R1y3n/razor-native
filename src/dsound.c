@@ -858,3 +858,4 @@ static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD fl
               src_id, path, me, me->fmt.tag, me->fmt.channels, me->fmt.rate,
               me->fmt.bits, me->fmt.block_align, me->size);
         src_id++;
+    }
