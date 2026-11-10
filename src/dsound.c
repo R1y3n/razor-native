@@ -793,3 +793,4 @@ static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
     /* Support wraparound: return two regions if needed. */
     if (offset >= me->size) offset %= me->size;
     uint32_t first = me->size - offset;
+    if (first > n) first = n;
