@@ -776,3 +776,5 @@ static LONG WINAPI buf_get_status(ds_obj *me, DWORD *out)
     if (me->looping) s |= 4;
     if (out) *out = s;
     SHIM_LEAVE(); return 0;
+}
+static LONG WINAPI buf_initialize(ds_obj *me, void *desc, void *wave)
