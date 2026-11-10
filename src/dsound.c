@@ -870,3 +870,5 @@ static LONG WINAPI buf_set_pos(ds_obj *me, DWORD pos)
 }
 static LONG WINAPI buf_set_format(ds_obj *me, void *fmt)
 {
+    SHIM_ENTER();
+    if (fmt) {
