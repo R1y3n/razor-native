@@ -883,3 +883,4 @@ static LONG WINAPI buf_set_volume(ds_obj *me, LONG vol)
 {
     SHIM_ENTER();
     DSLOG("Buffer.SetVolume(%p,%d)", me, (int)vol);
+    if (vol > 0) vol = 0;
