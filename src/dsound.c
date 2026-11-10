@@ -828,3 +828,5 @@ static void ds_detect_noise(ds_obj *b)
         prev = v;
         n++;
     }
+    if (!n) return;
+    double rms = sqrt(sum / n);
