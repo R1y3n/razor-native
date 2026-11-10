@@ -804,3 +804,4 @@ static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
 }
 /* Razor's bullet/footstep assets are full-scale 22050 Hz white noise.  The
  * game sometimes sets their DirectSound volume near 0 dB, which makes dozens
+ * of overlapping hits much louder than every other effect and pushes the
