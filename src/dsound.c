@@ -899,3 +899,4 @@ static LONG WINAPI buf_set_freq(ds_obj *me, DWORD freq)
 }
 static LONG WINAPI buf_stop(ds_obj *me)
 {
+    SHIM_ENTER(); DSLOG("Buffer.Stop(%p)", me); me->playing = 0; me->play_frac = 0; SHIM_LEAVE(); return 0;
