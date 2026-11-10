@@ -812,3 +812,5 @@ static void ds_detect_noise(ds_obj *b)
     b->noise_atten = 1.0;
     if (!b->data || b->size < 512 || !b->fmt.rate || b->fmt.rate > 22050)
         return;
+    uint32_t step = b->fmt.block_align ? b->fmt.block_align
+                                      : (b->fmt.channels ? b->fmt.channels * 2u : 2u);
