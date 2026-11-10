@@ -814,3 +814,4 @@ static void ds_detect_noise(ds_obj *b)
         return;
     uint32_t step = b->fmt.block_align ? b->fmt.block_align
                                       : (b->fmt.channels ? b->fmt.channels * 2u : 2u);
+    if (!step) return;
