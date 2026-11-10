@@ -853,3 +853,4 @@ static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD fl
         me->dumped = 1;
         snprintf(path, sizeof(path), "/tmp/razor-ds-src-%d.raw", src_id);
         FILE *f = fopen(path, "wb");
+        if (f) { fwrite(me->data, 1, me->size, f); fclose(f); }
