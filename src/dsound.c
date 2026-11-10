@@ -800,3 +800,4 @@ static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
     if (p2) *p2 = second ? me->data : NULL;
     if (b2) *b2 = second;
     me->write_pos = (offset + n) % (me->size ? me->size : 1);
+    SHIM_LEAVE(); return 0;
