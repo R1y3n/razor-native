@@ -891,3 +891,5 @@ static LONG WINAPI buf_set_volume(ds_obj *me, LONG vol)
 }
 static LONG WINAPI buf_set_pan(ds_obj *me, LONG pan)
 {
+    SHIM_ENTER(); DSLOG("Buffer.SetPan(%p,%d)", me, (int)pan); me->pan = pan; SHIM_LEAVE(); return 0;
+}
