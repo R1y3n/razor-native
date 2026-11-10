@@ -842,3 +842,4 @@ static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD fl
 {
     SHIM_ENTER();
     ds_detect_noise(me);
+    int16_t s0 = me->data ? read_sample(me, 0) : 0;
