@@ -827,3 +827,4 @@ static void ds_detect_noise(ds_obj *b)
         if (n && ((v >= 0) != (prev >= 0))) cross++;
         prev = v;
         n++;
+    }
