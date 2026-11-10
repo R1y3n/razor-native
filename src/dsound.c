@@ -895,3 +895,4 @@ static LONG WINAPI buf_set_pan(ds_obj *me, LONG pan)
 }
 static LONG WINAPI buf_set_freq(ds_obj *me, DWORD freq)
 {
+    SHIM_ENTER(); DSLOG("Buffer.SetFrequency(%p,%u)", me, freq); me->frequency = freq; SHIM_LEAVE(); return 0;
