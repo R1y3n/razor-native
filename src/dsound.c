@@ -825,3 +825,4 @@ static void ds_detect_noise(ds_obj *b)
         int v = (int)read_sample(b, f * step);
         sum += (double)v * v;
         if (n && ((v >= 0) != (prev >= 0))) cross++;
+        prev = v;
