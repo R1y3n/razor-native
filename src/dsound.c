@@ -838,3 +838,4 @@ static void ds_detect_noise(ds_obj *b)
     }
 }
 
+static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD flags)
