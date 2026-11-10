@@ -807,3 +807,5 @@ static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
  * of overlapping hits much louder than every other effect and pushes the
  * s16 mixer into clipping.  Detect those buffers from their samples and trim
  * only them; speech/music/explosions keep their original gain. */
+static void ds_detect_noise(ds_obj *b)
+{
