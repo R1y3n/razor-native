@@ -848,3 +848,4 @@ static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD fl
           me->fmt.tag, me->fmt.channels, me->fmt.rate, me->frequency, me->fmt.bits, me->size, (int)s0, (int)s1);
     (void)reserved; (void)priority;
     if (getenv("RAZOR_SHIM_DSOUND_DUMP") && me->data && me->size && !me->dumped) {
+        static int src_id;
