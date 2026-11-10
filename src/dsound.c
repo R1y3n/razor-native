@@ -832,3 +832,4 @@ static void ds_detect_noise(ds_obj *b)
     double rms = sqrt(sum / n);
     double zcr = n > 1 ? (double)cross / (double)(n - 1) : 0.0;
     if (rms > 12000.0 && zcr > 0.35) {
+        b->noise_atten = 0.5;
