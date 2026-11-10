@@ -770,3 +770,5 @@ static LONG WINAPI buf_get_freq(ds_obj *me, DWORD *out)
 }
 static LONG WINAPI buf_get_status(ds_obj *me, DWORD *out)
 {
+    SHIM_ENTER();
+    DWORD s = 0;
