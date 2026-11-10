@@ -847,3 +847,4 @@ static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD fl
     DSLOG("Buffer.Play(%p,%u,%u,flags=%#x) tag=%u ch=%u rate=%u freq=%u bits=%u size=%u s0=%d s1=%d", me, reserved, priority, flags,
           me->fmt.tag, me->fmt.channels, me->fmt.rate, me->frequency, me->fmt.bits, me->size, (int)s0, (int)s1);
     (void)reserved; (void)priority;
+    if (getenv("RAZOR_SHIM_DSOUND_DUMP") && me->data && me->size && !me->dumped) {
