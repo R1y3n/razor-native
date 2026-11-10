@@ -796,3 +796,4 @@ static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
     if (first > n) first = n;
     uint32_t second = n - first;
     if (p1) *p1 = me->data + offset;
+    if (b1) *b1 = first;
