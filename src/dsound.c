@@ -830,3 +830,4 @@ static void ds_detect_noise(ds_obj *b)
     }
     if (!n) return;
     double rms = sqrt(sum / n);
+    double zcr = n > 1 ? (double)cross / (double)(n - 1) : 0.0;
