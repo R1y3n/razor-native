@@ -809,3 +809,4 @@ static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
  * only them; speech/music/explosions keep their original gain. */
 static void ds_detect_noise(ds_obj *b)
 {
+    b->noise_atten = 1.0;
