@@ -881,3 +881,5 @@ static LONG WINAPI buf_set_format(ds_obj *me, void *fmt)
 }
 static LONG WINAPI buf_set_volume(ds_obj *me, LONG vol)
 {
+    SHIM_ENTER();
+    DSLOG("Buffer.SetVolume(%p,%d)", me, (int)vol);
