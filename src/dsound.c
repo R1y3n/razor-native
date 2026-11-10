@@ -859,3 +859,4 @@ static LONG WINAPI buf_play(ds_obj *me, DWORD reserved, DWORD priority, DWORD fl
               me->fmt.bits, me->fmt.block_align, me->size);
         src_id++;
     }
+    if (!(flags & 1) && me->play_pos >= me->size) { me->play_pos = 0; me->play_frac = 0; }
