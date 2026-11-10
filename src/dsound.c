@@ -836,3 +836,4 @@ static void ds_detect_noise(ds_obj *b)
         DSLOG("white-noise buffer %p rms=%.0f zcr=%.3f atten=%.2f",
               b, rms, zcr, b->noise_atten);
     }
+}
