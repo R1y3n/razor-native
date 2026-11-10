@@ -868,3 +868,4 @@ static LONG WINAPI buf_set_pos(ds_obj *me, DWORD pos)
 {
     SHIM_ENTER(); DSLOG("Buffer.SetCurrentPosition(%p,%u)", me, pos); me->play_pos = pos; me->play_frac = 0; SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI buf_set_format(ds_obj *me, void *fmt)
