@@ -885,3 +885,4 @@ static LONG WINAPI buf_set_volume(ds_obj *me, LONG vol)
     DSLOG("Buffer.SetVolume(%p,%d)", me, (int)vol);
     if (vol > 0) vol = 0;
     else if (vol < -10000) vol = -10000;
+    me->volume = vol;
