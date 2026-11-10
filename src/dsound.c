@@ -784,3 +784,4 @@ static LONG WINAPI buf_initialize(ds_obj *me, void *desc, void *wave)
 static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
                             void **p1, DWORD *b1, void **p2, DWORD *b2, DWORD flags)
 {
+    SHIM_ENTER();
