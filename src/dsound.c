@@ -872,3 +872,4 @@ static LONG WINAPI buf_set_format(ds_obj *me, void *fmt)
 {
     SHIM_ENTER();
     if (fmt) {
+        memcpy(&me->fmt, fmt, sizeof(wfx));
