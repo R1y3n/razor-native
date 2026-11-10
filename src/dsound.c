@@ -823,3 +823,5 @@ static void ds_detect_noise(ds_obj *b)
     int prev = 0;
     for (uint32_t f = 0; f < frames; f += stride) {
         int v = (int)read_sample(b, f * step);
+        sum += (double)v * v;
+        if (n && ((v >= 0) != (prev >= 0))) cross++;
