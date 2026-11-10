@@ -837,3 +837,4 @@ static void ds_detect_noise(ds_obj *b)
               b, rms, zcr, b->noise_atten);
     }
 }
+
