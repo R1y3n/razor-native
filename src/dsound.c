@@ -789,3 +789,4 @@ static LONG WINAPI buf_lock(ds_obj *me, DWORD offset, DWORD bytes,
     if (flags & 0x1) { offset = 0; bytes = me->size; } /* DSBLOCK_ENTIREBUFFER */
     DWORD n = bytes ? bytes : (me->size > offset ? me->size - offset : 0);
     DSLOG("Buffer.Lock(off=%u,bytes=%u,flags=%#x)", offset, n, flags);
+    if (!me->data) { SHIM_LEAVE(); return 0x8007000EL; }
