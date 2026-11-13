@@ -912,3 +912,5 @@ static LONG WINAPI buf_reset(ds_obj *me)
 {
     SHIM_ENTER(); me->playing = 0; me->play_pos = 0; me->play_frac = 0; SHIM_LEAVE(); return 0;
 }
+
+static void *dsbuf_vtable[] = {
