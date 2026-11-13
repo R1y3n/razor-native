@@ -920,3 +920,4 @@ static void *dsbuf_vtable[] = {
     (void *)buf_get_caps,
     (void *)buf_get_pos,
     (void *)buf_get_format,
+    (void *)buf_get_volume,
