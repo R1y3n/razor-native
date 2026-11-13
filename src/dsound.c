@@ -919,3 +919,4 @@ static void *dsbuf_vtable[] = {
     (void *)ds_release,
     (void *)buf_get_caps,
     (void *)buf_get_pos,
+    (void *)buf_get_format,
