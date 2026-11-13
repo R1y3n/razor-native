@@ -902,3 +902,5 @@ static LONG WINAPI buf_stop(ds_obj *me)
     SHIM_ENTER(); DSLOG("Buffer.Stop(%p)", me); me->playing = 0; me->play_frac = 0; SHIM_LEAVE(); return 0;
 }
 static LONG WINAPI buf_unlock(ds_obj *me, void *p1, DWORD b1, void *p2, DWORD b2)
+{
+    SHIM_ENTER();
