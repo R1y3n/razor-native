@@ -926,3 +926,4 @@ static void *dsbuf_vtable[] = {
     (void *)buf_get_status,
     (void *)buf_initialize,
     (void *)buf_lock,
+    (void *)buf_play,
