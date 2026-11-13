@@ -911,3 +911,4 @@ static LONG WINAPI buf_unlock(ds_obj *me, void *p1, DWORD b1, void *p2, DWORD b2
 static LONG WINAPI buf_reset(ds_obj *me)
 {
     SHIM_ENTER(); me->playing = 0; me->play_pos = 0; me->play_frac = 0; SHIM_LEAVE(); return 0;
+}
