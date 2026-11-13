@@ -916,3 +916,4 @@ static LONG WINAPI buf_reset(ds_obj *me)
 static void *dsbuf_vtable[] = {
     (void *)ds_query,
     (void *)ds_addref,
+    (void *)ds_release,
