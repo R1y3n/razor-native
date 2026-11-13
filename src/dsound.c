@@ -904,3 +904,4 @@ static LONG WINAPI buf_stop(ds_obj *me)
 static LONG WINAPI buf_unlock(ds_obj *me, void *p1, DWORD b1, void *p2, DWORD b2)
 {
     SHIM_ENTER();
+    DSLOG("Buffer.UnLock(%p,%u,%p,%u)", p1, b1, p2, b2);
