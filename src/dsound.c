@@ -940,3 +940,4 @@ static void *dsbuf_vtable[] = {
 /* ---------------- IDirectSound3DListener ----------------
  * Slot 14 is SetPosition(x,y,z,apply), which Razor calls right after the
  * buffer QueryInterface.  All other slots are exact-arity no-ops.
+ */
