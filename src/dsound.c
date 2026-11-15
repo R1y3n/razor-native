@@ -956,3 +956,4 @@ static void *ds_listener_vtable[] = {
     (void *)tr_lsn_dist,    /* SetDistanceFactor */
     (void *)tr_lsn_dop,     /* SetDopplerFactor */
     (void *)tr_lsn_orient,  /* SetOrientation */
+    (void *)tr_lsn_pos,     /* SetPosition */
