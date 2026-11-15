@@ -1030,3 +1030,4 @@ static void *ds_ks_vtable[] = {
     (void *)ds_addref,
     (void *)ds_release,
     (void *)ks_get,             /* Get:       this + 7 args */
+    (void *)ks_set,             /* Set:       this + 6 args */
