@@ -1001,3 +1001,5 @@ static LONG WINAPI ks_get(void *me, void *pset, DWORD id, void *inst,
                           DWORD cinst, void *data, DWORD cdata, DWORD *ret)
 {
     SHIM_ENTER();
+    DSLOG("IKsPropertySet.Get(%p owner=%p,set=%p,id=%u,cb=%u)",
+          me, TRACE_PTR(me), pset, id, cdata);
