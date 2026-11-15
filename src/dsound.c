@@ -996,3 +996,5 @@ static void *ds_3dbuf_vtable[] = {
  * DirectSound exposes this on secondary buffers.  Razor uses it for its EAX
  * capability probe; the probe only needs QueryInterface and the calls below
  * to succeed without corrupting the buffer object.
+ */
+static LONG WINAPI ks_get(void *me, void *pset, DWORD id, void *inst,
