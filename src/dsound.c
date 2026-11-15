@@ -999,3 +999,4 @@ static void *ds_3dbuf_vtable[] = {
  */
 static LONG WINAPI ks_get(void *me, void *pset, DWORD id, void *inst,
                           DWORD cinst, void *data, DWORD cdata, DWORD *ret)
+{
