@@ -1038,3 +1038,5 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
 {
     SHIM_ENTER();
     (void)outer;
+    uint32_t flags = 0, bytes = 0;
+    wfx fmt = {0};
