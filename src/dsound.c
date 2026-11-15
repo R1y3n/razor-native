@@ -1021,3 +1021,4 @@ static LONG WINAPI ks_query_support(void *me, void *pset, DWORD id, DWORD *suppo
     SHIM_ENTER();
     if (support) *support = 0;
     DSLOG("IKsPropertySet.QuerySupport(%p owner=%p,set=%p,id=%u) -> support=%u",
+          me, TRACE_PTR(me), pset, id, support ? (unsigned)*support : 0u);
