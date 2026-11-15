@@ -1025,3 +1025,4 @@ static LONG WINAPI ks_query_support(void *me, void *pset, DWORD id, DWORD *suppo
     SHIM_LEAVE(); return 0;
 }
 
+static void *ds_ks_vtable[] = {
