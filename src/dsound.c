@@ -1052,3 +1052,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
           flags, bytes, fmtp, fmt.tag, fmt.channels, fmt.rate, fmt.bits, fmt.block_align);
 
     ds_obj *b = calloc(1, sizeof(*b));
+    if (!b) { if (out) *out = NULL; SHIM_LEAVE(); return 0x8007000EL; }
