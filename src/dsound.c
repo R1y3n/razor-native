@@ -961,3 +961,4 @@ static void *ds_listener_vtable[] = {
     (void *)tr_lsn_vel,     /* SetVelocity */
     (void *)stub0,          /* CommitDeferredSettings */
 };
+
