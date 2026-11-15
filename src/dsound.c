@@ -967,3 +967,4 @@ static void *ds_listener_vtable[] = {
  * SetAllParameters(DS3DBUFFER*, dwApply).  That is the only 3D method it
  * calls, and it is how it supplies min/max distance and source position.
  */
+static void *ds_3dbuf_vtable[] = {
