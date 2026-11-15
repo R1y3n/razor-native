@@ -964,3 +964,4 @@ static void *ds_listener_vtable[] = {
 
 /* ---------------- IDirectSound3DBuffer ----------------
  * Razor was built against the DirectX 5 layout: slot 12 (0x30) is
+ * SetAllParameters(DS3DBUFFER*, dwApply).  That is the only 3D method it
