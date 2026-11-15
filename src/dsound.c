@@ -1048,3 +1048,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
         fmtp = (void *)d[4];
         if (fmtp) memcpy(&fmt, fmtp, sizeof(fmt));
     }
+    DSLOG("CreateSoundBuffer(flags=%#x,bytes=%u,fmt=%p tag=%u ch=%u rate=%u bits=%u align=%u)",
