@@ -984,3 +984,4 @@ static void *ds_3dbuf_vtable[] = {
     (void *)stub4,          /* 13 SetPosition */
     (void *)stub4,          /* 14 SetVelocity */
     (void *)stub4,          /* 15 SetConeOrientation */
+    (void *)stub3,          /* 16 SetConeAngles */
