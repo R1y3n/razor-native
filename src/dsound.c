@@ -973,3 +973,4 @@ static void *ds_3dbuf_vtable[] = {
     (void *)ds_release,     /* 2  Release */
     (void *)stub1,          /* 3  GetAllParameters */
     (void *)stub1,          /* 4  GetPosition */
+    (void *)stub1,          /* 5  GetVelocity */
