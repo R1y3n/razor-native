@@ -937,3 +937,4 @@ static void *dsbuf_vtable[] = {
     (void *)buf_reset,
 };
 
+/* ---------------- IDirectSound3DListener ----------------
