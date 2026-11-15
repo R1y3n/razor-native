@@ -953,3 +953,4 @@ static void *ds_listener_vtable[] = {
     (void *)stub1,  /* GetRolloffFactor */
     (void *)stub3,  /* GetVelocity */
     (void *)tr_lsn_set_all, /* SetAllParameters */
+    (void *)tr_lsn_dist,    /* SetDistanceFactor */
