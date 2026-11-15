@@ -983,3 +983,4 @@ static void *ds_3dbuf_vtable[] = {
     (void *)tr_buf_set_all, /* 12 SetAllParameters */
     (void *)stub4,          /* 13 SetPosition */
     (void *)stub4,          /* 14 SetVelocity */
+    (void *)stub4,          /* 15 SetConeOrientation */
