@@ -970,3 +970,5 @@ static void *ds_listener_vtable[] = {
 static void *ds_3dbuf_vtable[] = {
     (void *)ds_query,       /* 0  QueryInterface */
     (void *)ds_addref,      /* 1  AddRef */
+    (void *)ds_release,     /* 2  Release */
+    (void *)stub1,          /* 3  GetAllParameters */
