@@ -962,3 +962,4 @@ static void *ds_listener_vtable[] = {
     (void *)stub0,          /* CommitDeferredSettings */
 };
 
+/* ---------------- IDirectSound3DBuffer ----------------
