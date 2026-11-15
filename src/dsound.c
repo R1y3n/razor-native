@@ -969,3 +969,4 @@ static void *ds_listener_vtable[] = {
  */
 static void *ds_3dbuf_vtable[] = {
     (void *)ds_query,       /* 0  QueryInterface */
+    (void *)ds_addref,      /* 1  AddRef */
