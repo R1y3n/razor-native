@@ -951,3 +951,4 @@ static void *ds_listener_vtable[] = {
     (void *)stub6,  /* GetOrientation */
     (void *)stub3,  /* GetPosition */
     (void *)stub1,  /* GetRolloffFactor */
+    (void *)stub3,  /* GetVelocity */
