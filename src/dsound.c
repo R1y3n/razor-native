@@ -1043,3 +1043,5 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
     void *fmtp = NULL;
     if (desc) {
         uint32_t *d = desc;
+        flags = d[1];
+        bytes = d[2];
