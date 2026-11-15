@@ -980,3 +980,5 @@ static void *ds_3dbuf_vtable[] = {
     (void *)stub1,          /* 9  GetMinDistance */
     (void *)stub1,          /* 10 GetMaxDistance */
     (void *)stub1,          /* 11 GetMode */
+    (void *)tr_buf_set_all, /* 12 SetAllParameters */
+    (void *)stub4,          /* 13 SetPosition */
