@@ -990,3 +990,4 @@ static void *ds_3dbuf_vtable[] = {
     (void *)stub2,          /* 19 SetMaxDistance */
     (void *)stub2,          /* 20 SetMode */
     (void *)stub0,          /* 21 CommitDeferredSettings */
+};
