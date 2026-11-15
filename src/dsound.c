@@ -948,3 +948,4 @@ static void *ds_listener_vtable[] = {
     (void *)stub4,  /* GetAllParameters */
     (void *)stub1,  /* GetDistanceFactor */
     (void *)stub1,  /* GetDopplerFactor */
+    (void *)stub6,  /* GetOrientation */
