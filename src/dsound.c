@@ -1024,3 +1024,4 @@ static LONG WINAPI ks_query_support(void *me, void *pset, DWORD id, DWORD *suppo
           me, TRACE_PTR(me), pset, id, support ? (unsigned)*support : 0u);
     SHIM_LEAVE(); return 0;
 }
+
