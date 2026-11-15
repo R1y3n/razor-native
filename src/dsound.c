@@ -968,3 +968,4 @@ static void *ds_listener_vtable[] = {
  * calls, and it is how it supplies min/max distance and source position.
  */
 static void *ds_3dbuf_vtable[] = {
+    (void *)ds_query,       /* 0  QueryInterface */
