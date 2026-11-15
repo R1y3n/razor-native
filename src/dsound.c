@@ -942,3 +942,4 @@ static void *dsbuf_vtable[] = {
  * buffer QueryInterface.  All other slots are exact-arity no-ops.
  */
 static void *ds_listener_vtable[] = {
+    (void *)ds_query,
