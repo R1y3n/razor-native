@@ -1061,3 +1061,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
     b->flags = flags;
     b->fmt = fmt;
     b->volume = 0;
+    b->pan = 0;
