@@ -1007,3 +1007,5 @@ static LONG WINAPI ks_get(void *me, void *pset, DWORD id, void *inst,
     if (ret) *ret = 0;
     SHIM_LEAVE(); return 0;
 }
+static LONG WINAPI ks_set(void *me, void *pset, DWORD id, void *inst,
+                          DWORD cinst, void *data, DWORD cdata)
