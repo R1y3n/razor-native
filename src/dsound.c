@@ -1032,3 +1032,4 @@ static void *ds_ks_vtable[] = {
     (void *)ks_get,             /* Get:       this + 7 args */
     (void *)ks_set,             /* Set:       this + 6 args */
     (void *)ks_query_support,   /* QuerySupport: this + 3 args */
+};
