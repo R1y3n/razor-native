@@ -993,3 +993,4 @@ static void *ds_3dbuf_vtable[] = {
 };
 
 /* ---------------- IKsPropertySet ----------------
+ * DirectSound exposes this on secondary buffers.  Razor uses it for its EAX
