@@ -1042,3 +1042,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
     wfx fmt = {0};
     void *fmtp = NULL;
     if (desc) {
+        uint32_t *d = desc;
