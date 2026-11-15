@@ -1047,3 +1047,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
         bytes = d[2];
         fmtp = (void *)d[4];
         if (fmtp) memcpy(&fmt, fmtp, sizeof(fmt));
+    }
