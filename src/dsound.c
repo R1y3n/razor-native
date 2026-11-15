@@ -935,3 +935,4 @@ static void *dsbuf_vtable[] = {
     (void *)buf_stop,
     (void *)buf_unlock,
     (void *)buf_reset,
+};
