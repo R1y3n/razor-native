@@ -1053,3 +1053,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
 
     ds_obj *b = calloc(1, sizeof(*b));
     if (!b) { if (out) *out = NULL; SHIM_LEAVE(); return 0x8007000EL; }
+    b->vtbl = dsbuf_vtable;
