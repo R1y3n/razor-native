@@ -958,3 +958,4 @@ static void *ds_listener_vtable[] = {
     (void *)tr_lsn_orient,  /* SetOrientation */
     (void *)tr_lsn_pos,     /* SetPosition */
     (void *)tr_lsn_roll,    /* SetRolloffFactor */
+    (void *)tr_lsn_vel,     /* SetVelocity */
