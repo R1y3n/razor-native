@@ -947,3 +947,4 @@ static void *ds_listener_vtable[] = {
     (void *)ds_release,
     (void *)stub4,  /* GetAllParameters */
     (void *)stub1,  /* GetDistanceFactor */
+    (void *)stub1,  /* GetDopplerFactor */
