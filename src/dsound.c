@@ -1056,3 +1056,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
     b->vtbl = dsbuf_vtable;
     b->ref = 1;
     b->kind = DSK_BUF;
+    b->owner = me;
