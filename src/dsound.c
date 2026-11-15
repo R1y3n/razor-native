@@ -1027,3 +1027,4 @@ static LONG WINAPI ks_query_support(void *me, void *pset, DWORD id, DWORD *suppo
 
 static void *ds_ks_vtable[] = {
     (void *)ds_query,
+    (void *)ds_addref,
