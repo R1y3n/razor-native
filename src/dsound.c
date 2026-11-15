@@ -1012,3 +1012,5 @@ static LONG WINAPI ks_set(void *me, void *pset, DWORD id, void *inst,
 {
     SHIM_ENTER();
     DSLOG("IKsPropertySet.Set(%p owner=%p,set=%p,id=%u,cb=%u)",
+          me, TRACE_PTR(me), pset, id, cdata);
+    (void)inst; (void)cinst; (void)data;
