@@ -943,3 +943,4 @@ static void *dsbuf_vtable[] = {
  */
 static void *ds_listener_vtable[] = {
     (void *)ds_query,
+    (void *)ds_addref,
