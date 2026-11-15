@@ -931,3 +931,4 @@ static void *dsbuf_vtable[] = {
     (void *)buf_set_format,
     (void *)buf_set_volume,
     (void *)buf_set_pan,
+    (void *)buf_set_freq,
