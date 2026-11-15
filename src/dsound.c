@@ -979,3 +979,4 @@ static void *ds_3dbuf_vtable[] = {
     (void *)stub1,          /* 8  GetConeOutsideVolume */
     (void *)stub1,          /* 9  GetMinDistance */
     (void *)stub1,          /* 10 GetMaxDistance */
+    (void *)stub1,          /* 11 GetMode */
