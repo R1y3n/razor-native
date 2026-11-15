@@ -1037,3 +1037,4 @@ static void *ds_ks_vtable[] = {
 static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *outer)
 {
     SHIM_ENTER();
+    (void)outer;
