@@ -1111,3 +1111,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
     }
 
     if (out) *out = o;
+    SHIM_LEAVE(); return 0;
