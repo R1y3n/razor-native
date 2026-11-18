@@ -1098,3 +1098,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
     want.format = AUDIO_S16SYS;
     want.channels = 2;
     want.samples = 1024;
+    want.callback = mix_audio;
