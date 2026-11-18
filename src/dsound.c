@@ -1064,3 +1064,5 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
     b->pan = 0;
     b->gain = 1.0;
     b->noise_atten = 1.0;
+    b->frequency = fmt.rate;
+
