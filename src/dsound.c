@@ -1079,3 +1079,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
     SHIM_LEAVE(); return 0;
 }
 
+/* ---------------- DirectSound creation / enumeration ---------------- */
