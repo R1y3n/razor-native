@@ -1090,3 +1090,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
     o->vtbl = ds_vtable;
     o->ref = 1;
     o->kind = DSK_DEV;
+    pthread_mutex_init(&o->lock, NULL);
