@@ -1096,3 +1096,5 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
     memset(&want, 0, sizeof(want));
     want.freq = 44100;
     want.format = AUDIO_S16SYS;
+    want.channels = 2;
+    want.samples = 1024;
