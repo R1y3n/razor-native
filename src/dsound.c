@@ -1093,3 +1093,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
     pthread_mutex_init(&o->lock, NULL);
 
     SDL_AudioSpec want;
+    memset(&want, 0, sizeof(want));
