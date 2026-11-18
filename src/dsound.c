@@ -1114,3 +1114,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
     SHIM_LEAVE(); return 0;
 }
 
+static LONG WINAPI DirectSoundCreate8(void *guid, void **out, void *outer)
