@@ -1087,3 +1087,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
     DSLOG("DirectSoundCreate8(guid=%p,out=%p,outer=%p)", guid, out, outer);
     ds_obj *o = calloc(1, sizeof(*o));
     if (!o) { if (out) *out = NULL; SHIM_LEAVE(); return 0x8007000EL; }
+    o->vtbl = ds_vtable;
