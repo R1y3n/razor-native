@@ -1088,3 +1088,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
     ds_obj *o = calloc(1, sizeof(*o));
     if (!o) { if (out) *out = NULL; SHIM_LEAVE(); return 0x8007000EL; }
     o->vtbl = ds_vtable;
+    o->ref = 1;
