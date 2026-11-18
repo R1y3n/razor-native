@@ -1069,3 +1069,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
     /* A primary buffer is created with dwBufferBytes == 0, but Razor still
      * locks it while configuring 3D sound.  Give every buffer a usable area. */
     b->size = bytes ? bytes : 176400;
+    b->data = calloc(1, b->size);
