@@ -1101,3 +1101,5 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
     want.callback = mix_audio;
     want.userdata = o;
     if (getenv("RAZOR_SHIM_DSOUND_NOAUDIO")) {
+        DSLOG("SDL audio disabled by RAZOR_SHIM_DSOUND_NOAUDIO");
+    } else {
