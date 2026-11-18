@@ -1120,3 +1120,4 @@ static LONG WINAPI DirectSoundCreate8(void *guid, void **out, void *outer)
 }
 static LONG WINAPI DirectSoundCreate(void *guid, void **out, void *outer)
 {
+    return ds_create8_impl(guid, out, outer);
