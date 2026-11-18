@@ -1082,3 +1082,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
 /* ---------------- DirectSound creation / enumeration ---------------- */
 
 static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
+{
