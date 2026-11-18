@@ -1074,3 +1074,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
     pthread_mutex_lock(&me->lock);
     b->next = me->buffers;
     me->buffers = b;
+    pthread_mutex_unlock(&me->lock);
