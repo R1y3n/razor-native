@@ -1094,3 +1094,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
 
     SDL_AudioSpec want;
     memset(&want, 0, sizeof(want));
+    want.freq = 44100;
