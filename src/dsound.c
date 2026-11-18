@@ -1109,3 +1109,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
             SDL_PauseAudioDevice(o->audio, 0);
         } else DSLOG("SDL_OpenAudioDevice failed: %s", SDL_GetError());
     }
+
