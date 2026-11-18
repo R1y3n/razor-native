@@ -1110,3 +1110,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
         } else DSLOG("SDL_OpenAudioDevice failed: %s", SDL_GetError());
     }
 
+    if (out) *out = o;
