@@ -1083,3 +1083,4 @@ static LONG WINAPI ds_create_buffer(ds_obj *me, void *desc, void **out, void *ou
 
 static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
 {
+    SHIM_ENTER();
