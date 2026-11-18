@@ -1089,3 +1089,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
     if (!o) { if (out) *out = NULL; SHIM_LEAVE(); return 0x8007000EL; }
     o->vtbl = ds_vtable;
     o->ref = 1;
+    o->kind = DSK_DEV;
