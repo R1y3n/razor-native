@@ -1122,3 +1122,5 @@ static LONG WINAPI DirectSoundCreate(void *guid, void **out, void *outer)
 {
     return ds_create8_impl(guid, out, outer);
 }
+
+LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out)
