@@ -1104,3 +1104,4 @@ static LONG WINAPI ds_create8_impl(void *guid, void **out, void *outer)
         DSLOG("SDL audio disabled by RAZOR_SHIM_DSOUND_NOAUDIO");
     } else {
         o->audio = SDL_OpenAudioDevice(NULL, 0, &want, NULL, 0);
+        if (o->audio) {
