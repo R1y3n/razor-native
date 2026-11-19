@@ -1151,3 +1151,4 @@ static LONG WINAPI DirectSoundEnumerateA(ds_enum_cb cb, void *ctx)
 {
     SHIM_ENTER();
     DSLOG("DirectSoundEnumerateA(cb=%p,ctx=%p)", (void *)cb, ctx);
+    if (cb) {
