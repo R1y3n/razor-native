@@ -1178,3 +1178,4 @@ static LONG WINAPI DirectSoundEnumerateW(void *cb, void *ctx)
 
 void dsound_init(void)
 {
+    registry_add_ordinal("DSOUND.dll", 2, (shim_fn_t)DirectSoundEnumerateA);
