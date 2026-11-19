@@ -1145,3 +1145,4 @@ LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out)
     return ds_create8_impl(NULL, out, NULL);
 }
 
+typedef BOOL (WINAPI *ds_enum_cb)(void *guid, char *desc, char *driver, void *ctx);
