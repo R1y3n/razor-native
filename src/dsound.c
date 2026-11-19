@@ -1157,3 +1157,4 @@ static LONG WINAPI DirectSoundEnumerateA(ds_enum_cb cb, void *ctx)
             0xc0,0x00,0x00,0x00,0x00,0x00,0x00,0x46
         }; /* DSDEVID_DefaultPlayback */
         static char primary_desc[] = "Primary Sound Driver";
+        static char device_desc[] = "Native DirectSound Driver";
