@@ -1159,3 +1159,5 @@ static LONG WINAPI DirectSoundEnumerateA(ds_enum_cb cb, void *ctx)
         static char primary_desc[] = "Primary Sound Driver";
         static char device_desc[] = "Native DirectSound Driver";
         static char driver[] = "dsound";
+        BOOL more;
+        GAME_FS_ON();
