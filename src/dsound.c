@@ -1136,3 +1136,4 @@ LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out)
         if (guid_is(clsid, clsids[i])) clsid_ok = 1;
     for (size_t i = 0; i < sizeof(iids) / sizeof(iids[0]); i++)
         if (guid_is(iid, iids[i])) iid_ok = 1;
+    if (!clsid_ok || !iid_ok) {
