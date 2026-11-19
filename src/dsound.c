@@ -1153,3 +1153,4 @@ static LONG WINAPI DirectSoundEnumerateA(ds_enum_cb cb, void *ctx)
     DSLOG("DirectSoundEnumerateA(cb=%p,ctx=%p)", (void *)cb, ctx);
     if (cb) {
         static const unsigned char guid[16] = {
+            0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,
