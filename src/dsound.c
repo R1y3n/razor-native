@@ -1148,3 +1148,5 @@ LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out)
 typedef BOOL (WINAPI *ds_enum_cb)(void *guid, char *desc, char *driver, void *ctx);
 
 static LONG WINAPI DirectSoundEnumerateA(ds_enum_cb cb, void *ctx)
+{
+    SHIM_ENTER();
