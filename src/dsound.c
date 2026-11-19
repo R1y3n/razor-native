@@ -1142,3 +1142,4 @@ LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out)
         return (LONG)0x80004002L;
     }
     DSLOG("CoCreateInstance(clsid=%p,iid=%p) -> IDirectSound8", clsid, iid);
+    return ds_create8_impl(NULL, out, NULL);
