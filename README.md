@@ -7,3 +7,4 @@ native shims, and runs the original x86 machine code on Linux. There is no Wine,
 no runtime emulation layer, and no Windows dependency: every imported DLL call
 is redirected to a native implementation in this repository.
 
+The original game assets and `Razor.exe` are **not** included here. See
