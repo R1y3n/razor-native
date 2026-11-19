@@ -1137,3 +1137,4 @@ LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out)
     for (size_t i = 0; i < sizeof(iids) / sizeof(iids[0]); i++)
         if (guid_is(iid, iids[i])) iid_ok = 1;
     if (!clsid_ok || !iid_ok) {
+        DSLOG("CoCreateInstance rejected clsid=%p iid=%p", clsid, iid);
