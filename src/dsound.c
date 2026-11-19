@@ -1130,3 +1130,4 @@ LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out)
     };
     static const unsigned char *const iids[] = {
         iid_ds8, iid_ds1, iid_3dbuf, iid_listener, iid_eax, iid_iunknown
+    };
