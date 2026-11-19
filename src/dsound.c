@@ -1172,3 +1172,4 @@ static LONG WINAPI DirectSoundEnumerateA(ds_enum_cb cb, void *ctx)
 }
 
 static LONG WINAPI DirectSoundEnumerateW(void *cb, void *ctx)
+{
