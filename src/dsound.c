@@ -1127,3 +1127,5 @@ LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out)
 {
     static const unsigned char *const clsids[] = {
         clsid_ds8, clsid_ds1, clsid_eax_a, clsid_eax_b
+    };
+    static const unsigned char *const iids[] = {
