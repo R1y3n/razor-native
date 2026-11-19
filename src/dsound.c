@@ -1169,3 +1169,5 @@ static LONG WINAPI DirectSoundEnumerateA(ds_enum_cb cb, void *ctx)
         if (!more) { SHIM_LEAVE(); return 0; }
     }
     SHIM_LEAVE(); return 0;
+}
+
