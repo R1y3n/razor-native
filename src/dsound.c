@@ -1182,3 +1182,4 @@ void dsound_init(void)
     registry_add("DSOUND.dll", "DirectSoundCreate", (shim_fn_t)DirectSoundCreate);
     registry_add("DSOUND.dll", "DirectSoundCreate8", (shim_fn_t)DirectSoundCreate8);
     registry_add("DSOUND.dll", "DirectSoundEnumerateA", (shim_fn_t)DirectSoundEnumerateA);
+    registry_add("DSOUND.dll", "DirectSoundEnumerateW", (shim_fn_t)DirectSoundEnumerateW);
