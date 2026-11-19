@@ -1167,3 +1167,4 @@ static LONG WINAPI DirectSoundEnumerateA(ds_enum_cb cb, void *ctx)
         DSLOG("DirectSoundEnumerateA device callback returned %d", more);
         GAME_FS_OFF();
         if (!more) { SHIM_LEAVE(); return 0; }
+    }
