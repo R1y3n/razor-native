@@ -1163,3 +1163,4 @@ static LONG WINAPI DirectSoundEnumerateA(ds_enum_cb cb, void *ctx)
         GAME_FS_ON();
         more = cb(NULL, primary_desc, driver, ctx);
         DSLOG("DirectSoundEnumerateA primary callback returned %d", more);
+        if (more) more = cb((void *)guid, device_desc, driver, ctx);
