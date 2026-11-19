@@ -1150,3 +1150,4 @@ typedef BOOL (WINAPI *ds_enum_cb)(void *guid, char *desc, char *driver, void *ct
 static LONG WINAPI DirectSoundEnumerateA(ds_enum_cb cb, void *ctx)
 {
     SHIM_ENTER();
+    DSLOG("DirectSoundEnumerateA(cb=%p,ctx=%p)", (void *)cb, ctx);
