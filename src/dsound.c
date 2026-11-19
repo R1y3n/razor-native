@@ -1140,3 +1140,4 @@ LONG dsound_co_create_instance(const void *clsid, const void *iid, void **out)
         DSLOG("CoCreateInstance rejected clsid=%p iid=%p", clsid, iid);
         if (out) *out = NULL;
         return (LONG)0x80004002L;
+    }
