@@ -24,3 +24,4 @@ The original game assets and `Razor.exe` are **not** included here. See
 | `tools/gen_vtable.py` | Helper for generating COM vtable tables |
 | `razor-native` | Prebuilt 32-bit Linux ELF (can be rebuilt from source) |
 | `log-mouse.sh` | Optional diagnostic helper for mouse/input logging |
+
