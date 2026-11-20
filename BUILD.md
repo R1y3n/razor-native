@@ -5,3 +5,4 @@ OpenGL development libraries are required.
 
 ## Dependencies
 
+On a Debian/Ubuntu-style system:
