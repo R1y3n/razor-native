@@ -33,3 +33,5 @@ after any change.
 
 The Makefile uses:
 
+- `-m32` — 32-bit code generation and linking
+- `-mstackrealign`, `-fno-stack-protector` — compatibility with the original PE calling conventions
