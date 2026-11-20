@@ -21,3 +21,4 @@ sudo apt install gcc-multilib libc6-dev-i386 \
 From the repository root:
 
 ```bash
+make clean
