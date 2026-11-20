@@ -9,3 +9,4 @@ On a Debian/Ubuntu-style system:
 
 ```bash
 sudo dpkg --add-architecture i386
+sudo apt install gcc-multilib libc6-dev-i386 \
