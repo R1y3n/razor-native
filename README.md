@@ -41,3 +41,5 @@ The original game assets and `Razor.exe` are **not** included here. See
 ## Quick start
 
 ```bash
+make clean && make -j2
+```
