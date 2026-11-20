@@ -55,3 +55,4 @@ Do not set `LIBGL_DRI3_DISABLE`; DRI3 must stay enabled.
 ## Current status
 
 The port runs the game natively on 32-bit Linux. Menu sound, speech, music,
+input, rendering, single-instance locking and exit are working. One unresolved
