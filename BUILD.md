@@ -24,3 +24,4 @@ From the repository root:
 make clean
 make -j2
 ```
+
