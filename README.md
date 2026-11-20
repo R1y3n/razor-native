@@ -18,3 +18,4 @@ The original game assets and `Razor.exe` are **not** included here. See
 | `src/rtl.c`, `src/registry.c` | CRT runtime, paths, registry emulation |
 | `src/kernel32.c`, `src/user32.c`, `src/gdi32.c` | Core Win32 shims, window/input |
 | `src/advapi32.c`, `src/ole32.c`, `src/winmm.c`, `src/ws2_32.c` | Remaining Win32 imports |
+| `src/ddraw.c`, `src/d3d8.c`, `src/dinput8.c` | Graphics/input shims over SDL2 + OpenGL |
