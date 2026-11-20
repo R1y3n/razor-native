@@ -20,3 +20,5 @@ The original game assets and `Razor.exe` are **not** included here. See
 | `src/advapi32.c`, `src/ole32.c`, `src/winmm.c`, `src/ws2_32.c` | Remaining Win32 imports |
 | `src/ddraw.c`, `src/d3d8.c`, `src/dinput8.c` | Graphics/input shims over SDL2 + OpenGL |
 | `src/dsound.c` | DirectSound shim and 44.1 kHz stereo SDL2 mixer |
+| `include/shim.h` | Shared declarations |
+| `tools/gen_vtable.py` | Helper for generating COM vtable tables |
