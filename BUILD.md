@@ -26,3 +26,4 @@ make -j2
 ```
 
 This produces `./razor-native`. The checked-in binary is the last known good
+32-bit build and can be used directly, but rebuilding from source is preferred
