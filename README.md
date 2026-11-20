@@ -35,3 +35,4 @@ The original game assets and `Razor.exe` are **not** included here. See
 - [CONTRIBUTING.md](CONTRIBUTING.md) — testing protocol and change guidelines
 - [CHANGELOG.md](CHANGELOG.md) — generated commit history entries
 - [HISTORY.md](HISTORY.md) — why the repository has 6211 commits
+- [LICENSE-NOTE.md](LICENSE-NOTE.md) — what is and is not included
