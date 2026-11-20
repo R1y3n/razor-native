@@ -14,3 +14,4 @@ sudo apt install gcc-multilib libc6-dev-i386 \
 ```
 
 `pkg-config --cflags sdl2` and `pkg-config --libs sdl2` must work for the
+32-bit architecture; the Makefile uses them automatically.
