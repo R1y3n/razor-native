@@ -50,3 +50,4 @@ Run the game from its original `Bin/` directory, pointing at this build:
 cd "Bin" && ../native/razor-native
 ```
 
+Do not set `LIBGL_DRI3_DISABLE`; DRI3 must stay enabled.
