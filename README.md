@@ -31,3 +31,5 @@ The original game assets and `Razor.exe` are **not** included here. See
 - [USAGE.md](USAGE.md) — how to run, debug flags, log files
 - [ARCHITECTURE.md](ARCHITECTURE.md) — how the shim is structured
 - [SOUND_NOTES.md](SOUND_NOTES.md) — DirectSound and the known audio issue
+- [STATUS.md](STATUS.md) — working features and known limitations
+- [CONTRIBUTING.md](CONTRIBUTING.md) — testing protocol and change guidelines
