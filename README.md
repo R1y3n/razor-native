@@ -57,3 +57,5 @@ Do not set `LIBGL_DRI3_DISABLE`; DRI3 must stay enabled.
 The port runs the game natively on 32-bit Linux. Menu sound, speech, music,
 input, rendering, single-instance locking and exit are working. One unresolved
 loud, intermittent high-pitched/radio-like interference remains coupled with
+shooting and walking noise under native Linux and Wine32; it is correct under
+Windows. See [SOUND_NOTES.md](SOUND_NOTES.md) for details.
