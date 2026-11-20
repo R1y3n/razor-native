@@ -38,3 +38,4 @@ The original game assets and `Razor.exe` are **not** included here. See
 - [LICENSE-NOTE.md](LICENSE-NOTE.md) — what is and is not included
 - [SECURITY.md](SECURITY.md) — private reporting notes
 
+## Quick start
