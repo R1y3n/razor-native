@@ -29,3 +29,4 @@ The original game assets and `Razor.exe` are **not** included here. See
 
 - [BUILD.md](BUILD.md) — dependencies and build commands
 - [USAGE.md](USAGE.md) — how to run, debug flags, log files
+- [ARCHITECTURE.md](ARCHITECTURE.md) — how the shim is structured
