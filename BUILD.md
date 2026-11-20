@@ -22,3 +22,5 @@ From the repository root:
 
 ```bash
 make clean
+make -j2
+```
