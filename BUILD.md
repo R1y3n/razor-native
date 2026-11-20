@@ -38,3 +38,5 @@ The Makefile uses:
 - `-fPIC`, `-Wl,-z,relro` — hardening
 - SDL2 and OpenGL headers/libraries from `pkg-config`
 
+No Wine headers or Windows runtime libraries are used.
+
