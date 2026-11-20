@@ -31,3 +31,4 @@ after any change.
 
 ## Compiler flags
 
+The Makefile uses:
