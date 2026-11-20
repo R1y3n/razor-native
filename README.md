@@ -44,3 +44,4 @@ The original game assets and `Razor.exe` are **not** included here. See
 make clean && make -j2
 ```
 
+Run the game from its original `Bin/` directory, pointing at this build:
