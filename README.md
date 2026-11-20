@@ -25,3 +25,5 @@ The original game assets and `Razor.exe` are **not** included here. See
 | `razor-native` | Prebuilt 32-bit Linux ELF (can be rebuilt from source) |
 | `log-mouse.sh` | Optional diagnostic helper for mouse/input logging |
 
+## Documentation
+
