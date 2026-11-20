@@ -33,3 +33,4 @@ The original game assets and `Razor.exe` are **not** included here. See
 - [SOUND_NOTES.md](SOUND_NOTES.md) — DirectSound and the known audio issue
 - [STATUS.md](STATUS.md) — working features and known limitations
 - [CONTRIBUTING.md](CONTRIBUTING.md) — testing protocol and change guidelines
+- [CHANGELOG.md](CHANGELOG.md) — generated commit history entries
