@@ -8,3 +8,4 @@ OpenGL development libraries are required.
 On a Debian/Ubuntu-style system:
 
 ```bash
+sudo dpkg --add-architecture i386
