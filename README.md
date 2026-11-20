@@ -14,3 +14,4 @@ The original game assets and `Razor.exe` are **not** included here. See
 
 | Path | Purpose |
 | --- | --- |
+| `src/loader.c` | PE mapping, IAT rewriting, CRT/entry startup |
