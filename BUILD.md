@@ -36,3 +36,4 @@ The Makefile uses:
 - `-m32` — 32-bit code generation and linking
 - `-mstackrealign`, `-fno-stack-protector` — compatibility with the original PE calling conventions
 - `-fPIC`, `-Wl,-z,relro` — hardening
+- SDL2 and OpenGL headers/libraries from `pkg-config`
