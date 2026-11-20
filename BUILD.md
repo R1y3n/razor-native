@@ -12,3 +12,5 @@ sudo dpkg --add-architecture i386
 sudo apt install gcc-multilib libc6-dev-i386 \
     libsdl2-dev:i386 libgl1-mesa-dev:i386 pkg-config
 ```
+
+`pkg-config --cflags sdl2` and `pkg-config --libs sdl2` must work for the
