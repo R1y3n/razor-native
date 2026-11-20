@@ -52,3 +52,5 @@ cd "Bin" && ../native/razor-native
 
 Do not set `LIBGL_DRI3_DISABLE`; DRI3 must stay enabled.
 
+## Current status
+
