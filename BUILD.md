@@ -11,3 +11,4 @@ On a Debian/Ubuntu-style system:
 sudo dpkg --add-architecture i386
 sudo apt install gcc-multilib libc6-dev-i386 \
     libsdl2-dev:i386 libgl1-mesa-dev:i386 pkg-config
+```
