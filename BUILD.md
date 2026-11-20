@@ -17,3 +17,5 @@ sudo apt install gcc-multilib libc6-dev-i386 \
 32-bit architecture; the Makefile uses them automatically.
 
 ## Build
+
+From the repository root:
