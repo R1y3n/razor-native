@@ -27,3 +27,4 @@ The original game assets and `Razor.exe` are **not** included here. See
 
 ## Documentation
 
+- [BUILD.md](BUILD.md) — dependencies and build commands
