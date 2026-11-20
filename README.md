@@ -22,3 +22,4 @@ The original game assets and `Razor.exe` are **not** included here. See
 | `src/dsound.c` | DirectSound shim and 44.1 kHz stereo SDL2 mixer |
 | `include/shim.h` | Shared declarations |
 | `tools/gen_vtable.py` | Helper for generating COM vtable tables |
+| `razor-native` | Prebuilt 32-bit Linux ELF (can be rebuilt from source) |
