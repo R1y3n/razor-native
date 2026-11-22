@@ -42,3 +42,4 @@ the game submits legacy fixed-function D3D8 commands.
 ## Audio
 
 `dsound.c` implements DirectSound 1/8, `IDirectSoundBuffer`,
+`IDirectSound3DBuffer`, `IDirectSound3DListener`, `IKsPropertySet`, enumeration
