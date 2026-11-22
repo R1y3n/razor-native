@@ -49,3 +49,4 @@ stereo, signed 16-bit.
 Key details:
 
 - Volume is converted from DirectSound hundredths of a dB: `gain = 10^(vol/2000)`.
+- Source buffers are resampled with an 8-tap Lanczos kernel; 22050 Hz effects use
