@@ -38,3 +38,5 @@ Keep DRI3 enabled. Do **not** set `LIBGL_DRI3_DISABLE=1`.
 
 ```bash
 cd "Bin" && RAZOR_SHIM_DSOUND_LOG=1 RAZOR_SHIM_DSOUND_DUMP=1 ../native/razor-native
+```
+
