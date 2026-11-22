@@ -42,3 +42,4 @@ No Wine headers or Windows runtime libraries are used.
 
 ## Troubleshooting
 
+- **`gcc: error: unrecognized command-line option '-m32'`** — the 32-bit compiler
