@@ -33,3 +33,4 @@ Paths are translated from Windows style to host style; the game directory and
 
 - `ddraw.c` — DirectDraw shims where needed during startup
 - `d3d8.c` — Direct3D 8 device, textures, vertex buffers and state, implemented
+  over OpenGL through SDL2
