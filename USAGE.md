@@ -40,3 +40,4 @@ Keep DRI3 enabled. Do **not** set `LIBGL_DRI3_DISABLE=1`.
 cd "Bin" && RAZOR_SHIM_DSOUND_LOG=1 RAZOR_SHIM_DSOUND_DUMP=1 ../native/razor-native
 ```
 
+- `RAZOR_SHIM_DSOUND_LOG=1` writes timestamped, sequenced DirectSound calls to
