@@ -65,3 +65,5 @@ Common switches (all optional):
 | `RAZOR_SHIM_MCI_LOG=1` | WinMM/MCI diagnostics |
 | `RAZOR_SHIM_IDENTITY=1` | identity/debug overlay behaviour |
 | `RAZOR_SHIM_MOUSE_GRAB_OFF=1` | disable pointer grab |
+| `RAZOR_SHIM_MOUSE_ABS=1` | use absolute mouse coordinates |
+
