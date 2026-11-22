@@ -49,3 +49,5 @@ cd "Bin" && RAZOR_SHIM_DSOUND_LOG=1 RAZOR_SHIM_DSOUND_DUMP=1 ../native/razor-nat
 The log is the primary way to correlate a sound glitch with the exact
 `Buffer.Play`, `SetVolume`, `3D.SetAllParameters`, `Listener.*` and
 `IKsPropertySet.*` calls that produced it.
+
+## Other debug flags
