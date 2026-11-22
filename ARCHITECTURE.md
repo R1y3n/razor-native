@@ -14,3 +14,5 @@ point. Every Windows API the game imports is implemented as a native shim.
    exact x86 stdcall arity the game expects.
 3. `rtl.c` provides the CRT-style environment (PEB/TEB, command line, locale,
    heap wrappers) needed before the original CRT startup runs.
+4. The original entry point is called with a constructed stack.
+
