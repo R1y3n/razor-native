@@ -16,3 +16,4 @@ same way the original executable does:
 
 ```bash
 cd "Bin" && ../native/razor-native
+```
