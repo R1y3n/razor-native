@@ -30,3 +30,4 @@ pkill -9 -x winedevice.exe
 
 Wine is not required and should not be started.
 
+## Graphics
