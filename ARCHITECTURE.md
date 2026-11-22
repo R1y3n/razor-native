@@ -48,3 +48,4 @@ stereo, signed 16-bit.
 
 Key details:
 
+- Volume is converted from DirectSound hundredths of a dB: `gain = 10^(vol/2000)`.
