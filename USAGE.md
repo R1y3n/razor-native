@@ -56,3 +56,4 @@ Common switches (all optional):
 
 | Variable | Effect |
 | --- | --- |
+| `RAZOR_SHIM_LOG=1` | general shim logging |
