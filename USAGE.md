@@ -23,3 +23,5 @@ be removed, use the exact process names:
 
 ```bash
 pkill -9 -x razor-native
+pkill -9 -x Razor.exe
+pkill -9 -x wineserver64
