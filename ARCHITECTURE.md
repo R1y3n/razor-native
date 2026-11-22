@@ -31,3 +31,4 @@ Paths are translated from Windows style to host style; the game directory and
 
 ## Graphics and input
 
+- `ddraw.c` — DirectDraw shims where needed during startup
