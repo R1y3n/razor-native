@@ -4,3 +4,4 @@
 
 The original game directory is expected to contain:
 
+```
