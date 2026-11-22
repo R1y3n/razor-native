@@ -12,3 +12,4 @@ point. Every Windows API the game imports is implemented as a native shim.
 2. Each imported function pointer is replaced with the corresponding native
    implementation. COM interfaces use hand-written vtable tables with the
    exact x86 stdcall arity the game expects.
+3. `rtl.c` provides the CRT-style environment (PEB/TEB, command line, locale,
