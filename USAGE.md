@@ -12,3 +12,5 @@ game/
 ```
 
 Run from `Bin/` so the shim resolves `Data/`, `Save/` and the registry paths the
+same way the original executable does:
+
