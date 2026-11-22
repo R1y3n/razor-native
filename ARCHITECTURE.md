@@ -50,3 +50,5 @@ Key details:
 
 - Volume is converted from DirectSound hundredths of a dB: `gain = 10^(vol/2000)`.
 - Source buffers are resampled with an 8-tap Lanczos kernel; 22050 Hz effects use
+  a reduced cutoff to reject images.
+- DirectSound 3D state is applied on the source: Razor calls
