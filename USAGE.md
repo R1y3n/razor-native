@@ -58,3 +58,4 @@ Common switches (all optional):
 | --- | --- |
 | `RAZOR_SHIM_LOG=1` | general shim logging |
 | `RAZOR_SHIM_INPUT_LOG=1`, `RAZOR_SHIM_MOUSE_LOG=1` | input diagnostics |
+| `RAZOR_SHIM_WND_LOG=1` | window/message diagnostics |
