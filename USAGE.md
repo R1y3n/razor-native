@@ -32,3 +32,4 @@ Wine is not required and should not be started.
 
 ## Graphics
 
+Keep DRI3 enabled. Do **not** set `LIBGL_DRI3_DISABLE=1`.
