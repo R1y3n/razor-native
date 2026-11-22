@@ -48,3 +48,5 @@ No Wine headers or Windows runtime libraries are used.
   (often installed as `libsdl2-dev:i386`).
 - **Link errors involving `-lGL`** — install the 32-bit OpenGL development
   package.
+- **Game starts without 3D acceleration** — make sure DRI3 is enabled. Do not
+  work around rendering problems with `LIBGL_DRI3_DISABLE=1`.
