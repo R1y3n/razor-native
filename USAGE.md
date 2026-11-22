@@ -61,3 +61,4 @@ Common switches (all optional):
 | `RAZOR_SHIM_WND_LOG=1` | window/message diagnostics |
 | `RAZOR_SHIM_FPS_LOG=1` | frame-rate diagnostics |
 | `RAZOR_SHIM_TEX_LOG=1`, `RAZOR_SHIM_DRAW_LOG=1` | rendering diagnostics |
+| `RAZOR_SHIM_LIGHT_LOG=1` | lighting diagnostics |
