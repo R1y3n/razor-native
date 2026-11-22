@@ -54,3 +54,5 @@ The log is the primary way to correlate a sound glitch with the exact
 
 Common switches (all optional):
 
+| Variable | Effect |
+| --- | --- |
