@@ -52,3 +52,4 @@ Key details:
 - Source buffers are resampled with an 8-tap Lanczos kernel; 22050 Hz effects use
   a reduced cutoff to reject images.
 - DirectSound 3D state is applied on the source: Razor calls
+  `IDirectSound3DBuffer` slot `0x30` (`SetAllParameters`) with a `DS3DBUFFER*`.
