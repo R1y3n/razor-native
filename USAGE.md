@@ -11,3 +11,4 @@ game/
   native/razor-native     <- this binary, or a symlink/copy of it
 ```
 
+Run from `Bin/` so the shim resolves `Data/`, `Save/` and the registry paths the
