@@ -41,3 +41,4 @@ cd "Bin" && RAZOR_SHIM_DSOUND_LOG=1 RAZOR_SHIM_DSOUND_DUMP=1 ../native/razor-nat
 ```
 
 - `RAZOR_SHIM_DSOUND_LOG=1` writes timestamped, sequenced DirectSound calls to
+  `Bin/shim.log` (or the current directory's `shim.log`).
