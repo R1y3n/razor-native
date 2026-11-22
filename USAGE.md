@@ -69,3 +69,4 @@ Common switches (all optional):
 
 `log-mouse.sh` is an optional helper that waits for the game window and logs
 XI2 mouse events to `/tmp/razor-mouse.log`. It starts the game if needed; use it
+only when mouse diagnostics are required.
