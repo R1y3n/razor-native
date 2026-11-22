@@ -28,3 +28,4 @@ point. Every Windows API the game imports is implemented as a native shim.
 
 Paths are translated from Windows style to host style; the game directory and
 `Z:\...` style paths are handled in `rtl.c`/`kernel32.c`.
+
