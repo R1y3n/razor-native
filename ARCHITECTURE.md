@@ -37,3 +37,4 @@ Paths are translated from Windows style to host style; the game directory and
 - `dinput8.c` — DirectInput devices backed by SDL2 keyboard/mouse state
 
 Textures, viewport state, fog/lighting and clear behaviour are emulated because
+the game submits legacy fixed-function D3D8 commands.
