@@ -26,3 +26,4 @@ point. Every Windows API the game imports is implemented as a native shim.
 - `winmm.c` — MCI/time calls
 - `ws2_32.c` — Winsock stubs
 
+Paths are translated from Windows style to host style; the game directory and
