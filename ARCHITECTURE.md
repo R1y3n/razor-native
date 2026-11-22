@@ -21,3 +21,4 @@ point. Every Windows API the game imports is implemented as a native shim.
 - `kernel32.c` — files, directories, handles, synchronization, time, modules
 - `user32.c` — windows, messages, keyboard/mouse, timers
 - `gdi32.c` — device contexts and drawing primitives used by the game
+- `advapi32.c` — registry emulation (backed by simple host-side storage)
