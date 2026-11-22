@@ -19,3 +19,4 @@ cd "Bin" && ../native/razor-native
 ```
 
 Only one game process/window should exist at a time. If stale processes need to
+be removed, use the exact process names:
