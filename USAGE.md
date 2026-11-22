@@ -68,3 +68,4 @@ Common switches (all optional):
 | `RAZOR_SHIM_MOUSE_ABS=1` | use absolute mouse coordinates |
 
 `log-mouse.sh` is an optional helper that waits for the game window and logs
+XI2 mouse events to `/tmp/razor-mouse.log`. It starts the game if needed; use it
