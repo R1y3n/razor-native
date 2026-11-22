@@ -46,3 +46,4 @@ No Wine headers or Windows runtime libraries are used.
   multilib support is missing.
 - **`Cannot find -lSDL2`** — the 32-bit SDL2 development package is missing
   (often installed as `libsdl2-dev:i386`).
+- **Link errors involving `-lGL`** — install the 32-bit OpenGL development
