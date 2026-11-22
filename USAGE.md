@@ -44,3 +44,5 @@ cd "Bin" && RAZOR_SHIM_DSOUND_LOG=1 RAZOR_SHIM_DSOUND_DUMP=1 ../native/razor-nat
   `Bin/shim.log` (or the current directory's `shim.log`).
 - `RAZOR_SHIM_DSOUND_DUMP=1` writes the mixed output to `/tmp/razor-ds-out.raw`
   and each played source buffer to `/tmp/razor-ds-src-N.raw`.
+- `RAZOR_SHIM_DSOUND_NOAUDIO=1` opens no SDL audio device.
+
