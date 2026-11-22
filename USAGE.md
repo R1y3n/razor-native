@@ -17,3 +17,5 @@ same way the original executable does:
 ```bash
 cd "Bin" && ../native/razor-native
 ```
+
+Only one game process/window should exist at a time. If stale processes need to
