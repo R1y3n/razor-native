@@ -35,3 +35,4 @@ Wine is not required and should not be started.
 Keep DRI3 enabled. Do **not** set `LIBGL_DRI3_DISABLE=1`.
 
 ## DirectSound diagnostics
+
