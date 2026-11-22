@@ -43,3 +43,5 @@ No Wine headers or Windows runtime libraries are used.
 ## Troubleshooting
 
 - **`gcc: error: unrecognized command-line option '-m32'`** — the 32-bit compiler
+  multilib support is missing.
+- **`Cannot find -lSDL2`** — the 32-bit SDL2 development package is missing
