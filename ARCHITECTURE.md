@@ -54,3 +54,4 @@ Key details:
 - DirectSound 3D state is applied on the source: Razor calls
   `IDirectSound3DBuffer` slot `0x30` (`SetAllParameters`) with a `DS3DBUFFER*`.
   Listener position/orientation come from `IDirectSound3DListener`.
+- EAX capability probes via `IKsPropertySet::QuerySupport` currently report no
