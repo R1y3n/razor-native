@@ -22,3 +22,4 @@ Only one game process/window should exist at a time. If stale processes need to
 be removed, use the exact process names:
 
 ```bash
+pkill -9 -x razor-native
