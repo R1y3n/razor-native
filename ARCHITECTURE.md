@@ -16,3 +16,4 @@ point. Every Windows API the game imports is implemented as a native shim.
    heap wrappers) needed before the original CRT startup runs.
 4. The original entry point is called with a constructed stack.
 
+## Win32 layer
