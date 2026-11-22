@@ -59,3 +59,5 @@ Common switches (all optional):
 | `RAZOR_SHIM_LOG=1` | general shim logging |
 | `RAZOR_SHIM_INPUT_LOG=1`, `RAZOR_SHIM_MOUSE_LOG=1` | input diagnostics |
 | `RAZOR_SHIM_WND_LOG=1` | window/message diagnostics |
+| `RAZOR_SHIM_FPS_LOG=1` | frame-rate diagnostics |
+| `RAZOR_SHIM_TEX_LOG=1`, `RAZOR_SHIM_DRAW_LOG=1` | rendering diagnostics |
