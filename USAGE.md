@@ -47,3 +47,4 @@ cd "Bin" && RAZOR_SHIM_DSOUND_LOG=1 RAZOR_SHIM_DSOUND_DUMP=1 ../native/razor-nat
 - `RAZOR_SHIM_DSOUND_NOAUDIO=1` opens no SDL audio device.
 
 The log is the primary way to correlate a sound glitch with the exact
+`Buffer.Play`, `SetVolume`, `3D.SetAllParameters`, `Listener.*` and
