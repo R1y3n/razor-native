@@ -19,3 +19,5 @@ point. Every Windows API the game imports is implemented as a native shim.
 ## Win32 layer
 
 - `kernel32.c` — files, directories, handles, synchronization, time, modules
+- `user32.c` — windows, messages, keyboard/mouse, timers
+- `gdi32.c` — device contexts and drawing primitives used by the game
