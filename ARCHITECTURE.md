@@ -47,3 +47,4 @@ and cooperative level. Playback is mixed by an SDL2 audio callback at 44100 Hz,
 stereo, signed 16-bit.
 
 Key details:
+
