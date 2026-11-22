@@ -40,3 +40,5 @@ Textures, viewport state, fog/lighting and clear behaviour are emulated because
 the game submits legacy fixed-function D3D8 commands.
 
 ## Audio
+
+`dsound.c` implements DirectSound 1/8, `IDirectSoundBuffer`,
