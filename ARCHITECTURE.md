@@ -7,3 +7,4 @@ point. Every Windows API the game imports is implemented as a native shim.
 ## Startup path
 
 1. `loader.c` parses the PE headers, maps sections, applies relocations and
+   resolves imports. Imported DLL names are matched case-insensitively to the
