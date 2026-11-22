@@ -63,3 +63,4 @@ Common switches (all optional):
 | `RAZOR_SHIM_TEX_LOG=1`, `RAZOR_SHIM_DRAW_LOG=1` | rendering diagnostics |
 | `RAZOR_SHIM_LIGHT_LOG=1` | lighting diagnostics |
 | `RAZOR_SHIM_MCI_LOG=1` | WinMM/MCI diagnostics |
+| `RAZOR_SHIM_IDENTITY=1` | identity/debug overlay behaviour |
