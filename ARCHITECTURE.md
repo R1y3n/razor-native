@@ -24,3 +24,5 @@ point. Every Windows API the game imports is implemented as a native shim.
 - `advapi32.c` — registry emulation (backed by simple host-side storage)
 - `ole32.c` — COM helpers used by DirectSound/DirectShow probes
 - `winmm.c` — MCI/time calls
+- `ws2_32.c` — Winsock stubs
+
