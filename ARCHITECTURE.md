@@ -44,3 +44,4 @@ the game submits legacy fixed-function D3D8 commands.
 `dsound.c` implements DirectSound 1/8, `IDirectSoundBuffer`,
 `IDirectSound3DBuffer`, `IDirectSound3DListener`, `IKsPropertySet`, enumeration
 and cooperative level. Playback is mixed by an SDL2 audio callback at 44100 Hz,
+stereo, signed 16-bit.
