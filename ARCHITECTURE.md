@@ -35,3 +35,5 @@ Paths are translated from Windows style to host style; the game directory and
 - `d3d8.c` — Direct3D 8 device, textures, vertex buffers and state, implemented
   over OpenGL through SDL2
 - `dinput8.c` — DirectInput devices backed by SDL2 keyboard/mouse state
+
+Textures, viewport state, fog/lighting and clear behaviour are emulated because
