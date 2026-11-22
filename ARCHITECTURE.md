@@ -8,3 +8,5 @@ point. Every Windows API the game imports is implemented as a native shim.
 
 1. `loader.c` parses the PE headers, maps sections, applies relocations and
    resolves imports. Imported DLL names are matched case-insensitively to the
+   native shim modules (`KERNEL32`, `USER32`, `DSOUND`, `D3D8`, ...).
+2. Each imported function pointer is replaced with the corresponding native
