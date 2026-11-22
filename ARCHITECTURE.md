@@ -18,3 +18,4 @@ point. Every Windows API the game imports is implemented as a native shim.
 
 ## Win32 layer
 
+- `kernel32.c` — files, directories, handles, synchronization, time, modules
