@@ -3,3 +3,5 @@
 ## Working
 
 - Native 32-bit Linux execution of `Bin/Razor.exe` with no Wine or emulation layer
+- PE loading, IAT rewriting, CRT startup, PEB/TEB and registry shims
+- Path translation, single-instance lock, window creation and input
