@@ -6,3 +6,4 @@
 - PE loading, IAT rewriting, CRT startup, PEB/TEB and registry shims
 - Path translation, single-instance lock, window creation and input
 - 60 FPS frame pacing and clean exit
+- DirectSound enumeration, buffer creation, playback, volume and pan
