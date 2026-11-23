@@ -35,3 +35,4 @@ second silence ... pcchht"). The same game sounds correct under Windows.
 Observations:
 
 - The affected assets are 22050 Hz mono, full-scale white-noise buffers such as
+  `sound\W\pb_s.wav`, `sound\W\pb_e_s.wav`, `sound\Shells\concrete_1.wav` and
