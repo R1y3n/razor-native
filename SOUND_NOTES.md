@@ -9,3 +9,4 @@ The shim mixes every playing secondary buffer into a single SDL2 audio stream:
 - per-buffer volume: `pow(10, vol / 2000)`, where `vol` is DirectSound
   hundredths of a dB (0 = full scale, -10000 = silence)
 - resampling: 8-tap Lanczos band-limited filter with a 16.16 fractional phase
+- 22050 Hz effects use a lower cutoff to suppress images above Nyquist
