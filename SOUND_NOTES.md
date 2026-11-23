@@ -27,3 +27,5 @@ Razor never calls `SetPan`. It supplies spatial information through COM:
 
 ## Known unresolved issue
 
+Under native Linux and under Wine32, an intermittent loud high-pitched /
+radio-like interference remains coupled with shooting bullet noise and walking
