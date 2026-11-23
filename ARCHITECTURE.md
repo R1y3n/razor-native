@@ -59,3 +59,4 @@ Key details:
 
 See [SOUND_NOTES.md](SOUND_NOTES.md) for the remaining audio issue.
 
+## Logging
