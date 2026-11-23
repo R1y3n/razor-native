@@ -37,3 +37,4 @@ Observations:
 - The affected assets are 22050 Hz mono, full-scale white-noise buffers such as
   `sound\W\pb_s.wav`, `sound\W\pb_e_s.wav`, `sound\Shells\concrete_1.wav` and
   `sound\Steps\concrete_land.wav`. Explosions are also 22050 Hz noise but sound
+  fine, so source rate/noise alone is not sufficient to explain it.
