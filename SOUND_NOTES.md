@@ -16,3 +16,4 @@ assets use a slightly wider cutoff.
 
 ## 3D state
 
+Razor never calls `SetPan`. It supplies spatial information through COM:
