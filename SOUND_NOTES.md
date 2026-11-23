@@ -22,3 +22,5 @@ Razor never calls `SetPan`. It supplies spatial information through COM:
   The shim reads position, min/max distance and mode from that structure.
 - `IDirectSound3DListener` receives `SetPosition` and `SetOrientation` every
   frame. The shim stores these for distance attenuation and stereo placement.
+- `IKsPropertySet::QuerySupport` is used for EAX 2.0 listener/buffer property
+  set probes; the shim currently reports `support = 0`.
