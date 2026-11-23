@@ -33,3 +33,5 @@ noise. It comes and goes in short bursts (subjectively "pcchht ... quarter
 second silence ... pcchht"). The same game sounds correct under Windows.
 
 Observations:
+
+- The affected assets are 22050 Hz mono, full-scale white-noise buffers such as
