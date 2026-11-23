@@ -38,3 +38,5 @@ Observations:
   `sound\W\pb_s.wav`, `sound\W\pb_e_s.wav`, `sound\Shells\concrete_1.wav` and
   `sound\Steps\concrete_land.wav`. Explosions are also 22050 Hz noise but sound
   fine, so source rate/noise alone is not sufficient to explain it.
+- The problem persists across resampler cutoff changes (0.24, 0.35, 0.475),
+  white-noise attenuation, COM lifetime fixes, and under Wine32.
