@@ -56,3 +56,5 @@ Key details:
   Listener position/orientation come from `IDirectSound3DListener`.
 - EAX capability probes via `IKsPropertySet::QuerySupport` currently report no
   support, matching the shim's simplified audio pipeline.
+
+See [SOUND_NOTES.md](SOUND_NOTES.md) for the remaining audio issue.
