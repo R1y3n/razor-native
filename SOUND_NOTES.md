@@ -32,3 +32,4 @@ radio-like interference remains coupled with shooting bullet noise and walking
 noise. It comes and goes in short bursts (subjectively "pcchht ... quarter
 second silence ... pcchht"). The same game sounds correct under Windows.
 
+Observations:
