@@ -12,3 +12,4 @@
 
 ## Known limitations
 
+- An intermittent loud high-pitched / radio-like interference remains on
