@@ -43,3 +43,5 @@ Observations:
 - Dumping the output shows no digital underruns; the 35 s silent region in early
   dumps corresponds to game idle time, not audio device failure.
 - Applying the DirectSound 3D state (distance attenuation + placement) made the
+  issue much better, but a residual remains.
+
