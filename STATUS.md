@@ -18,3 +18,4 @@
   it substantially but did not fully eliminate it.
 - EAX 2.0 property sets are not implemented; capability probes report no support.
 - Sky rendering / white-texture rendering issues are out of scope for this
+  repository and were deliberately left untouched.
