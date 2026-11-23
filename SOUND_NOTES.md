@@ -21,3 +21,4 @@ Razor never calls `SetPan`. It supplies spatial information through COM:
 - `IDirectSound3DBuffer` slot `0x30` is `SetAllParameters(DS3DBUFFER*, dwApply)`.
   The shim reads position, min/max distance and mode from that structure.
 - `IDirectSound3DListener` receives `SetPosition` and `SetOrientation` every
+  frame. The shim stores these for distance attenuation and stereo placement.
