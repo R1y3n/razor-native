@@ -61,3 +61,5 @@ See [SOUND_NOTES.md](SOUND_NOTES.md) for the remaining audio issue.
 
 ## Logging
 
+`shim_log()` in `rtl.c` is the common sink. DirectSound adds monotonic
+timestamps and sequence numbers so events can be correlated with dumped audio.
