@@ -6,3 +6,5 @@ The shim mixes every playing secondary buffer into a single SDL2 audio stream:
 
 - output format: 44100 Hz, stereo, signed 16-bit
 - master trim: linear `x * 0.8` with hard clamp at the s16 limits
+- per-buffer volume: `pow(10, vol / 2000)`, where `vol` is DirectSound
+  hundredths of a dB (0 = full scale, -10000 = silence)
