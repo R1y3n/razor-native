@@ -45,3 +45,4 @@ Observations:
 - Applying the DirectSound 3D state (distance attenuation + placement) made the
   issue much better, but a residual remains.
 
+## Debug workflow
