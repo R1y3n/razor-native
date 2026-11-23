@@ -11,3 +11,4 @@ The shim mixes every playing secondary buffer into a single SDL2 audio stream:
 - resampling: 8-tap Lanczos band-limited filter with a 16.16 fractional phase
 - 22050 Hz effects use a lower cutoff to suppress images above Nyquist
 
+Music and speech are 44100 Hz and are not low-passed. The quieter 11025 Hz
