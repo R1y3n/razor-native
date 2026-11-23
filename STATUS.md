@@ -10,3 +10,4 @@
 - Menu sound, speech/music playback and MCI shims
 - Direct3D 8 / DirectDraw / DirectInput 8 shims over SDL2 and OpenGL
 
+## Known limitations
