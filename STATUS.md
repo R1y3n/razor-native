@@ -13,3 +13,5 @@
 ## Known limitations
 
 - An intermittent loud high-pitched / radio-like interference remains on
+  bullet and footstep noise under native Linux and Wine32; Windows is correct.
+  See [SOUND_NOTES.md](SOUND_NOTES.md). The 3D attenuation/placement fix reduced
