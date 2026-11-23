@@ -12,3 +12,5 @@ The shim mixes every playing secondary buffer into a single SDL2 audio stream:
 - 22050 Hz effects use a lower cutoff to suppress images above Nyquist
 
 Music and speech are 44100 Hz and are not low-passed. The quieter 11025 Hz
+assets use a slightly wider cutoff.
+
