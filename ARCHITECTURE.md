@@ -55,3 +55,4 @@ Key details:
   `IDirectSound3DBuffer` slot `0x30` (`SetAllParameters`) with a `DS3DBUFFER*`.
   Listener position/orientation come from `IDirectSound3DListener`.
 - EAX capability probes via `IKsPropertySet::QuerySupport` currently report no
+  support, matching the shim's simplified audio pipeline.
