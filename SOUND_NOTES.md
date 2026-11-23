@@ -14,3 +14,4 @@ The shim mixes every playing secondary buffer into a single SDL2 audio stream:
 Music and speech are 44100 Hz and are not low-passed. The quieter 11025 Hz
 assets use a slightly wider cutoff.
 
+## 3D state
