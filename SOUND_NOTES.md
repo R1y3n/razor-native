@@ -53,3 +53,4 @@ cd "Bin" && RAZOR_SHIM_DSOUND_LOG=1 RAZOR_SHIM_DSOUND_DUMP=1 ../native/razor-nat
 
 Walk/shoot until the interference appears, then inspect `Bin/shim.log` for
 `Buffer.Play`, `SetVolume`, `white-noise`, `3D.SetAllParameters`, `Listener.*`
+and `IKsPropertySet.*`, and `/tmp/razor-ds-out.raw` for the mixed output.
