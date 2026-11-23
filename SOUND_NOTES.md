@@ -42,3 +42,4 @@ Observations:
   white-noise attenuation, COM lifetime fixes, and under Wine32.
 - Dumping the output shows no digital underruns; the 35 s silent region in early
   dumps corresponds to game idle time, not audio device failure.
+- Applying the DirectSound 3D state (distance attenuation + placement) made the
