@@ -51,3 +51,4 @@ Observations:
 cd "Bin" && RAZOR_SHIM_DSOUND_LOG=1 RAZOR_SHIM_DSOUND_DUMP=1 ../native/razor-native
 ```
 
+Walk/shoot until the interference appears, then inspect `Bin/shim.log` for
