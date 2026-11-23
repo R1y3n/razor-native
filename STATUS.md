@@ -16,3 +16,4 @@
   bullet and footstep noise under native Linux and Wine32; Windows is correct.
   See [SOUND_NOTES.md](SOUND_NOTES.md). The 3D attenuation/placement fix reduced
   it substantially but did not fully eliminate it.
+- EAX 2.0 property sets are not implemented; capability probes report no support.
