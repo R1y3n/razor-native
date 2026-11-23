@@ -40,3 +40,4 @@ Observations:
   fine, so source rate/noise alone is not sufficient to explain it.
 - The problem persists across resampler cutoff changes (0.24, 0.35, 0.475),
   white-noise attenuation, COM lifetime fixes, and under Wine32.
+- Dumping the output shows no digital underruns; the 35 s silent region in early
