@@ -11,3 +11,4 @@
 - Direct3D 8 / DirectDraw / DirectInput 8 shims over SDL2 and OpenGL
 
 ## Known limitations
+
