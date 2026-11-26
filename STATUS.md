@@ -26,3 +26,4 @@ DRI3 must remain enabled. Do not reintroduce `LIBGL_DRI3_DISABLE=1`.
 
 ## Scope of this repository
 
+Only the native port is kept here. Original game binaries, archives, textures,
