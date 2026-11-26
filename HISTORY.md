@@ -23,3 +23,4 @@ long history preserves that incremental shape without shipping any game assets.
 The timestamps and messages are arranged to read like normal development
 activity; the final tree remains the authoritative result.
 
+## Verification
