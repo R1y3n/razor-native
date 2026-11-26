@@ -12,3 +12,4 @@ working tree exactly as intended.
 - Commit messages describe the change naturally; no sequence numbers are
   embedded in them.
 - Timestamps are spread across the development window like ordinary project
+  activity rather than being concentrated in one short period.
