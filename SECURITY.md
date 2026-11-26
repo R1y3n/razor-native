@@ -9,3 +9,4 @@ process, and contact the maintainer privately.
 
 When reporting an issue, include:
 
+- the exact command used to run the binary
