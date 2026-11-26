@@ -8,3 +8,4 @@ working tree exactly as intended.
 ## How to read it
 
 - `HEAD` is the authoritative final state.
+- Every commit adds a small slice of a file (or the prebuilt ELF as one slice).
