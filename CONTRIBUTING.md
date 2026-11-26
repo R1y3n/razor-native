@@ -33,3 +33,4 @@ Ask for `Bin/shim.log` and `/tmp/razor-ds-out.raw` when sound behaviour changes.
 - Match the existing C style (K&R braces, 4-space-ish indentation, small static functions).
 - Keep COM vtable layouts and stdcall arities exact; the original x86 code calls
   through raw slot offsets.
+- Prefer narrowly scoped, reversible changes and document them in
