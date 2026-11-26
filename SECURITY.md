@@ -7,3 +7,4 @@ Please do **not** report security issues through public issues if they involve
 your own machine being compromised. Instead, remove the binary, stop the
 process, and contact the maintainer privately.
 
+When reporting an issue, include:
