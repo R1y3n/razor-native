@@ -14,3 +14,4 @@ When reporting an issue, include:
 - the relevant `RAZOR_SHIM_*` logs, with personal paths redacted
 - whether DRI3 was enabled (it must remain enabled)
 
+The game assets are not part of this repository. Do not attach them to reports.
