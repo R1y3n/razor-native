@@ -24,3 +24,4 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 - Corrected DirectSound dB volume conversion and removed hard clipping.
 - Added DirectSound 3D listener/buffer state and distance attenuation/panning.
 
+## Phase 4 — repository preparation
