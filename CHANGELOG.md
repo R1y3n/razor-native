@@ -9,3 +9,5 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 
 - Mapped the original 32-bit Windows PE and rewrote its imports.
 - Added CRT/PEB/TEB startup, registry shims, path translation and locking.
+- Implemented the core Win32 surface used by the game.
+
