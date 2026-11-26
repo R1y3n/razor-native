@@ -7,3 +7,4 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 
 ## Phase 1 — PE loading and core shims
 
+- Mapped the original 32-bit Windows PE and rewrote its imports.
