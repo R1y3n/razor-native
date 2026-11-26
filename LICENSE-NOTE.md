@@ -11,3 +11,4 @@ property of their respective owners. You must already have a lawful copy of
 
 The source code in this repository was written for this port. No third-party
 license file is bundled because the project does not vendor third-party
+source; it links against system SDL2 and OpenGL at build time. Refer to your
