@@ -8,3 +8,4 @@ your own machine being compromised. Instead, remove the binary, stop the
 process, and contact the maintainer privately.
 
 When reporting an issue, include:
+
