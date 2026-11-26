@@ -10,3 +10,5 @@ working tree exactly as intended.
 - `HEAD` is the authoritative final state.
 - Every commit adds a small slice of a file (or the prebuilt ELF as one slice).
 - Commit messages describe the change naturally; no sequence numbers are
+  embedded in them.
+- Timestamps are spread across the development window like ordinary project
