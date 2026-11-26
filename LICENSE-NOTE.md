@@ -1,3 +1,5 @@
 # License note
 
 This repository contains only the native Linux port code, documentation, and a
+prebuilt 32-bit Linux ELF. The original game executable `Razor.exe`, the game
+archives, textures, sounds, configuration files, and other assets are **not**
