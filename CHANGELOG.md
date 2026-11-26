@@ -27,3 +27,4 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 ## Phase 4 — repository preparation
 
 - Added GitHub-ready documentation and `.gitignore` / `.gitattributes`.
+- Included the last known good prebuilt 32-bit Linux ELF.
