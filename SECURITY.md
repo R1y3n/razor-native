@@ -1,2 +1,4 @@
 # Security policy
 
+This is a personal compatibility project for a single-player game port. There is
+no network service and no hosted infrastructure.
