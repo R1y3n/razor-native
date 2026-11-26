@@ -7,3 +7,4 @@ working tree exactly as intended.
 
 ## How to read it
 
+- `HEAD` is the authoritative final state.
