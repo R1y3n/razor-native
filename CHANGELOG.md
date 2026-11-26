@@ -4,3 +4,5 @@ The full machine-readable history is the Git log itself. This file is a human
 summary of the major phases; the repository was intentionally split into
 6211 sequential commits so every source and documentation line has its own
 slice of history. See [HISTORY.md](HISTORY.md) for why.
+
+## Phase 1 — PE loading and core shims
