@@ -9,3 +9,4 @@
 - Keep DRI3 enabled; never add `LIBGL_DRI3_DISABLE=1`.
 - Do not launch the game automatically from scripts or tooling. The user tests
   manually; provide the command and wait for results.
+- Preserve exactly one game process/window. Kill extras only by exact name:
