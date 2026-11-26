@@ -12,3 +12,4 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 - Implemented the core Win32 surface used by the game.
 
 ## Phase 2 — graphics, input and pacing
+
