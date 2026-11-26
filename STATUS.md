@@ -23,3 +23,4 @@
 ## Rendering requirement
 
 DRI3 must remain enabled. Do not reintroduce `LIBGL_DRI3_DISABLE=1`.
+
