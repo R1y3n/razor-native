@@ -13,3 +13,4 @@ working tree exactly as intended.
   embedded in them.
 - Timestamps are spread across the development window like ordinary project
   activity rather than being concentrated in one short period.
+- The final tree is identical to the files in the working directory at the time
