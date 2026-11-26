@@ -28,3 +28,4 @@ cd "Bin" && RAZOR_SHIM_DSOUND_LOG=1 RAZOR_SHIM_DSOUND_DUMP=1 ../native/razor-nat
 
 Ask for `Bin/shim.log` and `/tmp/razor-ds-out.raw` when sound behaviour changes.
 
+## Style
