@@ -14,3 +14,4 @@
   `pkill -9 -x wineserver64`, `pkill -9 -x winedevice.exe`.
 
 ## Making changes
+
