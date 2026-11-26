@@ -12,3 +12,4 @@ When reporting an issue, include:
 - the exact command used to run the binary
 - the distro, kernel, SDL2 version and GPU driver
 - the relevant `RAZOR_SHIM_*` logs, with personal paths redacted
+- whether DRI3 was enabled (it must remain enabled)
