@@ -28,3 +28,4 @@ activity; the final tree remains the authoritative result.
 ```bash
 git rev-list --count HEAD          # 6211
 git status --short                 # clean
+git fsck --no-dangling
