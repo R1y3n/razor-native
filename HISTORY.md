@@ -15,3 +15,5 @@ working tree exactly as intended.
   activity rather than being concentrated in one short period.
 - The final tree is identical to the files in the working directory at the time
   the history was prepared.
+
+## Why
