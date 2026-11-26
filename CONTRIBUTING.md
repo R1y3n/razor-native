@@ -19,3 +19,4 @@
 2. Rebuild with `make clean && make -j2`.
 3. Describe the expected audible change before asking for a test run.
 4. Provide the exact test command; do not run the game yourself.
+
