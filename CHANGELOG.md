@@ -20,3 +20,5 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 ## Phase 3 — audio
 
 - Implemented DirectSound 1/8, secondary buffers, playback, volume and pan.
+- Added a 44100 Hz stereo SDL2 mixer with Lanczos resampling.
+- Corrected DirectSound dB volume conversion and removed hard clipping.
