@@ -22,3 +22,4 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 - Implemented DirectSound 1/8, secondary buffers, playback, volume and pan.
 - Added a 44100 Hz stereo SDL2 mixer with Lanczos resampling.
 - Corrected DirectSound dB volume conversion and removed hard clipping.
+- Added DirectSound 3D listener/buffer state and distance attenuation/panning.
