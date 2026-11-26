@@ -5,3 +5,4 @@ prebuilt 32-bit Linux ELF. The original game executable `Razor.exe`, the game
 archives, textures, sounds, configuration files, and other assets are **not**
 included.
 
+No license is granted here for any original game content. Those files remain the
