@@ -17,3 +17,4 @@
 
 1. Edit the shim source under `src/` or `include/`.
 2. Rebuild with `make clean && make -j2`.
+3. Describe the expected audible change before asking for a test run.
