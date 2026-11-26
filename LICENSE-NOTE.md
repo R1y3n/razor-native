@@ -9,3 +9,4 @@ No license is granted here for any original game content. Those files remain the
 property of their respective owners. You must already have a lawful copy of
 *Shadow Force: Razor Unit* to use this runtime.
 
+The source code in this repository was written for this port. No third-party
