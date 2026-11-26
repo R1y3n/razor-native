@@ -14,3 +14,4 @@ license file is bundled because the project does not vendor third-party
 source; it links against system SDL2 and OpenGL at build time. Refer to your
 distribution's packages for their licenses.
 
+For the unusual commit layout, see [HISTORY.md](HISTORY.md).
