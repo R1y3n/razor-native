@@ -25,3 +25,4 @@ activity; the final tree remains the authoritative result.
 
 ## Verification
 
+```bash
