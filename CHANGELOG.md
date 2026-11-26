@@ -14,3 +14,4 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 ## Phase 2 — graphics, input and pacing
 
 - Added DirectDraw/Direct3D 8 shims over SDL2 and OpenGL.
+- Added DirectInput 8 keyboard/mouse shims.
