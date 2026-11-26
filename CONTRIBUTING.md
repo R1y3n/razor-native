@@ -1,1 +1,3 @@
 # Contributing
+
+## Ground rules
