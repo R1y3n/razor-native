@@ -28,3 +28,4 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 
 - Added GitHub-ready documentation and `.gitignore` / `.gitattributes`.
 - Included the last known good prebuilt 32-bit Linux ELF.
+- Rewrote the repository into a long, fine-grained commit history.
