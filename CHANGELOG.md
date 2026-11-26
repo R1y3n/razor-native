@@ -23,3 +23,4 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 - Added a 44100 Hz stereo SDL2 mixer with Lanczos resampling.
 - Corrected DirectSound dB volume conversion and removed hard clipping.
 - Added DirectSound 3D listener/buffer state and distance attenuation/panning.
+
