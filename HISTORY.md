@@ -31,3 +31,5 @@ git status --short                 # clean
 git fsck --no-dangling
 ```
 
+For the substantive changes, prefer [CHANGELOG.md](CHANGELOG.md),
+[ARCHITECTURE.md](ARCHITECTURE.md) and [SOUND_NOTES.md](SOUND_NOTES.md).
