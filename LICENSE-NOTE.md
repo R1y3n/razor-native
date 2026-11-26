@@ -6,3 +6,5 @@ archives, textures, sounds, configuration files, and other assets are **not**
 included.
 
 No license is granted here for any original game content. Those files remain the
+property of their respective owners. You must already have a lawful copy of
+*Shadow Force: Razor Unit* to use this runtime.
