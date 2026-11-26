@@ -10,3 +10,5 @@ process, and contact the maintainer privately.
 When reporting an issue, include:
 
 - the exact command used to run the binary
+- the distro, kernel, SDL2 version and GPU driver
+- the relevant `RAZOR_SHIM_*` logs, with personal paths redacted
