@@ -19,3 +19,4 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 
 ## Phase 3 — audio
 
+- Implemented DirectSound 1/8, secondary buffers, playback, volume and pan.
