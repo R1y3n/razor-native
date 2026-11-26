@@ -19,3 +19,4 @@ working tree exactly as intended.
 ## Why
 
 The port was developed iteratively against the original Windows executable. The
+long history preserves that incremental shape without shipping any game assets.
