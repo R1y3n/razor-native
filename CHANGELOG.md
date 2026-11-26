@@ -25,3 +25,5 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 - Added DirectSound 3D listener/buffer state and distance attenuation/panning.
 
 ## Phase 4 — repository preparation
+
+- Added GitHub-ready documentation and `.gitignore` / `.gitattributes`.
