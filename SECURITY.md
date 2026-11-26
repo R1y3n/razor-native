@@ -4,3 +4,4 @@ This is a personal compatibility project for a single-player game port. There is
 no network service and no hosted infrastructure.
 
 Please do **not** report security issues through public issues if they involve
+your own machine being compromised. Instead, remove the binary, stop the
