@@ -11,3 +11,4 @@ slice of history. See [HISTORY.md](HISTORY.md) for why.
 - Added CRT/PEB/TEB startup, registry shims, path translation and locking.
 - Implemented the core Win32 surface used by the game.
 
+## Phase 2 — graphics, input and pacing
