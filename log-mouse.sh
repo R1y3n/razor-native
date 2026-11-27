@@ -38,3 +38,4 @@ for i in $(seq 1 180); do
     sleep 0.5
 done
 if [ -z "$W" ]; then
+    echo "No visible razor-native game window found after 90s." >&2
