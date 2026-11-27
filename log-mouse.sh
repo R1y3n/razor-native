@@ -34,3 +34,4 @@ fi
 W=""
 for i in $(seq 1 180); do
     W=$(find_game_window || true)
+    [ -n "$W" ] && break
