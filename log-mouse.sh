@@ -63,3 +63,4 @@ fi
     xdotool getwindowgeometry "$W" 2>&1 || true
     echo "--- XI2 events ---"
 } > "$LOG" 2>&1
+
