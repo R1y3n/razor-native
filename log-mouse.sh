@@ -3,3 +3,5 @@
 # Stop with Ctrl-C; the log is /tmp/razor-mouse.log.
 
 set -u
+
+ROOT="$(cd "$(dirname "$0")" && pwd)"
