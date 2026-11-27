@@ -1,1 +1,2 @@
 # Keep text files stable across platforms.
+*.c     text eol=lf
