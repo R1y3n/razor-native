@@ -28,3 +28,4 @@ if ! pgrep -x razor-native >/dev/null 2>&1; then
         cd "$ROOT/Bin" || exit 1
         setsid env DISPLAY="$DISPLAY" ../native/razor-native \
             > "$GAME_OUT" 2>&1 < /dev/null &
+    )
