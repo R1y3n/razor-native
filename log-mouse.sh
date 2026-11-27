@@ -50,3 +50,5 @@ if [ -f "$GAME_OUT" ]; then
         sleep 0.5
     done
 else
+    sleep 2
+fi
