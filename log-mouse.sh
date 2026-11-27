@@ -43,3 +43,4 @@ if [ -z "$W" ]; then
     exit 1
 fi
 
+# Give the game a moment to finish loading shaders / reach the main menu.
