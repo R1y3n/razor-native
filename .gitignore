@@ -20,3 +20,5 @@ dist/
 
 # Editor / OS noise
 .DS_Store
+*.swp
+*.swo
