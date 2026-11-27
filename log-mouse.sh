@@ -16,3 +16,4 @@ find_game_window() {
                xdotool search --onlyvisible --class razor-native 2>/dev/null); do
         cls=$(xprop -id "$w" WM_CLASS 2>/dev/null || true)
         case "$cls" in
+            *'"razor-native", "razor-native"'*) echo "$w"; return 0 ;;
