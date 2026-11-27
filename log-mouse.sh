@@ -22,3 +22,4 @@ find_game_window() {
     return 1
 }
 
+if ! pgrep -x razor-native >/dev/null 2>&1; then
