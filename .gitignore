@@ -16,3 +16,4 @@ dist/
 /razor.log
 /razor-ds-*.raw
 /razor-ds-out.raw
+/tmp/
