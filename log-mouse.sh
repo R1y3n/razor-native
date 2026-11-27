@@ -37,3 +37,4 @@ for i in $(seq 1 180); do
     [ -n "$W" ] && break
     sleep 0.5
 done
+if [ -z "$W" ]; then
