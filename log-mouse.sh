@@ -29,3 +29,5 @@ if ! pgrep -x razor-native >/dev/null 2>&1; then
         setsid env DISPLAY="$DISPLAY" ../native/razor-native \
             > "$GAME_OUT" 2>&1 < /dev/null &
     )
+fi
+
