@@ -12,3 +12,4 @@ dist/
 
 # Diagnostic logs and audio dumps
 *.log
+/shim.log
