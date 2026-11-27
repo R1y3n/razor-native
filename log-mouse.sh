@@ -70,3 +70,4 @@ echo "Logging mouse events to $LOG"
 echo "Window: $W"
 echo "Navigate to the mission, then press Ctrl-C to stop."
 echo
+
