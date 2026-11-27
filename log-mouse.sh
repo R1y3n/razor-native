@@ -42,3 +42,4 @@ if [ -z "$W" ]; then
     echo "Game output: $GAME_OUT" >&2
     exit 1
 fi
+
