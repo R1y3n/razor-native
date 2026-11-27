@@ -56,3 +56,5 @@ fi
 {
     echo "=== razor mouse log ==="
     echo "date: $(date +%FT%T)"
+    echo "window: $W"
+    echo "--- xwininfo ---"
