@@ -18,3 +18,4 @@ find_game_window() {
         case "$cls" in
             *'"razor-native", "razor-native"'*) echo "$w"; return 0 ;;
         esac
+    done
