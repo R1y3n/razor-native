@@ -59,3 +59,4 @@ fi
     echo "window: $W"
     echo "--- xwininfo ---"
     xwininfo -id "$W" 2>&1 | grep -E 'Absolute upper-left|Relative upper-left|Width|Height|Corners' || true
+    echo "--- xdotool geometry ---"
