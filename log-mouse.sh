@@ -19,3 +19,5 @@ find_game_window() {
             *'"razor-native", "razor-native"'*) echo "$w"; return 0 ;;
         esac
     done
+    return 1
+}
