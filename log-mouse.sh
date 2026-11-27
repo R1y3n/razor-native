@@ -47,3 +47,4 @@ fi
 if [ -f "$GAME_OUT" ]; then
     for i in $(seq 1 120); do
         grep -qi 'Entering main loop' "$GAME_OUT" 2>/dev/null && break
+        sleep 0.5
