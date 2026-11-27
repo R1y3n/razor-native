@@ -49,3 +49,4 @@ if [ -f "$GAME_OUT" ]; then
         grep -qi 'Entering main loop' "$GAME_OUT" 2>/dev/null && break
         sleep 0.5
     done
+else
