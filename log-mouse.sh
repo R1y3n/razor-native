@@ -66,3 +66,5 @@ fi
 
 trap 'echo "--- stopped $(date +%FT%T) ---" >> "$LOG" 2>&1; exit 0' INT TERM
 
+echo "Logging mouse events to $LOG"
+echo "Window: $W"
