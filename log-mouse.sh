@@ -21,3 +21,4 @@ find_game_window() {
     done
     return 1
 }
+
