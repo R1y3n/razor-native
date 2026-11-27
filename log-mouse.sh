@@ -10,3 +10,4 @@ GAME_OUT=/tmp/razor-native-mouse.out
 DISPLAY="${DISPLAY:-:0}"
 export DISPLAY
 
+find_game_window() {
