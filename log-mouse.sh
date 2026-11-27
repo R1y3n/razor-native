@@ -24,3 +24,5 @@ find_game_window() {
 
 if ! pgrep -x razor-native >/dev/null 2>&1; then
     echo "Starting razor-native..."
+    (
+        cd "$ROOT/Bin" || exit 1
