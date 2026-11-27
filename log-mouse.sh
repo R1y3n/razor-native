@@ -17,3 +17,4 @@ find_game_window() {
         cls=$(xprop -id "$w" WM_CLASS 2>/dev/null || true)
         case "$cls" in
             *'"razor-native", "razor-native"'*) echo "$w"; return 0 ;;
+        esac
