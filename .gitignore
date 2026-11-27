@@ -14,3 +14,5 @@ dist/
 *.log
 /shim.log
 /razor.log
+/razor-ds-*.raw
+/razor-ds-out.raw
