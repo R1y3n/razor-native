@@ -32,3 +32,4 @@ if ! pgrep -x razor-native >/dev/null 2>&1; then
 fi
 
 W=""
+for i in $(seq 1 180); do
