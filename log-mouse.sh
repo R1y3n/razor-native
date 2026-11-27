@@ -6,3 +6,4 @@ set -u
 
 ROOT="$(cd "$(dirname "$0")" && pwd)"
 LOG=/tmp/razor-mouse.log
+GAME_OUT=/tmp/razor-native-mouse.out
