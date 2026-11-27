@@ -12,3 +12,4 @@ export DISPLAY
 
 find_game_window() {
     local w cls
+    for w in $(xdotool search --onlyvisible --name 'Shadow Force: Razor Unit' 2>/dev/null; \
