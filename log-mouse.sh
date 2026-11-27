@@ -44,3 +44,4 @@ if [ -z "$W" ]; then
 fi
 
 # Give the game a moment to finish loading shaders / reach the main menu.
+if [ -f "$GAME_OUT" ]; then
