@@ -71,3 +71,4 @@ echo "Window: $W"
 echo "Navigate to the mission, then press Ctrl-C to stop."
 echo
 
+stdbuf -oL -eL xinput --test-xi2 --root >> "$LOG" 2>&1
