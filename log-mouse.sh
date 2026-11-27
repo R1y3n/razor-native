@@ -11,3 +11,4 @@ DISPLAY="${DISPLAY:-:0}"
 export DISPLAY
 
 find_game_window() {
+    local w cls
