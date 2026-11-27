@@ -39,3 +39,4 @@ for i in $(seq 1 180); do
 done
 if [ -z "$W" ]; then
     echo "No visible razor-native game window found after 90s." >&2
+    echo "Game output: $GAME_OUT" >&2
