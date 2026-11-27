@@ -11,3 +11,4 @@ Makefile text eol=lf
 .gitattributes text eol=lf
 
 # Always treat the prebuilt ELF as binary.
+razor-native binary
