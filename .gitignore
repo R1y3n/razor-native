@@ -27,3 +27,4 @@ dist/
 .vscode/
 
 # Game assets are intentionally not tracked in this repository
+/Bin/
