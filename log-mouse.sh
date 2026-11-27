@@ -65,3 +65,4 @@ fi
 } > "$LOG" 2>&1
 
 trap 'echo "--- stopped $(date +%FT%T) ---" >> "$LOG" 2>&1; exit 0' INT TERM
+
