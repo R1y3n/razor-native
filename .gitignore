@@ -19,3 +19,4 @@ dist/
 /tmp/
 
 # Editor / OS noise
+.DS_Store
